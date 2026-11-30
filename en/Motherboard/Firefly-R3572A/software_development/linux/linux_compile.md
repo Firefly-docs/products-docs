@@ -22,80 +22,124 @@ Extract the SDK archive into a normal user directory. The extracted root directo
 
 </Callout>
 
-## Install Build Dependencies [step]
+## Prepare the Build Environment [step]
 
-Run the following commands in the SDK root directory to install the build dependencies:
+Building inside a Docker environment is recommended (the apt method on the host also works). Run the following command in the SDK root directory to initialize the build environment; an Internet connection is required:
 
 ```bash
-sudo apt-get update
-sudo apt-get install git ssh make gcc libssl-dev liblz4-tool \
-expect g++ patchelf chrpath gawk texinfo chrpath diffutils \
-binfmt-support qemu-user-static live-build bison flex fakeroot \
-cmake gcc-multilib g++-multilib unzip device-tree-compiler \
-python3-pip libncurses5-dev build-essential
+cd xxx_sdk_dir
+
+# Set up the build environment with Docker (recommended)
+bash firefly-build.sh init -d
+
+# To set up the build environment with apt instead, use the following command:
+bash firefly-build.sh init -a
 ```
 
-## Select the Board Configuration [step]
+After init completes, the environment is set up automatically. `init -d` generates `Dockerfile.firefly` and `docker-compose.yml` in the SDK directory; the build environment is installed inside the containers defined by these two files.
 
-The Firefly Linux SDK loads a board-level configuration through `./build.sh <defconfig>`, named `firefly_<chip>_<board>_<os>_defconfig`. The board configurations of Firefly-R3572A are listed below:
-
-| OS | Configuration file |
-| --- | --- |
-| Debian | `firefly_rk3572_r3572a_debian_defconfig` |
-
-Run the following command in the SDK root directory to select the Debian configuration:
+Download the root filesystem: [Debian root filesystem (64-bit)](https://community.t-firefly.com/doc/download/); use the image from the Kernel-6.12 directory. Extract it into `SDK/prebuilt_rootfs/` and create a symbolic link:
 
 ```bash
-./build.sh firefly_rk3572_r3572a_debian_defconfig
+# Extract
+7z x debian_xxxx_rootfs_xxxx.7z
+# Move the extracted rootfs image into the SDK and create a symbolic link
+mkdir ./SDK/prebuilt_rootfs/
+mv debian_xxxx_rootfs_xxxx.img ./SDK/prebuilt_rootfs/
+cd ./SDK/prebuilt_rootfs/
+ln -sf debian_xxxx_rootfs_xxxx.img rootfs.img
+cd ..
+```
+
+## Pre-build Configuration [step]
+
+The configuration steps before building are as follows:
+
+```bash
+# 1. Enter the docker bash (skip this step if the environment was set up with apt):
+docker compose -f docker-compose.yml exec firefly-sdk bash
+
+# If docker is not running and you cannot enter bash, start it and enter with:
+docker compose -f docker-compose.yml run --rm firefly-sdk bash
+
+# 2. Choose the configuration. All Firefly products are listed; pick the number matching your board:
+bash firefly-build.sh config
+
+[firefly] Pick a product:
+  1) firefly_rk3572_aio-3572q38_defconfig                 (AIO-3572Q38)
+  2) firefly_rk3572_ext-icore-3572q38_defconfig           (FlyCamera-RK3572)
+  3) firefly_rk3572_r3572a_defconfig                      (Firefly-R3572A)
+  ...
+Which would you like? [1]: 3
+
+# 3. Choose how the root filesystem is built:
+# When using a prebuilt rootfs image, choose prebuilt_rootfs, which is 2
+
+[firefly] Pick a rootfs system:
+  1) buildroot
+  2) prebuilt_rootfs (such as: Ubuntu, Debian, etc.)
+Which would you like? [1]: 2
 ```
 
 The corresponding kernel device tree is `rk3572-firefly-r3572a`, whose source is located under `kernel-6.12/arch/arm64/boot/dts/rockchip/`.
 
 <Callout title="Note" type="warn">
 
-After switching the board or OS, select the defconfig again. Reusing an old configuration produces a firmware for the wrong target.
+After switching the board or OS, run `bash firefly-build.sh config` again to select the configuration. Reusing an old configuration produces a firmware for the wrong target.
 
 </Callout>
 
 ## Compile the Firmware [step]
 
-There are two ways to build: a **full build** (for the first build, or after changing the rootfs or overall configuration) and a **partial build** (when only one module changed and you want a quick verification). Select the defconfig as described above before using either method.
+There are two ways to build: a **full build** (for the first build, or after changing the rootfs or overall configuration) and a **partial build** (when only one module changed and you want a quick verification). Complete the configuration above before using either method.
 
 ### Full Build [step]
 
-A full build sequentially builds U-Boot, the kernel, Recovery and rootfs, then packs the unified firmware `update.img`. Run the following in the SDK root directory:
+Simply run:
 
 ```bash
-./build.sh firefly_rk3572_r3572a_debian_defconfig
-./build.sh all
+bash firefly-build.sh all
 ```
 
-Here `./build.sh all` is the complete build flow (it calls `mk-all.sh` internally). If the rootfs is a prebuilt image, place it in the SDK's `prebuilt_rootfs/` directory according to the rootfs type; refer to the SDK documentation for details.
-
-A full build takes a long time, so allow sufficient time for the first build.
+After the build completes, the unified firmware `output/update/update.img` is generated. A full build takes a long time, so allow sufficient time for the first build.
 
 ### Partial Build [step]
 
-When only one module is modified, you can build that part alone and then repack `update.img`, without a full build each time:
+Generally, custom development only involves the kernel and u-boot. Therefore, after one full build, if you later modify the kernel or u-boot, a partial build speeds things up:
 
-| Build target | Command |
-| --- | --- |
-| U-Boot | `./build.sh uboot` |
-| Kernel and device tree | `./build.sh extboot` |
-| Recovery | `./build.sh recovery` |
-| Pack the unified firmware | `./build.sh updateimg` |
+| Build target | Command | Output |
+| --- | --- | --- |
+| U-Boot | `bash firefly-build.sh uboot` | `u-boot/uboot.img` |
+| Kernel and device tree | `bash firefly-build.sh kernel` | `kernel/extboot.img` |
+| Recovery | `bash firefly-build.sh recovery` | `output/firmware/recovery.img` |
+| Pack the unified firmware | `./build.sh updateimg` | `output/update/update.img` |
 
 For example, to rebuild only the kernel and repack the firmware, run in the SDK root directory:
 
 ```bash
-./build.sh firefly_rk3572_r3572a_debian_defconfig
-./build.sh extboot
+bash firefly-build.sh kernel
 ./build.sh updateimg
+```
+
+## Exit and Re-enter Docker [step]
+
+```bash
+# 1. Exit the shell; docker keeps running in the background
+exit
+
+# 2. Re-enter docker
+docker compose -f docker-compose.yml exec firefly-sdk bash
+
+# 3. Exit and stop docker
+docker compose -f docker-compose.yml down
+
+# 4. Start docker again
+docker compose -f docker-compose.yml run --rm firefly-sdk bash
 ```
 
 ## Output and Verification [step]
 
-Build output is located in `output/firmware/` and `output/update/` of the SDK root directory: the kernel and device tree build produces `extboot.img` (under `kernel-6.12/`), while the unified firmware `update.img` and the partition images are in `output/update/`.
+Build output is located in `output/firmware/` and `output/update/` of the SDK root directory: the kernel and device tree build produces `extboot.img` (in the kernel source directory), while the unified firmware `update.img` and the partition images are in `output/update/`.
 
 Confirm the output with:
 

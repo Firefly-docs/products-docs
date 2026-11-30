@@ -59,14 +59,17 @@ A.dts include B.dtsi include C.dtsi ... N.dtsi
 
 ## 编译烧录 [step]
 
-修改完成后回到 SDK 根目录，使用 `build.sh` 进行配置与编译：
+修改完成后回到 SDK 根目录，使用 `firefly-build.sh` 进行配置与编译（编译环境搭建与配置流程见 [编译 Linux 固件](linux_compile.md)）：
 
 ```
-# 选择配置文件
-./build.sh firefly_rk3572_r3572a_debian_defconfig
+# 进入 docker 编译环境（使用 apt 方式搭建环境时跳过）
+docker compose -f docker-compose.yml exec firefly-sdk bash
+
+# 选择配置文件（在产品列表中选择 Firefly-R3572A 对应编号）
+bash firefly-build.sh config
 
 # 编译内核
-./build.sh extboot
+bash firefly-build.sh kernel
 ```
 
 编译的结果会在 `SDK/kernel-6.12` 下，是一个镜像 `extboot.img` 和一个文件夹 `extboot`。

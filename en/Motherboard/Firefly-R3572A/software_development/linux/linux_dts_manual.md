@@ -59,14 +59,17 @@ Device tree config instructions of functions like Ethernet, PCIE, UART, etc. can
 
 ## Compile and Download [step]
 
-Return to SDK root after modifying, use `build.sh` to config and compile:
+Return to SDK root after modifying, use `firefly-build.sh` to config and compile (for the build environment setup and configuration flow, see [Compile Linux Firmware](linux_compile.md)):
 
 ```
-# select defconfig file
-./build.sh firefly_rk3572_r3572a_debian_defconfig
+# Enter the docker build environment (skip if the environment was set up with apt)
+docker compose -f docker-compose.yml exec firefly-sdk bash
 
-# compile kernel
-./build.sh extboot
+# Select the configuration file (pick the Firefly-R3572A entry in the product list)
+bash firefly-build.sh config
+
+# Compile the kernel
+bash firefly-build.sh kernel
 ```
 
 The result will be under `SDK/kernel-6.12`: an image `extboot.img` and a directory `extboot`.
