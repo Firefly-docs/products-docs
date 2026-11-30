@@ -127,5 +127,5 @@ LlamaPi（读作"拉马派"）是 Firefly AI 团队自研的大模型部署与�
 
 系统及 BSP（源码获取、编译、固件烧写）开发，请查看「软件开发使用」章节：
 
-- [编译 Linux 固件](../software_development/linux/linux_compile.md)
+- [编译 Linux 固件](../software_development/linux/kernel_6.12/linux_compile.md)
 - [编译 Android 固件](../software_development/android/android_compile_firmware.md)

@@ -1,0 +1,7 @@
+{
+  "title": "Kernel 6.12",
+  "pages": [
+    "linux_compile.md",
+    "linux_dts_manual.md"
+  ]
+}

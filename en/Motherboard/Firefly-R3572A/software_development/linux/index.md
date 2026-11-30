@@ -1,4 +1,3 @@
 # Linux Development
 
-- [Compile Linux firmware](linux_compile.md)
-- [Device Tree Development Guide](linux_dts_manual.md)
+- [Kernel 6.12](kernel_6.12/index.md)
