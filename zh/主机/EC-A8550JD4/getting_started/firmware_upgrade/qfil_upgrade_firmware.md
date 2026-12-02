@@ -12,7 +12,7 @@
 * 良好的 Type-A 转 C USB 数据线
 
 ### 准备固件
-固件可以通过编译 SDK 获得，也可以通过[资源下载](https://community.t-firefly.com/doc/download/371)处下载公版固件（完整固件）。
+固件可以通过编译 SDK 获得，也可以通过[资源下载](https://community.t-firefly.com/doc/download/374)处下载公版固件（完整固件）。
 
 * 完整固件
 

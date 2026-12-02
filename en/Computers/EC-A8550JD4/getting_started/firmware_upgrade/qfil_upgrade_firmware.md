@@ -13,7 +13,7 @@ This tutorial introduces how to download firmware to device through Type-A to Ty
 
 ### Get Firmware
 
-You can build firmware from SDK, or download from [Resources Download](https://community.t-firefly.com/en/doc/download/371) (complete firmware).
+You can build firmware from SDK, or download from [Resources Download](https://community.t-firefly.com/en/doc/download/374) (complete firmware).
 
 * Complete firmware
 
