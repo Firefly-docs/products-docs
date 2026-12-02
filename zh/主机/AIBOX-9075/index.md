@@ -1,12 +1,10 @@
 # 产品简介
-- [简介](started.md)
+- [简介](product_introduction/index.md)
 # 上手指南
-- [升级固件](qfil_upgrade_firmware.md)
-- [FAQ](upgrade_faq.md)
-# 开发指南
-- [Linux 开发](linux_compile.md)
-- [高通 Linux 1.7 编译](qcom_linux_1.7_compile.md)
-- [硬件功能使用](hardware_usage.md)
+- [上手指南](getting_started/index.md)
+# 软件开发使用
+- [软件开发使用](software_development/index.md)
+# 硬件功能使用
+- [硬件功能使用](hardware_usage/index.md)
 # AI
-- [QAI AppBuilder](usage_qai_appbuilder.md)
-- [AidLux](usage_aidlux.md)
+- [AI](ai/index.md)

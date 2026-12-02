@@ -1,12 +1,10 @@
 # Product Introduction
-- [Introduction](started.md)
+- [Introduction](product_introduction/index.md)
 # Getting Started
-- [Upgrade Firmware](qfil_upgrade_firmware.md)
-- [FAQ](upgrade_faq.md)
-# Development Guide
-- [Linux Development](linux_compile.md)
-- [Qualcomm Linux 1.7 Compile](qcom_linux_1.7_compile.md)
-- [Hardware Function Usage](hardware_usage.md)
+- [Getting Started](getting_started/index.md)
+# Software Development
+- [Software Development](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)
 # AI
-- [QAI AppBuilder](usage_qai_appbuilder.md)
-- [AidLux](usage_aidlux.md)
+- [AI](ai/index.md)

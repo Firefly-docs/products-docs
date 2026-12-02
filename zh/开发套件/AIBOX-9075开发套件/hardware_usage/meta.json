@@ -1,0 +1,12 @@
+{
+  "title": "硬件功能使用",
+  "pages": [
+    "debug.md",
+    "usage_serial.md",
+    "usage_can.md",
+    "usage_gmsl2.md",
+    "usage_io.md",
+    "usage_4g.md",
+    "usage_rtc.md"
+  ]
+}
