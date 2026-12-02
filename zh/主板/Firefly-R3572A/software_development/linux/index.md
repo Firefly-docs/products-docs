@@ -1,3 +1,4 @@
 # Linux 开发
 
-- [内核 6.12](kernel_6.12/index.md)
+- [编译 Linux 固件](linux_compile.md)
+- [设备树开发指南](linux_dts_manual.md)

@@ -1,6 +1,7 @@
 {
   "title": "Linux Development",
   "pages": [
-    "kernel_6.12"
+    "linux_compile.md",
+    "linux_dts_manual.md"
   ]
 }

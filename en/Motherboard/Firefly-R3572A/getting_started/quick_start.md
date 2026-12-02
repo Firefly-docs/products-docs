@@ -127,5 +127,5 @@ LlamaPi is a large-model deployment and management tool developed by the Firefly
 
 For system and BSP development (source code, compilation, firmware flashing), refer to the Software Development chapters:
 
-- [Compile Linux firmware](../software_development/linux/kernel_6.12/linux_compile.md)
+- [Compile Linux firmware](../software_development/linux/linux_compile.md)
 - [Compile Android firmware](../software_development/android/android_compile_firmware.md)
