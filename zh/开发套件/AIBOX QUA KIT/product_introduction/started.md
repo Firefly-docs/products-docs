@@ -1,8 +1,13 @@
 # 简介
 
-[下载资料](https://community.t-firefly.com/doc/download/)
+[规格书](https://download.t-firefly.com/Spec/Suite/AIBOX%20QUA%20KIT_Specification_CN.pdf) | [下载资料](https://community.t-firefly.com/doc/download/)
 
 **AIBOX QUA KIT** 以载板 + 核心板的形式提供，核心板 CORE-3588L 搭载 Rockchip 八核 64 位处理器 RK3588，内置 ARM Mali-G610 MP4 四核 GPU 与 6 TOPS 算力 NPU；载板上通过 M.2 接口标配 4 张 RK1828 AI 加速卡（RM1828MC0），单卡提供 20 TOPS INT8 算力与 5GB 片内 DRAM，AI 加速算力合计 80 TOPS，整机综合算力可达 86 TOPS。载板引出全部功能接口并预留风扇、RTC 电池、调试串口与加速卡供电接口，便于整机集成与二次开发。
+
+<center>
+
+<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT.png" width="480">
+</center>
 
 ## 接口描述
 
@@ -28,6 +33,13 @@
 <center>
 
 <img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT-interface.png" width="1000">
+</center>
+
+## 结构尺寸
+
+<center>
+
+<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT-size.png" width="800">
 </center>
 
 ## 资源与技术支持
