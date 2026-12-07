@@ -6,3 +6,5 @@
 - [Software Development](software_development/index.md)
 # Hardware Usage
 - [Hardware Usage](hardware_usage/index.md)
+# Accessories & Modules
+- [Accessories & Modules](module_overview.md)
