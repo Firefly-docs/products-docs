@@ -1,20 +1,8 @@
 # Product Introduction
-- [Introduction](started.md)
-- [Debug Usage](debug.md)
+- [Introduction](product_introduction/index.md)
 # Getting Started
-- [Boot mode description](01-bootmode.md)
-- [Upgrade the firmware via USB cable](loader_mode.md)
-- [Upgrade the firmware via SD card](05-upgrade_firmware_sd.md)
-- [Instructions for writing with USB cable (important)](02-upgrade_table.md)
-# Linux
-- [Compile Linux firmware](linux_compile_gpt.md)
-- [Technical cases](more_technical_cases_show.md)
-# Android
-- [ADB use](adb_use.md)
-- [Compile environment to build](prepare_compile_android.md)
-- [Customized Android firmware](customize_android_firmware.md)
-# Accessories
-# Other
-- [U-Boot](uboot_introduction.md)
-# Questions and answers
-- [FAQS](faqs.md)
+- [Getting Started](getting_started/index.md)
+# Software Development
+- [Software Development](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)

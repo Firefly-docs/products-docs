@@ -1,41 +1,12 @@
 # Product Introduction
-- [Interface Definition](started.md)
-- [Debug Usage](debug.md)
+- [Introduction](product_introduction/index.md)
 # Getting Started
-- [Boot mode description](01-bootmode.md)
-- [Upgrade the firmware via USB cable](loader_mode.md)
-- [Upgrade the firmware via SD card](05-upgrade_firmware_sd.md)
-# Linux
-- [Compile Linux firmware](linux_compile_gpt.md)
-- [Technical cases](more_technical_cases_show.md)
-# Android
-- [ADB use](adb_use.md)
-- [Compile environment to build](prepare_compile_android.md)
-- [Compile Android9.0](compile_android9.0_firmware.md)
-- [<font color="red">NPU use</font>](usage_npu.md)
-# Driver
-- [ADC](driver_adc.md)
-- [GPIO](driver_gpio.md)
-- [I2C](driver_i2c.md)
-- [IR](driver_ir.md)
-- [LCD](driver_lcd.md)
-- [LED](driver_led.md)
-- [MIPI CSI](driver_mipi_csi.md)
-- [RTC](driver_rtc.md)
-- [PWM](driver_pwm.md)
-- [SPI](driver_spi.md)
-- [TIMER](driver_timer.md)
-- [UART](driver_uart.md)
-- [CAN](driver_can.md)
-# Accessories
-- [Conversion module](module_serial.md)
-- [Screen module](module_display.md)
-- [Camera Module](module_camera.md)
-- [Wireless module](module_wireless.md)
-- [Power adapter](module_12V_adapter.md)
-- [[Remote control](http://item.taobao.com/item.htm?spm=a1z10.1-c.w4004-10068918835.20.iovlJA&id=43749228031)](module_ir.md)
-- [Heat sink](module_cooling.md)
-# Other
-- [U-Boot](uboot_introduction.md)
-# Questions and answers
-- [FAQS](faqs.md)
+- [Getting Started](getting_started/index.md)
+# Software Development
+- [Software Development](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)
+# AI
+- [AI](ai/index.md)
+# Accessories & Modules
+- [Accessories & Modules](module_overview.md)

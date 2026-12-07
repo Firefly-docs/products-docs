@@ -1,39 +1,10 @@
 # 产品简介
-- [入手指南](started.md)
-- [Debug 使用](debug.md)
+- [简介](product_introduction/index.md)
 # 上手指南
-- [启动模式说明](bootmode.md)
-- [升级固件](upgrade_firmware.md)
-- [Face-X系列套件升级固件](upgrade_firmware_face.md)
-# Linux开发
-- [编译 Linux 固件](linux_compile_gpt.md)
-- [技术案例](more_technical_cases_show.md)
-# Android开发
-- [ADB 使用](adb_use.md)
-- [编译环境搭建](prepare_compile_android.md)
-- [编译 Android7.1 Industry 固件](compile_android7.1_industry_firmware.md)
-- [定制 Android 固件](customize_android_firmware.md)
-# 人脸识别API
-- [人脸识别API  V1.0](face_sdk_v1_0.md)
-- [人脸识别API V2.0](face_sdk_v2_0.md)
-# 驱动开发
-- [ADC 使用](driver_adc.md)
-- [GPIO 使用](driver_gpio.md)
-- [I2C 使用](driver_i2c.md)
-- [LCD 使用](driver_lcd.md)
-- [LED 使用](driver_led.md)
-- [RTC 使用](driver_rtc.md)
-- [PWM 使用](driver_pwm.md)
-- [SPI 使用](driver_spi.md)
-- [定时器使用](driver_timer.md)
-- [UART 使用](driver_uart.md)
-- [WIEGAND 使用](driver_wiegand.md)
-# 配件
-- [串口模块](module_serial.md)
-- [摄像头模组](module_camera.md)
-- [电源适配器](module_12V_adapter.md)
-- [红外热像仪测温模块](module_temparature.md)
-# 其他
-- [U-Boot 使用](uboot_introduction.md)
-# 常见问题解答
-- [FAQs](faqs.md)
+- [上手指南](getting_started/index.md)
+# 软件开发使用
+- [软件开发使用](software_development/index.md)
+# 硬件功能使用
+- [硬件功能使用](hardware_usage/index.md)
+# 配件与模组
+- [配件与模组](module_overview.md)

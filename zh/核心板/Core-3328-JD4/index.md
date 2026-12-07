@@ -1,19 +1,10 @@
 # 产品简介
-- [产品简介](started.md)
-- [串口调试](debug.md)
+- [简介](product_introduction/index.md)
 # 上手指南
-- [启动模式说明](01-bootmode.md)
-- [烧写须知(重要)](02-upgrade_table.md)
-- [升级固件](03-upgrade_firmware.md)
-# Linux开发
-- [编译 Ubuntu 固件 ( GPT )](linux_compile_gpt.md)
-- [创建 Ubuntu 根文件系统](linux_build_ubuntu_rootfs.md)
-- [Firefly Ubuntu 使用手册](ubuntu_manual.md)
-- [<font color="red">更多 Linux OS 支持</font>](more_Linux_OS_support.md)
-# Android开发
-- [Adb 介绍](adb_use.md)
-- [编译 Android 8.1](compile_android8.1_firmware.md)
-# 配件
-- [配件](accessories.md)
-# 常见问题解答
-- [FAQs](faqs.md)
+- [上手指南](getting_started/index.md)
+# 软件开发使用
+- [软件开发使用](software_development/index.md)
+# 硬件功能使用
+- [硬件功能使用](hardware_usage/index.md)
+# 配件与模组
+- [配件与模组](module_overview.md)

@@ -1,0 +1,7 @@
+{
+  "title": "Hardware Usage",
+  "pages": [
+    "debug.md",
+    "android_adb_use.md"
+  ]
+}

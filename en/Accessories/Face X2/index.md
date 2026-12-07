@@ -1,2 +1,2 @@
-# Face-X2
-- [Product introduction](started.md)
+# Product Introduction
+- [Introduction](product_introduction/index.md)

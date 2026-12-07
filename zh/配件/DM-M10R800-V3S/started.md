@@ -61,7 +61,7 @@
 |RK3588|[ITX-3588J](../../主板/ITX-3588J/product_introduction/started.md#接口描述), [AIO-3588Q](../../主板/AIO-3588Q/product_introduction/started.md#接口描述), [AIO-3588L](../../主板/AIO-3588L/product_introduction/started.md#接口描述) |
 |RK3588S|[ROC-RK3588S-PC](../../主板/ROC-RK3588S-PC/product_introduction/started.md#接口描述),[AIO-3588SJD4](../../主板/AIO-3588SJD4/product_introduction/started.md#接口描述),[AIO-3588SG](../../主板/AIO-3588SG/product_introduction/started.md#接口描述) |
 | RK3576|[ROC-RK3576-PC](../../主板/ROC-RK3576-PC/product_introduction/started.md#接口描述),[AIO-3576Q](../../主板/AIO-3576Q/product_introduction/started.md#接口描述), [AIO-3576C](../../主板/AIO-3576C/product_introduction/started.md#接口描述)|
-|RK3399|[AIO-3399C](../../主板/AIO-3399C/started.md), [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/started.md)| 
+|RK3399|[AIO-3399C](../../主板/AIO-3399C/product_introduction/started.md), [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/product_introduction/started.md)|
 
 # 3. 固件与资料下载
 相关文档和固件下载，见官网的[资料下载](https://community.t-firefly.com/doc/download/291)。
@@ -83,10 +83,10 @@
 |RK3588|[ITX-3588J](../../主板/ITX-3588J/upgrade_firmware.md), [AIO-3588Q](../../主板/AIO-3588Q/upgrade_firmware.md), [AIO-3588L](../../主板/AIO-3588L/upgrade_firmware.md) | [ITX-3588J](../../主板/ITX-3588J/upgrade_firmware_sd.md), [AIO-3588Q](../../主板/AIO-3588Q/upgrade_firmware_sd.md), [AIO-3588L](../../主板/AIO-3588L/upgrade_firmware_sd.md) |
 |RK3588S|[ROC-RK3588S-PC](../../主板/ROC-RK3588S-PC/upgrade_firmware.md),[AIO-3588SJD4](../../主板/AIO-3588SJD4/upgrade_firmware.md),[AIO-3588SG](../../主板/AIO-3588SG/upgrade_firmware.md) | [ROC-RK3588S-PC](../../主板/ROC-RK3588S-PC/upgrade_firmware_sd.md), [AIO-3588SJD4](../../主板/AIO-3588SJD4/upgrade_firmware_sd.md), [AIO-3588SG](../../主板/AIO-3588SG/upgrade_firmware_sd.md) |
 | RK3576|[ROC-RK3576-PC](../../主板/ROC-RK3576-PC/upgrade_firmware.md),[AIO-3576Q](../../主板/AIO-3576Q/upgrade_firmware.md),[AIO-3576C](../../主板/AIO-3576C/upgrade_firmware.md)|[ROC-RK3576-PC](../../主板/ROC-RK3576-PC/upgrade_firmware_sd.md),[AIO-3576Q](../../主板/AIO-3576Q/upgrade_firmware_sd.md),[AIO-3576C](../../主板/AIO-3576C/upgrade_firmware_sd.md)|
-| RK3399|[ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/03-upgrade_firmware.md),[AIO-3399C(AI)](../../主板/AIO-3399C/03-upgrade_firmware.md)| [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/05-upgrade_firmware_sd.md),[AIO-3399C(AI)](../../主板/AIO-3399C/05-upgrade_firmware_sd.md)|
+| RK3399|[ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/getting_started/firmware_upgrade/upgrade_firmware.md),[AIO-3399C(AI)](../../主板/AIO-3399C/getting_started/firmware_upgrade/upgrade_firmware.md)| [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/getting_started/firmware_upgrade/upgrade_firmware_sd.md),[AIO-3399C(AI)](../../主板/AIO-3399C/getting_started/firmware_upgrade/upgrade_firmware_sd.md)|
 
 <!--
-|RK3399Pro|[AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/03-upgrade_firmware.md), [AIO-3399ProC](../../主板/AIO-3399ProC/03-upgrade_firmware.md)| [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/05-upgrade_firmware_sd.md), [AIO-3399ProC](../../主板/AIO-3399ProC/05-upgrade_firmware_sd.md) |
+|RK3399Pro|[AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3399ProC](../../主板/AIO-3399ProC/getting_started/firmware_upgrade/upgrade_firmware.md)| [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3399ProC](../../主板/AIO-3399ProC/getting_started/firmware_upgrade/upgrade_firmware_sd.md) |
 | RV1126_RV1109|[AIO-1126-JD4](../../主板/AIO-1126-JD4/upgrade.md), [AIO-1109-JD4](../../主板/AIO-1109-JD4/upgrade.md), [CAM-C1126S2U](../../AI摄像机/CAM-C1126S2U/upgrade.md), [CAM-C1109S2U](../../AI摄像机/CAM-C1109S2U/upgrade.md) | [AIO-1126-JD4](../../主板/AIO-1126-JD4/upgrade.md#shi-yong-sd-ka-sheng-ji-gu-jian), [AIO-1109-JD4](../../主板/AIO-1109-JD4/upgrade.md#shi-yong-sd-ka-sheng-ji-gu-jian)
 | RK3588|[ITX-3588J](../../主板/ITX-3588J/upgrade_firmware.md), [ROC-RK3588S-PC](../../主板/ROC-RK3588S-PC/upgrade_firmware.md), [AIO-3588SJD4](../../主板/AIO-3588SJD4/upgrade_firmware.md),[AIO-3588Q](../../主板/AIO-3588Q/upgrade_firmware.md),[AIO-3588L](../../主板/AIO-3588L/upgrade_firmware.md),[AIO-3588SG](../../主板/AIO-3588SG/upgrade_firmware.md)|[ITX-3588J](../../主板/ITX-3588J/upgrade_firmware_sd.md), [ROC-RK3588S-PC](../../主板/ROC-RK3588S-PC/upgrade_firmware_sd.md), [AIO-3588SJD4](../../主板/AIO-3588SJD4/upgrade_firmware_sd.md),[AIO-3588Q](../../主板/AIO-3588Q/upgrade_firmware_sd.md),[AIO-3588L](../../主板/AIO-3588L/upgrade_firmware_sd.md),[AIO-3588SG](../../主板/AIO-3588SG/upgrade_firmware_sd.md)| 
 -->
@@ -135,16 +135,16 @@
 
 |  系统   |  板卡型号 | 
 |  ----  | ----  | 
-| Android7.1  | [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/compile_android7.1_industry_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC-Pro/compile_android7.1_industry_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi), [AIO-3399C(AI)](../../主板/AIO-3399C/compile_android7.1_industry_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi)| 
-| Android10.0  | [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/compile_android10.0_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC-Pro/compile_android10.0_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi), [AIO-3399C(AI)](../../主板/AIO-3399C/compile_android10.0_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi) | 
-| Ubuntu  | [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/linux_compile_gpt.md), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC-Pro/linux_compile_gpt.md), [AIO-3399C(AI)](../../主板/AIO-3399C/linux_compile_gpt.md) |
+| Android7.1  | [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/software_development/android/android_compile_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC%20Pro/software_development/android/android_compile_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi), [AIO-3399C(AI)](../../主板/AIO-3399C/software_development/android/android_compile_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi)|
+| Android10.0  | [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/software_development/android/android_compile_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC%20Pro/software_development/android/android_compile_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi), [AIO-3399C(AI)](../../主板/AIO-3399C/software_development/android/android_compile_firmware.md#xian-shi-ping-dm-m10r800-v2-bian-yi) |
+| Ubuntu  | [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/software_development/linux/linux_compile.md), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC%20Pro/software_development/linux/linux_compile.md), [AIO-3399C(AI)](../../主板/AIO-3399C/software_development/linux/linux_compile.md) |
 
 <!-- ### RK3399Pro 系列
 
 |  系统   |  板卡型号 | 
 |  ----  | ----  | 
-| Android9.0  | [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/compile_android9.0_firmware.md#xian-shi-ping-dm-m10r800-v2-mipi-ping-mo-zu-bian-yi), [AIO-3399ProC](../../主板/AIO-3399ProC/compile_android9.0_firmware.md#xian-shi-ping-dm-m10r800-v2-mipi-ping-mo-zu-bian-yi) | 
-| Ubuntu  | [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/linux_compile_gpt.md), [AIO-3399ProC](../../主板/AIO-3399ProC/linux_compile_gpt.md) | -->
+| Android9.0  | [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/software_development/android/android_compile_firmware.md#xian-shi-ping-dm-m10r800-v2-mipi-ping-mo-zu-bian-yi), [AIO-3399ProC](../../主板/AIO-3399ProC/software_development/android/android_compile_firmware.md#xian-shi-ping-dm-m10r800-v2-mipi-ping-mo-zu-bian-yi) |
+| Ubuntu  | [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/software_development/linux/linux_compile.md), [AIO-3399ProC](../../主板/AIO-3399ProC/software_development/linux/linux_compile.md) | -->
 
 <!-- ### RV1126_RV1109 系列
 

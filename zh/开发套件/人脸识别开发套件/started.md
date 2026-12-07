@@ -71,9 +71,9 @@ A：闪退问题一般只出现在 1.0.7.1 版本，主要是由算法模型占�
 
 Q：无法 adb 连接进行 debug？
 
-A：[AIO-3399J ADB 使用](../../主板/AIO-3399J/adb_use.md)
+A：[AIO-3399J ADB 使用](../../主板/AIO-3399J/hardware_usage/android_adb_use.md)
 
-A：[AIO-3399C ADB 使用](../../主板/AIO-3399C/adb_use.md)
+A：[AIO-3399C ADB 使用](../../主板/AIO-3399C/hardware_usage/android_adb_use.md)
 
 Q：USB3.0 上层口无法识别？
 

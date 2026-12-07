@@ -1,0 +1,8 @@
+{
+  "title": "Android Development",
+  "pages": [
+    "android_prepare_compile_android.md",
+    "android_compile_firmware.md",
+    "android_customize_firmware.md"
+  ]
+}

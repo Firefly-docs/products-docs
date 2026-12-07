@@ -1,0 +1,94 @@
+# Accessories & Modules
+
+**ROC-RK3399-PC** can be used with the following camera modules, display modules and communication modules. Actual support depends on the compatibility list and the specific model.
+
+
+
+
+
+
+
+<CodeBlockTabs defaultValue="camera">
+  <CodeBlockTabsList>
+    <CodeBlockTabsTrigger value="camera">Camera Modules</CodeBlockTabsTrigger>
+    <CodeBlockTabsTrigger value="display">Display Modules</CodeBlockTabsTrigger>
+  </CodeBlockTabsList>
+
+  <CodeBlockTab value="camera">
+## Camera Modules [step]
+
+Firefly provides MIPI camera modules for image capture and AI vision applications. The table below is scoped to the current platform and summarizes the cameras (listed by sensor model) whose drivers have been adapted and debugged on each board in the current SDK:
+
+> In the table, `√` only means the driver has been adapted and debugged under the current SDK device tree, **and does not mean IQ (image quality) has been tuned**. Actual image results such as auto exposure, white balance and noise reduction depend on the corresponding ISP/IQ configuration and must be confirmed with the SDK in use.
+>
+> The following is primarily based on Linux systems. For Android systems, please confirm based on the device tree configuration of the actual SDK.
+>
+> `—` means the SDK has not completed adaptation verification, which does not necessarily mean the hardware is incompatible.
+
+Only the following three cameras are for sale. The sensor-to-product mapping is as follows:
+
+- IMX415 → [800W CAM-8MS1M (IMX415)](../../Accessories/IMX415/started.md)
+- XC7160 → [800W single-lens camera CAM-8MS1M](../../Accessories/CAM-8MS1M/started.md)
+- gc2053/gc2093 → [2MP dual-lens camera CAM-2MS2MF](../../Accessories/CAM-2MS2MF/started.md)
+
+Other sensors/cameras are only covered by adaptation notes and are not sold by Firefly. If you need to purchase one, please source the camera and its matching FPC cable yourself.
+
+
+In the tables below, the bold row marked with ★ is the row of the current model.
+
+
+**RK3399**
+
+| Board | [IMX415](../../Accessories/IMX415/started.md) | [XC7160](../../Accessories/CAM-8MS1M/started.md) | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
+| ---- | ---- | ---- | ---- |
+| AIO-3399C | — | — | — |
+| AIO-3399J | — | √ | — |
+| Face-RK3399 | — | — | — |
+| Firefly-RK3399 | — | — | — |
+| Core-3399-JD4 (AIO-3399JD4 kit) | — | √ | — |
+| **★ ROC-RK3399-PC** | **—** | **—** | **—** |
+| ROC-RK3399-PC-PLUS | — | √ | — |
+| ROC-RK3399-PC Pro | — | √ | — |
+
+
+  </CodeBlockTab>
+
+  <CodeBlockTab value="display">
+## Display Modules [step]
+
+Firefly has adapted the following displays. Only the **DM-M10R800-V3S** (10.1" 800×1280 MIPI screen) is for sale; the screens corresponding to all other columns in the table are not sold and only provide corresponding device tree (DTS) configurations as reference, so please prepare the screen yourself if needed.
+
+> The following is primarily based on Linux systems. For Android systems, please confirm based on the device tree configuration of the actual SDK.
+>
+> In the table, `√` means the current SDK device tree has completed adaptation and debug verification; `—` means the SDK has not completed adaptation verification, which does not necessarily mean the hardware is incompatible.
+
+Adapted screen models:
+
+- **DM-M10R800-V3S**: 10.1" / 800×1280 / MIPI, for sale
+- NE156QUM-N66: 15.6" / 4K / EDP, not sold (DTS reference only)
+- 156FHM-T06: 15.6" / 1080P / EDP, not sold (DTS reference only)
+- 10.1" 1080P dual-channel LVDS screen: not sold (DTS reference only)
+- 10.1" 800×1280 single-channel LVDS screen: not sold (DTS reference only)
+
+
+In the tables below, the bold row marked with ★ is the row of the current model.
+
+
+**RK3399**
+
+| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) |
+| ---- | ---- |
+| AIO-3399C | √ |
+| AIO-3399J | — |
+| Face-RK3399 | — |
+| Firefly-RK3399 | — |
+| Core-3399-JD4 (AIO-3399JD4 kit) | — |
+| **★ ROC-RK3399-PC** | **—** |
+| ROC-RK3399-PC-PLUS | √ |
+| ROC-RK3399-PC Pro | √ |
+
+
+  </CodeBlockTab>
+
+
+</CodeBlockTabs>

@@ -96,9 +96,9 @@ EG25-G 是移远通信专为 M2M 和 IoT 领域而设计的 LTE Cat 4 无线通�
 | RK3128 | [Firefly-RK3128](../../主板/Firefly-RK3128/upgrade_firmware.md), [AIO-3128C](../../主板/AIO-3128C/upgrade_firmware.md)  |  |
 | RK3288 | [Firefly-RK3288](../../主板/Firefly-RK3288/upgrade_firmware.md), [AIO-3288J](../../主板/AIO-3288J/upgrade_firmware.md),  [AIO-3288C](../../主板/AIO-3288C/upgrade_firmware.md) | [Firefly-RK3288](../../主板/Firefly-RK3288/upgrade_firmware_sd.md), [AIO-3288J](../../主板/AIO-3288J/upgrade_firmware_sd.md), [AIO-3288C](../../主板/AIO-3288C/upgrade_firmware_sd.md) |
 |RK3308| [ROC-RK3308-CC](../../主板/ROC-RK3308-CC/burning_firmware.md), [ROC-RK3308B-CC-PLUS](../../主板/ROC-RK3308B-CC-PLUS/burning_firmware.md) ||
-| RK3328 | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/flash_emmc.md), [ROC-RK3328-PC](../../主板/ROC-RK3328-PC/upgrade_firmware.md)  | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/flash_sd.md) |
-|RK3399|[Firefly-RK3399](../../主板/Firefly-RK3399/02-upgrade_table.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/03-upgrade_firmware.md) <br> [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/03-upgrade_firmware.md), [AIO-3399JD4](../../主板/AIO-3399JD4/03-upgrade_firmware.md), [AIO-3399J](../../主板/AIO-3399J/03-upgrade_firmware.md) <br> [AIO-3399C](../../主板/AIO-3399C/03-upgrade_firmware.md) | [Firefly-RK3399](../../主板/Firefly-RK3399/05-upgrade_firmware_sd.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/05-upgrade_firmware_sd.md) <br> [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/05-upgrade_firmware_sd.md), [AIO-3399JD4](../../主板/AIO-3399JD4/05-upgrade_firmware_sd.md), [AIO-3399J](../../主板/AIO-3399J/05-upgrade_firmware_sd.md) <br> [AIO-3399C](../../主板/AIO-3399C/05-upgrade_firmware_sd.md) | 
-|RK3399Pro|[AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/03-upgrade_firmware.md), [AIO-3399ProC](../../主板/AIO-3399ProC/03-upgrade_firmware.md)| [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/05-upgrade_firmware_sd.md), [AIO-3399ProC](../../主板/AIO-3399ProC/05-upgrade_firmware_sd.md) |
+| RK3328 | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/getting_started/firmware_upgrade/upgrade_firmware.md), [ROC-RK3328-PC](../../主板/ROC-RK3328-PC/getting_started/firmware_upgrade/upgrade_firmware.md)  | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/getting_started/firmware_upgrade/upgrade_firmware_sd.md) |
+|RK3399|[Firefly-RK3399](../../主板/Firefly-RK3399/getting_started/firmware_upgrade/upgrade_firmware.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/getting_started/firmware_upgrade/upgrade_firmware.md) <br> [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3399JD4](../../核心板/Core-3399-JD4/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3399J](../../主板/AIO-3399J/getting_started/firmware_upgrade/upgrade_firmware.md) <br> [AIO-3399C](../../主板/AIO-3399C/getting_started/firmware_upgrade/upgrade_firmware.md) | [Firefly-RK3399](../../主板/Firefly-RK3399/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/getting_started/firmware_upgrade/upgrade_firmware_sd.md) <br> [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3399JD4](../../核心板/Core-3399-JD4/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3399J](../../主板/AIO-3399J/getting_started/firmware_upgrade/upgrade_firmware_sd.md) <br> [AIO-3399C](../../主板/AIO-3399C/getting_started/firmware_upgrade/upgrade_firmware_sd.md) |
+|RK3399Pro|[AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3399ProC](../../主板/AIO-3399ProC/getting_started/firmware_upgrade/upgrade_firmware.md)| [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3399ProC](../../主板/AIO-3399ProC/getting_started/firmware_upgrade/upgrade_firmware_sd.md) |
 -->
 
 | 主控 | USB 线刷 | SD 卡升级 |
@@ -148,28 +148,27 @@ EG25-G 是移远通信专为 M2M 和 IoT 领域而设计的 LTE Cat 4 无线通�
 
 |  系统   |  板卡型号 | 
 |  ----  | ----  | 
-| Android7.1 | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/android_compile_android7.md)|
-|Android8.1 | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/android_compile_android8.md) |
-| Android10.0  | [ROC-RK3328-PC](../../主板/ROC-RK3328-PC/android_compile_android10.md) | 
-| Ubuntu | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/linux_compile.md), [ROC-RK3328-PC](../../主板/ROC-RK3328-PC/linux_compile.md) |
+| Android7.1 | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/software_development/android/android_compile_firmware.md)|
+|Android8.1 | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/software_development/android/android_compile_firmware.md) |
+| Ubuntu | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/software_development/linux/linux_compile.md), [ROC-RK3328-PC](../../主板/ROC-RK3328-PC/software_development/linux/linux_compile.md) |
 -->
 
 <!--
 ### RK3399 系列
 |  系统   |  板卡型号 | 
 |  ----  | ----  | 
-| Android7.1 Industry | [Firefly-RK3399](../../主板/Firefly-RK3399/compile_android7.1_industry_firmware.md#gong-ban-bian-yi), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/compile_android7.1_industry_firmware.md#gong-ban-bian-yi), [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/compile_android7.1_industry_firmware.md#gong-ban-bian-yi), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC-Pro/compile_android7.1_industry_firmware.md#gong-ban-bian-yi), [AIO-3399JD4](../../主板/AIO-3399JD4/compile_android7.1_industry_firmware.md#gong-ban-bian-yi), [AIO-3399J](../../主板/AIO-3399J/compile_android7.1_industry_firmware.md#gong-ban-bian-yi), [AIO-3399C](../../主板/AIO-3399C/compile_android7.1_industry_firmware.md#gong-ban-bian-yi), [Face-RK3399](../../主板/Face-RK3399/compile_android_firmware.md#wan-zheng-bian-yi-face-rk3399) | 
-| Android10.0 | [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/compile_android10.0_firmware.md#gong-ban-bian-yi), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC-Pro/compile_android10.0_firmware.md#gong-ban-bian-yi),[AIO-3399J](../../主板/AIO-3399J/compile_android10.0_firmware.md#gong-ban-bian-yi), [AIO-3399C](../../主板/AIO-3399C/compile_android10.0_firmware.md#gong-ban-bian-yi) | 
-| Ubuntu | [Firefly-RK3399](../../主板/Firefly-RK3399/linux_compile_gpt.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/linux_compile_gpt.md), [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/linux_compile_gpt.md), [AIO-3399JD4](../../主板/AIO-3399JD4/linux_compile_gpt.md), [AIO-3399J](../../主板/AIO-3399J/linux_compile_gpt.md), [AIO-3399C](../../主板/AIO-3399C/linux_compile_gpt.md) | 
-| Buildroot | [Firefly-RK3399](../../主板/Firefly-RK3399/buildroot_compile.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/buildroot_compile.md), [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/buildroot_compile.md), [AIO-3399JD4](../../主板/AIO-3399JD4/buildroot_compile.md), [AIO-3399J](../../主板/AIO-3399J/buildroot_compile.md), [AIO-3399C](../../主板/AIO-3399C/buildroot_compile.md) | 
+| Android7.1 Industry | [Firefly-RK3399](../../主板/Firefly-RK3399/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC%20Pro/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [AIO-3399JD4](../../核心板/Core-3399-JD4/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [AIO-3399J](../../主板/AIO-3399J/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [AIO-3399C](../../主板/AIO-3399C/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [Face-RK3399](../../主板/Face-RK3399/software_development/android/android_compile_firmware.md) |
+| Android10.0 | [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [ROC-RK3399-PC-Pro](../../主板/ROC-RK3399-PC%20Pro/software_development/android/android_compile_firmware.md#gong-ban-bian-yi),[AIO-3399J](../../主板/AIO-3399J/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [AIO-3399C](../../主板/AIO-3399C/software_development/android/android_compile_firmware.md#gong-ban-bian-yi) |
+| Ubuntu | [Firefly-RK3399](../../主板/Firefly-RK3399/software_development/linux/linux_compile.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/software_development/linux/linux_compile.md), [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/software_development/linux/linux_compile.md), [AIO-3399JD4](../../核心板/Core-3399-JD4/software_development/linux/linux_compile.md), [AIO-3399J](../../主板/AIO-3399J/software_development/linux/linux_compile.md), [AIO-3399C](../../主板/AIO-3399C/software_development/linux/linux_compile.md) |
+| Buildroot | [Firefly-RK3399](../../主板/Firefly-RK3399/software_development/linux/buildroot_compile.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/software_development/linux/buildroot_compile.md), [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/software_development/linux/buildroot_compile.md), [AIO-3399JD4](../../核心板/Core-3399-JD4/software_development/linux/buildroot_compile.md), [AIO-3399J](../../主板/AIO-3399J/software_development/linux/buildroot_compile.md), [AIO-3399C](../../主板/AIO-3399C/software_development/linux/buildroot_compile.md) |
 -->
 
 <!--
 ### RK3399Pro 系列
 |  系统   |  板卡型号 | 
 |  ----  | ----  | 
-| Android9.0 | [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/compile_android9.0_firmware.md#gong-ban-bian-yi), [AIO-3399ProC](../../主板/AIO-3399ProC/compile_android9.0_firmware.md#gong-ban-bian-yi) | 
-| Ubuntu | [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/linux_compile_gpt.md), [AIO-3399ProC](../../主板/AIO-3399ProC/linux_compile_gpt.md) |
+| Android9.0 | [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/software_development/android/android_compile_firmware.md#gong-ban-bian-yi), [AIO-3399ProC](../../主板/AIO-3399ProC/software_development/android/android_compile_firmware.md#gong-ban-bian-yi) |
+| Ubuntu | [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/software_development/linux/linux_compile.md), [AIO-3399ProC](../../主板/AIO-3399ProC/software_development/linux/linux_compile.md) |
 --> 
 <!-- 
 ### RK3566 系列

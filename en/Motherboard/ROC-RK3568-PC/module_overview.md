@@ -3,16 +3,21 @@
 **ROC-RK3568-PC** can be used with the following accessories and modules. Click the links for details. Actual support depends on the specific model.
 
 
+
+
+
 <CodeBlockTabs defaultValue="camera">
   <CodeBlockTabsList>
     <CodeBlockTabsTrigger value="camera">Camera Modules</CodeBlockTabsTrigger>
     <CodeBlockTabsTrigger value="display">Display Modules</CodeBlockTabsTrigger>
+    <CodeBlockTabsTrigger value="cellular">Cellular Modules</CodeBlockTabsTrigger>
+    <CodeBlockTabsTrigger value="wireless">Wireless Modules</CodeBlockTabsTrigger>
   </CodeBlockTabsList>
 
   <CodeBlockTab value="camera">
 ## Camera Modules [step]
 
-Firefly provides MIPI camera modules for image capture and AI vision applications. The tables below are grouped by platform and summarize the cameras (listed by sensor model) whose drivers have been adapted and debugged on each board in the current SDK:
+Firefly provides MIPI camera modules for image capture and AI vision applications. The table below is scoped to the current platform and summarizes the cameras (listed by sensor model) whose drivers have been adapted and debugged on each board in the current SDK:
 
 > In the table, `√` only means the driver has been adapted and debugged under the current SDK device tree, **and does not mean IQ (image quality) has been tuned**. Actual image results such as auto exposure, white balance and noise reduction depend on the corresponding ISP/IQ configuration and must be confirmed with the SDK in use.
 >
@@ -28,50 +33,9 @@ Only the following three cameras are for sale. The sensor-to-product mapping is 
 
 Other sensors/cameras are only covered by adaptation notes and are not sold by Firefly. If you need to purchase one, please source the camera and its matching FPC cable yourself.
 
-<CodeBlockTabs defaultValue="rk356x">  <CodeBlockTabsList>
-    <CodeBlockTabsTrigger value="rk3588">RK3588</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rk3576">RK3576</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rk3572">RK3572</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rk356x">RK356X</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rk3506">RK3506</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rv1126">RV1126</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rv1126b">RV1126B</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="k3">K3</CodeBlockTabsTrigger>
-  </CodeBlockTabsList>
 
-  <CodeBlockTab value="rk3588">
+In the tables below, the bold row marked with ★ is the row of the current model.
 
-**RK3588**
-
-| Board | [IMX415](../../Accessories/IMX415/started.md) | IMX586 | [XC7160](../../Accessories/CAM-8MS1M/started.md) | SC3336 | IMX335 | OS04A10 | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| AIO-3588Q | √ | √ | √ | — | — | — | — |
-| ITX-3588 | √ | √ | √ | — | — | — | — |
-| AIO-3588L | √ | √ | √ | — | — | — | — |
-| AIO-3588JD4 | √ | — | — | — | — | — | — |
-| AIO-3588SG | √ | — | √ | — | — | — | — |
-| AIO-3588SJD4-AI | √ | — | — | — | — | — | — |
-| AIO-3588SJD4 | √ | — | √ | — | — | — | — |
-| ROC-3588S-PC | √ | √ | √ | — | — | — | √ |
-
-  </CodeBlockTab>
-
-  <CodeBlockTab value="rk3576">
-
-**RK3576**
-
-| Board | [IMX415](../../Accessories/IMX415/started.md) | IMX586 | [XC7160](../../Accessories/CAM-8MS1M/started.md) | SC3336 | IMX335 | OS04A10 | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| AIO-3576C | √ | — | √ | — | — | — | — |
-| AIO-3576JD4 | √ | — | √ | — | — | — | — |
-| AIO-3576Q | √ | — | √ | — | — | — | — |
-| AIO-3576Q38 | √ | √ | √ | — | — | — | — |
-| EXT-ICORE-3576Q38 | √ | — | √ | √ | √ | — | — |
-| ROC-RK3576-PC | √ | — | √ | — | — | — | — |
-
-  </CodeBlockTab>
-
-  <CodeBlockTab value="rk356x">
 
 **RK356X**
 
@@ -81,69 +45,10 @@ Other sensors/cameras are only covered by adaptation notes and are not sold by F
 | ROC-RK3566-PC | √ | — | √ | — | — | — | √ |
 | AIO-3568J | √ | — | √ | — | — | — | √ |
 | ITX-3568Q | √ | — | √ | — | — | — | √ |
+| **★ ROC-RK3568-PC** | **—** | **—** | **√** | **—** | **—** | **—** | **√** |
 | ROC-RK3568-PC-SE | √ | — | √ | — | — | — | √ |
 
-  </CodeBlockTab>
 
-  <CodeBlockTab value="rk3506">
-
-**RK3506**
-
-No camera sensors have been confirmed and adapted on this platform yet.
-
-| Board | [IMX415](../../Accessories/IMX415/started.md) | IMX586 | [XC7160](../../Accessories/CAM-8MS1M/started.md) | SC3336 | IMX335 | OS04A10 | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| ROC-RK3506-PC | — | — | — | — | — | — | — |
-
-  </CodeBlockTab>
-
-  <CodeBlockTab value="rv1126">
-
-**RV1126**
-
-| Board | [IMX415](../../Accessories/IMX415/started.md) | IMX586 | [XC7160](../../Accessories/CAM-8MS1M/started.md) | SC3336 | IMX335 | OS04A10 | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| CAM-C1126S2U | — | — | — | — | — | — | √ |
-| C40PL | — | — | — | — | — | √ | — |
-
-  </CodeBlockTab>
-
-  <CodeBlockTab value="rv1126b">
-
-**RV1126B**
-
-| Board | [IMX415](../../Accessories/IMX415/started.md) | IMX586 | [XC7160](../../Accessories/CAM-8MS1M/started.md) | SC3336 | IMX335 | OS04A10 | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| AIO-1126BJD4 | √ | √ | √ | — | — | √ | — |
-| AIO-1126BQ38 | √ | √ | √ | — | — | √ | — |
-| CAM-1126BQ38 | √ | — | — | √ | √ | — | — |
-| AIO-1126BJD4V0 | √ | — | — | — | — | √ | — |
-| AIO-1126BJD4V0 (old carrier board) | √ | — | — | — | — | √ | — |
-
-  </CodeBlockTab>
-
-  <CodeBlockTab value="k3">
-
-**K3**
-
-| Board | [IMX415](../../Accessories/IMX415/started.md) | IMX586 | [XC7160](../../Accessories/CAM-8MS1M/started.md) | SC3336 | IMX335 | OS04A10 | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| CORE-K3JD4 | — | — | — | — | — | — | — |
-| ITX-K3L | √ | — | — | — | — | — | — |
-| AIBOX-K3 | — | — | — | — | — | — | — |
-
-  </CodeBlockTab>
-
-  <CodeBlockTab value="rk3572">
-
-**RK3572**
-
-| Board | [IMX415](../../Accessories/IMX415/started.md) | IMX586 | [XC7160](../../Accessories/CAM-8MS1M/started.md) | SC3336 | IMX335 | OS04A10 | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Firefly-R3572A | √ | — | √ | — | — | — | — |
-
-  </CodeBlockTab>
-</CodeBlockTabs>
   </CodeBlockTab>
 
   <CodeBlockTab value="display">
@@ -163,50 +68,9 @@ Adapted screen models:
 - 10.1" 1080P dual-channel LVDS screen: not sold (DTS reference only)
 - 10.1" 800×1280 single-channel LVDS screen: not sold (DTS reference only)
 
-<CodeBlockTabs defaultValue="rk356x">  <CodeBlockTabsList>
-    <CodeBlockTabsTrigger value="rk3588">RK3588</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rk3576">RK3576</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rk3572">RK3572</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rk356x">RK356X</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rk3506">RK3506</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rv1126">RV1126</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="rv1126b">RV1126B</CodeBlockTabsTrigger>
-    <CodeBlockTabsTrigger value="k3">K3</CodeBlockTabsTrigger>
-  </CodeBlockTabsList>
 
-  <CodeBlockTab value="rk3588">
+In the tables below, the bold row marked with ★ is the row of the current model.
 
-**RK3588**
-
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| AIO-3588Q | √ | — | √ | — | — |
-| ITX-3588 | √ | — | — | — | — |
-| AIO-3588L | √ | — | — | — | — |
-| AIO-3588JD4 | — | — | — | — | — |
-| AIO-3588SG | √ | √ | — | — | — |
-| AIO-3588SJD4-AI | — | — | — | — | — |
-| AIO-3588SJD4 | √ | — | — | — | — |
-| ROC-3588S-PC | √ | — | — | — | — |
-
-  </CodeBlockTab>
-
-  <CodeBlockTab value="rk3576">
-
-**RK3576**
-
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| AIO-3576C | √ | √ | — | √ | √ |
-| AIO-3576JD4 | — | — | — | — | — |
-| AIO-3576Q | √ | — | — | — | — |
-| AIO-3576Q38 | — | — | — | — | — |
-| EXT-ICORE-3576Q38 | √ | — | — | — | — |
-| ROC-RK3576-PC | √ | — | — | — | — |
-
-  </CodeBlockTab>
-
-  <CodeBlockTab value="rk356x">
 
 **RK356X**
 
@@ -216,66 +80,77 @@ Adapted screen models:
 | ROC-RK3566-PC | √ | — | — | — | — |
 | AIO-3568J | √ | — | √ | — | — |
 | ITX-3568Q | √ | — | — | — | √ |
+| **★ ROC-RK3568-PC** | **√** | **—** | **—** | **—** | **—** |
 | ROC-RK3568-PC-SE | √ | — | √ | — | — |
 
-  </CodeBlockTab>
-
-  <CodeBlockTab value="rk3506">
-
-**RK3506**
-
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| ROC-RK3506-PC | √ | — | — | — | — |
 
   </CodeBlockTab>
 
-  <CodeBlockTab value="rv1126">
+  <CodeBlockTab value="cellular">
+## Cellular Modules [step]
 
-**RV1126**
+Firefly provides 4G/5G cellular modules for mobile network access: the 4G modules (EC200T/EC20/EC25/EG25) are all Mini PCIe; among the 5G modules, RM500Q-GL, RM500U and RM520N-GL are M.2, and RG200U-CN is Mini PCIe. The table below is scoped to the current platform and lists, per board, the support status of each module:
 
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| CAM-C1126S2U | √ | — | — | — | — |
-| C40PL | √ | — | — | — | — |
+<Callout title="How to read the ticks" type="info">
 
-  </CodeBlockTab>
+In the table, `√` means the corresponding board has a place where the module can be installed.
 
-  <CodeBlockTab value="rv1126b">
+</Callout>
 
-**RV1126B**
+The relationship between on-sale cellular modules and their product pages:
 
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| AIO-1126BJD4 | √ | — | — | — | — |
-| AIO-1126BQ38 | √ | — | — | — | — |
-| CAM-1126BQ38 | — | — | — | — | — |
-| AIO-1126BJD4V0 | √ | — | — | — | — |
-| AIO-1126BJD4V0 (old carrier board) | √ | — | — | — | — |
+- EC20 → [EC20 4G-LTE Module](../../Accessories/EC20/started.md)
+- EG25-G → [EG25-G 4G Module](../../Accessories/EG25/started.md)
+- RM500Q-GL → [RM500Q-GL 5G Module](../../Accessories/RM500Q-GL-5G/started.md)
 
-  </CodeBlockTab>
+> EC200T, EC25, RM500U, RM520N-GL and RG200U-CN have no independent accessory documentation for now (EC200T's module parameters are only recorded in some platforms' wireless module docs); please refer to the official mounting instructions of the corresponding module.
 
-  <CodeBlockTab value="k3">
 
-**K3**
+In the tables below, the bold row marked with ★ is the row of the current model.
 
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| CORE-K3JD4 | — | — | — | — | — |
-| ITX-K3L | √ | — | — | — | — |
-| AIBOX-K3 | — | — | — | — | — |
+**RK356X**
 
-  </CodeBlockTab>
+| Board | EC200T | [EC20](../../Accessories/EC20/started.md) | EC25 | [EG25](../../Accessories/EG25/started.md) | [RM500Q-GL](../../Accessories/RM500Q-GL-5G/started.md) | RM500U | RM520N-GL | RG200U-CN |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| AIO-3566JD4 | √ | √ | √ | √ | — | — | — | — |
+| ROC-RK3566-PC | — | — | — | — | — | — | — | — |
+| AIO-3568J | √ | √ | √ | √ | — | — | — | — |
+| ITX-3568Q | √ | √ | √ | √ | √ | √ | √ | — |
+| **★ ROC-RK3568-PC** | **—** | **—** | **—** | **—** | **—** | **—** | **—** | **—** |
+| ROC-RK3568-PC-SE | √ | √ | √ | √ | — | — | — | — |
 
-  <CodeBlockTab value="rk3572">
-
-**RK3572**
-
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| Firefly-R3572A | √ | — | — | — | — |
 
   </CodeBlockTab>
-</CodeBlockTabs>
+
+  <CodeBlockTab value="wireless">
+## Wireless Modules [step]
+
+Firefly provides the following wireless expansion modules for Wi-Fi/Bluetooth expansion. The table below is scoped to the current platform and lists, per board, the support status of each module:
+
+<Callout title="How to read the ticks" type="info">
+
+In the table, `√` means the corresponding board has a place where the module can be installed.
+
+</Callout>
+
+The relationship between on-sale wireless modules and their product pages:
+
+- WXT14R2201 → [WXT14R2201 WiFi/BT Module](../../Accessories/WXT14R2201/started.md)
+
+
+In the tables below, the bold row marked with ★ is the row of the current model.
+
+**RK356X**
+
+| Board | [WXT14R2201](../../Accessories/WXT14R2201/started.md) |
+| ---- | ---- |
+| AIO-3566JD4 | — |
+| ROC-RK3566-PC | — |
+| AIO-3568J | — |
+| ITX-3568Q | — |
+| **★ ROC-RK3568-PC** | **—** |
+| ROC-RK3568-PC-SE | — |
+
+
   </CodeBlockTab>
 </CodeBlockTabs>

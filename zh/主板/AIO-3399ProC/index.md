@@ -1,41 +1,12 @@
 # 产品简介
-- [接口定义](started.md)
-- [Debug 使用](debug.md)
+- [简介](product_introduction/index.md)
 # 上手指南
-- [介绍](01-bootmode.md)
-- [使用USB线缆升级固件](loader_mode.md)
-- [使用 SD 卡升级固件](05-upgrade_firmware_sd.md)
-# Linux开发
-- [编译 Linux 固件](linux_compile_gpt.md)
-- [技术案例](more_technical_cases_show.md)
-# Android开发
-- [ADB 使用](adb_use.md)
-- [编译环境搭建](prepare_compile_android.md)
-- [编译 Android9.0 固件](compile_android9.0_firmware.md)
-- [<font color="red">NPU使用</font>](usage_npu.md)
-# 驱动开发
-- [ADC 使用](driver_adc.md)
-- [GPIO 使用](driver_gpio.md)
-- [I2C 使用](driver_i2c.md)
-- [IR 使用](driver_ir.md)
-- [LCD使用](driver_lcd.md)
-- [LED 使用](driver_led.md)
-- [MIPI CSI 使用](driver_mipi_csi.md)
-- [RTC 使用](driver_rtc.md)
-- [PWM 使用](driver_pwm.md)
-- [SPI 使用](driver_spi.md)
-- [定时器使用](driver_timer.md)
-- [UART 使用](driver_uart.md)
-- [CAN 使用](driver_can.md)
-# 配件
-- [串口模块](module_serial.md)
-- [屏幕模组](module_display.md)
-- [摄像头模组](module_camera.md)
-- [无线模块](module_wireless.md)
-- [电源适配器](module_12V_adapter.md)
-- [[红外遥控器](https://store.t-firefly.com/goods.php?id=17)](module_ir.md)
-- [散热套件](module_cooling.md)
-# 其他
-- [U-Boot 使用](uboot_introduction.md)
-# 常见问题解答
-- [FAQs](faqs.md)
+- [上手指南](getting_started/index.md)
+# 软件开发使用
+- [软件开发使用](software_development/index.md)
+# 硬件功能使用
+- [硬件功能使用](hardware_usage/index.md)
+# AI
+- [AI](ai/index.md)
+# 配件与模组
+- [配件与模组](module_overview.md)

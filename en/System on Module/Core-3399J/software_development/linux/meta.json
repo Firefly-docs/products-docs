@@ -1,0 +1,7 @@
+{
+  "title": "Linux Development",
+  "pages": [
+    "linux_compile.md",
+    "linux_technical_cases.md"
+  ]
+}

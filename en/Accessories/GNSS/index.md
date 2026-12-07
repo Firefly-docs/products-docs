@@ -1,2 +1,2 @@
 # Quick Start
-- [1. Introduction](started.md)
+- [GNSS Positioning Module](started.md)

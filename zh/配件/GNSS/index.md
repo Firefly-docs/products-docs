@@ -1,2 +1,2 @@
 # 产品教程
-- [产品介绍](started.md)
+- [GNSS 定位模块](started.md)
