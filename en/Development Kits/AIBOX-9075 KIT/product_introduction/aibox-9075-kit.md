@@ -7,7 +7,7 @@ The AIBOX-9075 development kit is equipped with the Qualcomm IQ-9075 processor, 
 
 <center>
 
-<img alt="" src="../../../../qcom_img/AIBOX-9075/aibox-9075-kit.jpg" width="700">
+<img alt="" src="../../../../qcom_img/AIBOX-9075/aibox-9075-kit.jpg" width="400">
 </center>
 
 ## Interface Description

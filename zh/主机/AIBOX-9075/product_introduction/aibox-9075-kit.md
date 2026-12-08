@@ -7,7 +7,7 @@ AIBOX-9075 开发套件搭载高通 IQ-9075 处理器，峰值算力 200 TOPS，
 
 <center>
 
-<img alt="" src="../../../../qcom_img/AIBOX-9075/aibox-9075-kit.jpg" width="700">
+<img alt="" src="../../../../qcom_img/AIBOX-9075/aibox-9075-kit.jpg" width="400">
 </center>
 
 ## 接口描述
