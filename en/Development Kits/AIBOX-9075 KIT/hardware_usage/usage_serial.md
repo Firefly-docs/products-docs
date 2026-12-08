@@ -1,6 +1,6 @@
 # RS485 Usage
 
-AIBOX-9075-KIT has 2 RS485 serial.
+AIBOX-9075 has 2 RS485 serial.
 
 The device node of RS485_1 is "/dev/ttyHS1"; and the device node of RS485_2 is "/dev/ttyHS3".
 

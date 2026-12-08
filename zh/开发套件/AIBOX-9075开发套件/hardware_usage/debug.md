@@ -8,7 +8,7 @@ Debug 串口在调试和排查问题时非常有用，特别是在图形界面�
 
 <center>
 
-<img alt="" src="../../../../qcom_img/AIBOX-9075-KIT/debug_console.jpg" width="800">
+<img alt="" src="../../../../qcom_img/AIBOX-9075/debug_console.jpg" width="800">
 </center>
 
 ## 驱动安装
@@ -16,7 +16,7 @@ Debug 串口在调试和排查问题时非常有用，特别是在图形界面�
 我们使用的串口转 USB 芯片是 CH342。
 
 Linux 电脑无需安装驱动。  
-Windows 电脑需要安装驱动，前往 [下载地址](https://community.t-firefly.com/doc/download/420) 下载 `CH343SER.EXE`。双击运行，点击安装驱动即可。
+Windows 电脑需要安装驱动，前往 [下载地址](https://community.t-firefly.com/doc/download/407) 下载 `CH343SER.EXE`。双击运行，点击安装驱动即可。
 
 ## 串口使用
 

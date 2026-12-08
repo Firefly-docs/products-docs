@@ -1,6 +1,6 @@
 # Video Development
 
-AIBOX-9075 KIT default video framework is Gstreamer.
+AIBOX-9075 default video framework is Gstreamer.
 
 ## Available Gst Plugins
 

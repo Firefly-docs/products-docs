@@ -1,6 +1,6 @@
 # RS485 使用
 
-AIBOX-9075开发套件 有 2 个 RS485 接口。
+AIBOX-9075 有 2 个 RS485 接口。
 
 RS485_1 对应系统中的 /dev/ttyHS1; RS485_2 对应系统中的 /dev/ttyHS3。
 

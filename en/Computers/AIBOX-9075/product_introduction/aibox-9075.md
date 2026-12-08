@@ -1,4 +1,4 @@
-# Introduction
+# AIBOX-9075
 
 [Specification](https://download.t-firefly.com/Spec/Computers/AIBOX-9075_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/aibox-9075-industrial-edge-computer) | [Downloads](https://community.t-firefly.com/en/doc/download/407)
 
@@ -7,7 +7,7 @@ AIBOX-9075 is equipped with the Qualcomm IQ-9075 processor, delivering a peak co
 
 <center>
 
-<img alt="" src="../../../../qcom_img/AIBOX-9075/aibox-9075.jpg" width="600">
+<img alt="" src="../../../../qcom_img/AIBOX-9075/aibox-9075.jpg" width="700">
 </center>
 
 ## Interface Description
@@ -38,13 +38,6 @@ AIBOX-9075 is equipped with the Qualcomm IQ-9075 processor, delivering a peak co
 <center>
 
 <img alt="" src="../../../../qcom_img/AIBOX-9075/product_size.jpg" width="800">
-</center>
-
-## 结构尺寸
-
-<center>
-
-<img alt="" src="../../../../qcom_img/AIBOX-9075/size.png" width="800">
 </center>
 
 ## Resources and Support

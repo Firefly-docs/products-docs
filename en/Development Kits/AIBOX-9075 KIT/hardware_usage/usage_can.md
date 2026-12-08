@@ -1,6 +1,6 @@
 # CAN-FD Usage
 
-The AIBOX-9075-KIT provides 2 CAN-FD interfaces (optocoupler isolated) for communication with CAN bus devices.
+The AIBOX-9075 provides 2 CAN-FD interfaces (optocoupler isolated) for communication with CAN bus devices.
 When wiring, connect CAN_H to CAN_H and CAN_L to CAN_L.
 On Ubuntu, run `apt update && apt install can-utils` first to install the test tools. The communication test commands are as follows:
 

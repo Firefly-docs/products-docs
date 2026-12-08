@@ -1,6 +1,6 @@
 # 视频开发
 
-AIBOX-9075开发套件 默认的视频框架为 Gstreamer.
+AIBOX-9075 默认的视频框架为 Gstreamer.
 
 ## 可用 gst 组件
 

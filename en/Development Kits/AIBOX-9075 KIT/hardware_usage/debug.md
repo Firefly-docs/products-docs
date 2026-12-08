@@ -8,7 +8,7 @@ Use USB cable to connect the device `Console` port with PC.
 
 <center>
 
-<img alt="" src="../../../../qcom_img/AIBOX-9075-KIT/debug_console.jpg" width="800">
+<img alt="" src="../../../../qcom_img/AIBOX-9075/debug_console.jpg" width="800">
 </center>
 
 ## Install Driver
@@ -16,7 +16,7 @@ Use USB cable to connect the device `Console` port with PC.
 The serial-to-USB chip is CH342.
 
 Linux PC don't need to install driver.  
-Windows PC needs driver, please download `CH343SER.EXE` from [Download Link](https://community.t-firefly.com/en/doc/download/420). Double click the exe file to install.
+Windows PC needs driver, please download `CH343SER.EXE` from [Download Link](https://community.t-firefly.com/en/doc/download/407). Double click the exe file to install.
 
 ## Usage
 

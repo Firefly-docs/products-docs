@@ -1,4 +1,4 @@
-# 简介
+# AIBOX-9075
 
 [规格书](https://download.t-firefly.com/Spec/Computers/AIBOX-9075_Specification_CN.pdf) | [购买链接](https://item.taobao.com/item.htm?id=1053086279091) | [下载资料](https://community.t-firefly.com/doc/download/407)
 
@@ -7,7 +7,7 @@ AIBOX-9075 搭载高通 IQ-9075 处理器，峰值算力 200 TOPS，13B 大模�
 
 <center>
 
-<img alt="" src="../../../../qcom_img/AIBOX-9075/aibox-9075.jpg" width="600">
+<img alt="" src="../../../../qcom_img/AIBOX-9075/aibox-9075.jpg" width="700">
 </center>
 
 ## 接口描述

@@ -1,10 +1,10 @@
 # Linux 应用编译
 
-这篇教程介绍如何给 AIBOX-9075-KIT 编译应用程序。
+这篇教程介绍如何给 AIBOX-9075 编译应用程序。
 
 ## 本地编译 [step]
 
-AIBOX-9075-KIT 运行 Ubuntu 系统，因此可以直接在设备上通过 apt 安装工具进行软件的编译:
+AIBOX-9075 运行 Ubuntu 系统，因此可以直接在设备上通过 apt 安装工具进行软件的编译:
 ```bash
 sudo apt update
 sudo apt install build-essential

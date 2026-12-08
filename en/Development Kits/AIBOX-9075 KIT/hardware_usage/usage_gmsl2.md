@@ -1,6 +1,6 @@
 # GMSL2 Usage
 
-The AIBOX-9075-KIT provides 2 x GMSL2 4Pin Mini FAKRA interfaces for connecting GMSL2 cameras and other devices.
+The AIBOX-9075 provides 2 x GMSL2 4Pin Mini FAKRA interfaces for connecting GMSL2 cameras and other devices.
 eg: ZYG2-ISX031-E05A-H120, four cameras connected to the same port
 
 ```

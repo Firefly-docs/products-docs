@@ -13,7 +13,7 @@ This tutorial introduces how to download firmware to device through Type-A USB c
 
 ### Get Firmware
 
-You can build firmware from SDK, or download from [Resources Download](https://community.t-firefly.com/en/doc/download/420) (complete firmware).
+You can build firmware from SDK, or download from [Resources Download](https://community.t-firefly.com/en/doc/download/407) (complete firmware).
 
 * Complete firmware
 
@@ -26,20 +26,20 @@ You can build firmware from SDK, or download from [Resources Download](https://c
 ### Install Tools
 * Install USB drivers
 
-  Please download from [USB Driver](https://community.t-firefly.com/en/doc/download/420).  
+  Please download from [USB Driver](https://community.t-firefly.com/en/doc/download/407).  
   There are two drivers. First install Qualcomm USB Driver, double click the exe file to run, accept the EULA and always click "next", finally click "finish".  
   Then install Google USB driver, extract `usb_driver_r13-windows.zip`, right click the `android_winusb.inf` and click "install", always click "confirm".
 
 * Install QTSP
 
-  Please download form [QTSP Tool](https://community.t-firefly.com/en/doc/download/420).  
+  Please download form [QTSP Tool](https://community.t-firefly.com/en/doc/download/407).  
   Extract, then double click `QPST.2.7.496.1.exe`, accept the EULA and always click "next", then click "install", finally click "finish".  
   After installation, the tool we need is C:\Program Files (x86)\Qualcomm\QPST\bin\QFIL.exe  
   Double click QFIL.exe to open it.
 
 * Install Android SDK Platform-Tools
 
-  Download from [Platform Tools](https://community.t-firefly.com/en/doc/download/420).  
+  Download from [Platform Tools](https://community.t-firefly.com/en/doc/download/407).  
   Extract it after download, you will find adb.exe and fastboot.exe
 
 
@@ -55,7 +55,7 @@ You can build firmware from SDK, or download from [Resources Download](https://c
 
 <center>
 
-<img alt="" src="../../../../../qcom_img/AIBOX-9075-KIT/edl_key.jpg" width="700">
+<img alt="" src="../../../../../qcom_img/AIBOX-9075/edl_key.jpg" width="700">
 </center>
 
 ### Software Way
@@ -68,7 +68,7 @@ sudo systemctl reboot edl
 
 <center>
 
-<img alt="" src="../../../../../qcom_img/AIBOX-9075-KIT/download_port.jpg" width="700">
+<img alt="" src="../../../../../qcom_img/AIBOX-9075/download_port.jpg" width="700">
 </center>
 
 ### Check EDL

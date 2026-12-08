@@ -1,5 +1,5 @@
 # RTC 开发
-AIBOX-9075-KIT 搭载有 RTC (Real Time Clock) 芯片。
+AIBOX-9075 搭载有 RTC (Real Time Clock) 芯片。
 
 RTC 芯片是应用最为广泛的消费类电子产品之一，它为电子系统提供精确的时间基准，RTC 芯片大多采用精度较高的晶体振荡器作为时钟源。
 

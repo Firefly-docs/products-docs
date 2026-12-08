@@ -2,16 +2,16 @@
 
 ## 上电开机 [step]
 
-下图即 AIBOX-9075-KIT 的电源接口，请对照实物将电源适配器接入该接口（以产品附带的电源适配器为准）：
+下图即 AIBOX-9075 的电源接口，请对照实物将电源适配器接入该接口（以产品附带的电源适配器为准）：
 
-<center><img alt="AIBOX-9075-KIT 电源接口" src="../../../../common_img/quick_start/dc_12v_bare_board.png" width="202"></center>
+<center><img alt="AIBOX-9075 电源接口" src="../../../../common_img/quick_start/dc_12v_machine.png" width="176"></center>
 
 <Callout title="无法上电开机？" type="warn">若设备带有 auto_pwr 拨码开关，需将其拨到 ON 一侧方可上电开机；若发现无法上电开机，请先检查该开关是否打在 ON 侧。下图开关位置即为正确状态：</Callout>
 
 <center><img alt="auto_pwr 拨码开关正确位置示例" src="../../../../common_img/quick_start/auto_pwr.png" width="1018"></center>
 
 
-AIBOX-9075-KIT 接通电源后即开机，上电过程会看到开机 logo：
+AIBOX-9075 接通电源后即开机，上电过程会看到开机 logo：
 
 <Callout title="提示" type="info">NVIDIA 平台产品显示 NVIDIA logo；部分平台可能无开机 logo，以实际显示为准。</Callout>
 

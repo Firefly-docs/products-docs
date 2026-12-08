@@ -12,7 +12,7 @@ sudo systemctl reboot bootloader
 
 <center>
 
-<img alt="" src="../../../../../qcom_img/AIBOX-9075-KIT/download_port.jpg" width="700">
+<img alt="" src="../../../../../qcom_img/AIBOX-9075/download_port.jpg" width="700">
 </center>
 
 打开 Windows 终端 (PowerShell)，前往之前下载的 Android Platform Tools 的位置，执行 `.\fastboot.exe devices`。如果设备成功进入 bootloader 模式，此时 fastboot 工具应该会显示一个设备：

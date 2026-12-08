@@ -13,7 +13,7 @@ sudo systemctl reboot bootloader
 
 <center>
 
-<img alt="" src="../../../../../qcom_img/AIBOX-9075-KIT/download_port.jpg" width="700">
+<img alt="" src="../../../../../qcom_img/AIBOX-9075/download_port.jpg" width="700">
 </center>
 
 Open the Windows terminal (PowerShell), navigate to the location of Android Platform Tools, then run `.\fastboot.exe devices`. If the device enters the bootloader mode successfully, fastboot will show a detected device:

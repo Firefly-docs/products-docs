@@ -1,10 +1,10 @@
 # Linux Application Compile
 
-This tutorial introduces how to compile programs for AIBOX-9075-KIT.
+This tutorial introduces how to compile programs for AIBOX-9075.
 
 ## Local Compile [step]
 
-AIBOX-9075-KIT runs Ubuntu system, so you can use apt to install tools on device for software development:
+AIBOX-9075 runs Ubuntu system, so you can use apt to install tools on device for software development:
 ```bash
 sudo apt update
 sudo apt install build-essential

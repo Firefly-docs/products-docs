@@ -1,5 +1,5 @@
 # RTC Development
-AIBOX-9075-KIT has RTC chip.
+AIBOX-9075 has RTC chip.
 
 The RTC chip is one of the most widely used consumer electronic products. It provides an accurate time reference for electronic systems. Most RTC chips use high-precision crystal oscillators as their clock sources.
 
