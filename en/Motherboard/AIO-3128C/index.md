@@ -1,25 +1,10 @@
-# Getting Started
-- [Firmware upgrade](upgrade_firmware.md)
-- [Boot mode description](bootmode.md)
 # Product Introduction
-- [User manual](started.md)
-- [Debug Usage](debug.md)
-# Android
-- [ADB Usage](adb_use.md)
-- [Compile the Android firmware](compile_android.md)
-- [Customize the Android firmware](customize_android.md)
-# Drivers
-- [ADC Use](driver_adc.md)
-- [GPIO Use](driver_gpio.md)
-- [I2C Use](driver_i2c.md)
-- [LED Use](driver_led.md)
-- [MIPI DSI Use](driver_mipi_dsi.md)
-- [PWM Use](driver_pwm.md)
-- [SPI Use](driver_spi.md)
-- [UART Use](driver_uart.md)
-# Accessories
-- [Display module](module_display.md)
-# Other
-- [U-Boot Use](uboot_introduction.md)
-# Questions and answers
-- [FAQ](faqs.md)
+- [Introduction](product_introduction/index.md)
+# Getting Started
+- [Getting Started](getting_started/index.md)
+# Software Development
+- [Software Development](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)
+# Accessories & Modules
+- [Accessories & Modules](module_overview.md)

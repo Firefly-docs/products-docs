@@ -1,36 +1,10 @@
-# iCore-3562JQ
-- [介绍](started.md)
-- [Debug 使用](debug.md)
+# 产品简介
+- [简介](product_introduction/index.md)
 # 上手指南
-- [更新固件介绍](01-bootmode.md)
-- [使用USB线缆升级固件](03-upgrade_firmware.md)
-- [使用SD卡升级固件](05-upgrade_firmware_sd.md)
-- [制作SD启动卡](06-boot_firmware_sd.md)
-# Linux开发
-- [编译 Linux 固件 (内核版本 6.1)](linux6.1_compile.md)
-# Android开发
-# 驱动开发
-- [driver_adc](driver_adc.md)
-- [Camera 使用](driver_camera.md)
-- [CAN 使用](driver_can.md)
-- [I2C 使用](driver_i2c.md)
-- [driver_ir](driver_ir.md)
-- [driver_lcd](driver_lcd.md)
-- [driver_ethernet](driver_ethernet.md)
-- [GPIO 使用](driver_gpio.md)
-- [driver_led](driver_led.md)
-- [driver_pwm](driver_pwm.md)
-- [RTC 使用](driver_rtc.md)
-- [UART 使用](driver_uart.md)
-# 配件
-- [串口模块](module_serial.md)
-- [屏幕模组](module_display.md)
-- [摄像头模组](module_camera.md)
-- [无线模块](module_wireless.md)
-- [[12V电源适配器](https://store.t-firefly.com/goods.php?id=31)](module_12V_adapter.md)
-# 其他
-- [Kernel 使用](kernel_introduction.md)
-# 常见问题解答
-- [FAQs](faqs.md)
-# 参考资料
-- [接口定义](interface_definition.md)
+- [上手指南](getting_started/index.md)
+# 软件开发使用
+- [软件开发使用](software_development/index.md)
+# 硬件功能使用
+- [硬件功能使用](hardware_usage/index.md)
+# 配件与模组
+- [配件与模组](module_overview.md)

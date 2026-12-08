@@ -1,0 +1,12 @@
+{
+  "title": "Hardware Usage",
+  "pages": [
+    "debug.md",
+    "driver_camera.md",
+    "driver_can.md",
+    "driver_i2c.md",
+    "driver_gpio.md",
+    "driver_rtc.md",
+    "driver_uart.md"
+  ]
+}

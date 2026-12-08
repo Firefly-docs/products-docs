@@ -1,0 +1,16 @@
+{
+  "title": "Hardware Usage",
+  "pages": [
+    "debug.md",
+    "adb_use.md",
+    "usb_to_ttl.md",
+    "driver_adc.md",
+    "driver_gpio.md",
+    "driver_i2c.md",
+    "driver_led.md",
+    "driver_mipi_dsi.md",
+    "driver_pwm.md",
+    "driver_spi.md",
+    "driver_uart.md"
+  ]
+}

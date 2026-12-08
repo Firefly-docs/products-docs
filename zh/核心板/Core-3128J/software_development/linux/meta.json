@@ -1,0 +1,9 @@
+{
+  "title": "Linux 开发",
+  "pages": [
+    "compile_kernel.md",
+    "build_ubuntu_rootfs.md",
+    "ubuntu_server.md",
+    "dual_system.md"
+  ]
+}

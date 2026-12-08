@@ -1,0 +1,8 @@
+{
+  "title": "Getting Started",
+  "pages": [
+    "quick_start.md",
+    "firmware_upgrade",
+    "faqs.md"
+  ]
+}

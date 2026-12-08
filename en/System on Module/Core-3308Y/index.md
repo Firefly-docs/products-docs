@@ -1,22 +1,12 @@
 # Product Introduction
-- [Introduction](started.md)
-- [ADB use](adb_use.md)
+- [Product Introduction](product_introduction/index.md)
 # Getting Started
-- [Boot mode description](01-bootmode.md)
-- [Upgrade the firmware via USB cable](03-upgrade_firmware.md)
-# Linux
-- [Compile Linux firmware](linux_compile.md)
-- [Firefly Linux User Guide](firefly_linux_guide.md)
-# Peripherals
-# Driver
-- [Driver Development](driver.md)
-# Accessories
-- [Conversion module](module_serial.md)
-- [screen mod](module_display.md)
-- [Wireless module](module_wireless.md)
-- [Speech Module](module_speech.md)
-# Technical case
-# Other
+- [Getting Started](getting_started/index.md)
+# Software Development
+- [Software Development](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)
+# Accessories & Modules
+- [Accessories & Modules](module_overview.md)
 # Questions and answers
 - [FAQ](faq.md)
-# Hardware resources

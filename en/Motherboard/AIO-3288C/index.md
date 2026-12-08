@@ -1,40 +1,10 @@
 # Product Introduction
-- [Introduction](started.md)
-- [Debug Usage](debug.md)
+- [Introduction](product_introduction/index.md)
 # Getting Started
-- [Boot mode description](bootmode.md)
-- [Upgrade the firmware](upgrade_firmware.md)
-- [Instruction of upgrade](upgrade_table.md)
-- [Upgrade to SD card](upgrade_firmware_sd.md)
-# Linux
-- [Compile Linux firmware](linux_compile.md)
-- [Firefly Linux User Guide](firefly_linux_guide.md)
-# Android
-- [ADB use](adb_use.md)
-- [Compile environment to build](prepare_compile_android.md)
-- [Compile the Android5.1 firmware](compile_android_firmware.md)
-- [Customized Android firmware](customize_android_firmware.md)
-# Driver
-- [ADC Use](driver_adc.md)
-- [GPIO Use](driver_gpio.md)
-- [I2C Use](driver_i2c.md)
-- [IR Use](driver_ir.md)
-- [LED Use](driver_led.md)
-- [MIPI CSI Use](driver_mipi_csi.md)
-- [PWM Use](driver_pwm.md)
-- [SPI Use](driver_spi.md)
-- [UART Use](driver_uart.md)
-# Accessories
-- [Conversion module](module_serial.md)
-- [Display module](module_display.md)
-- [Camera module](module_camera.md)
-- [Wireless module](module_wireless.md)
-- [Power adapter](module_12V_adapter.md)
-- [Remote control](module_ir.md)
-- [Cooling suit](module_cooling.md)
-# Other
-- [U-Boot use](uboot_introduction.md)
-# Questions and answers
-- [FAQ](faqs.md)
-# Hardware resources
-- [Interface definition](interface_definition.md)
+- [Getting Started](getting_started/index.md)
+# Software Development
+- [Software Development](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)
+# Accessories & Modules
+- [Accessories & Modules](module_overview.md)

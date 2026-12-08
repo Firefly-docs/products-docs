@@ -1,0 +1,10 @@
+{
+  "pages": [
+    "product_introduction",
+    "getting_started",
+    "software_development",
+    "hardware_usage",
+    "module_overview.md",
+    "faq.md"
+  ]
+}

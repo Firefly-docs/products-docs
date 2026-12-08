@@ -1,2 +1,2 @@
 # Product Introduction
-- [Product introduction](started.md)
+- [Introduction](product_introduction/index.md)

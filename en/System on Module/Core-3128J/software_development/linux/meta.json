@@ -1,0 +1,8 @@
+{
+  "title": "Linux Development",
+  "pages": [
+    "compile_kernel.md",
+    "build_ubuntu_rootfs.md",
+    "ubuntu_server.md"
+  ]
+}

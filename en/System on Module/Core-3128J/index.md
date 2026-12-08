@@ -1,37 +1,8 @@
-# Getting Started
-- [Firmware upgrade](upgrade_firmware.md)
-- [Boot Mode description](bootmode.md)
 # Product Introduction
-- [User manual](started.md)
-- [Debug Usage](debug.md)
-# Android
-- [ADB Usage](adb_use.md)
-- [Compile the Android firmware](compile_android.md)
-- [Customize the Android firmware](customize_android.md)
-# Linux
-- [Build Kernel](compile_kernel.md)
-- [Build Ubuntu Rfs](build_ubuntu_rootfs.md)
-- [Ubuntu Server Note](ubuntu_server.md)
-# Accessories
-- [Cases](module_shell.md)
-- [Power Adapter](module_power.md)
-- [Serial Module](module_serial.md)
-- [Wireless module](module_wireless.md)
-- [Remote Control](module_ir.md)
-# Hardware
-- [Interface Definition](hardware_interface.md)
-# Drivers
-- [ADC Use](driver_adc.md)
-- [Camera Use](driver_camera.md)
-- [GPIO Use](driver_gpio.md)
-- [I2C Use](driver_i2c.md)
-- [IR Use](driver_ir.md)
-- [LED Use](driver_led.md)
-- [MIPI DSI Use](driver_mipi_dsi.md)
-- [PWM Use](driver_pwm.md)
-- [SPI Use](driver_spi.md)
-- [UART Use](driver_uart.md)
-# Other
-- [U-Boot](uboot_introduction.md)
-# Questions and answers
-- [FAQ](faqs.md)
+- [Introduction](product_introduction/index.md)
+# Getting Started
+- [Getting Started](getting_started/index.md)
+# Software Development
+- [Software Development](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)

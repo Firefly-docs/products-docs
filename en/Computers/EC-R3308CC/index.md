@@ -1,10 +1,8 @@
 # Product Introduction
-- [Introduction](started.md)
+- [Product Introduction](product_introduction/index.md)
 # Getting Started
-- [USB Upgrade Firmware](03-upgrade_firmware.md)
-- [SD Card Upgrade Firmware](05-upgrade_firmware_sd.md)
-- [FAQ](upgrade_faq.md)
+- [Getting Started](getting_started/index.md)
 # Development Guide
-- [Android Development](https://community.t-firefly.com/en/docs/software/os-guide/Android)
-- [Ubuntu-Debian Development](https://community.t-firefly.com/en/docs/software/os-guide/Ubuntu-Debian)
-- [Hardware Function Usage](hardware_usage.md)
+- [Development Guide](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)

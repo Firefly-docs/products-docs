@@ -91,9 +91,9 @@ EC20 是移远通信推出的 LTE Cat 4 无线通信模块，采用 LTE 3GPP Rel
 | 主控 | USB 线刷 | SD 卡升级 |
 | ---- | ---- | ---- |
 | PX30 | [AIO-PX30-JD4](../../核心板/Core-PX30-JD4/programming_firmware.md) | |
-| RK3128 | [Firefly-RK3128](../../核心板/Core-3128J/upgrade_firmware.md), [AIO-3128C](../../主板/AIO-3128C/upgrade_firmware.md)  |  |
-| RK3288 | [Firefly-RK3288](../../主板/Firefly-RK3288/upgrade_firmware.md), [AIO-3288J](../../主板/AIO-3288J/upgrade_firmware.md),  [AIO-3288C](../../主板/AIO-3288C/upgrade_firmware.md) | [Firefly-RK3288](../../主板/Firefly-RK3288/upgrade_firmware_sd.md), [AIO-3288J](../../主板/AIO-3288J/upgrade_firmware_sd.md), [AIO-3288C](../../主板/AIO-3288C/upgrade_firmware_sd.md) |
-|RK3308| [ROC-RK3308B-CC-PLUS](../../主板/ROC-RK3308B-CC-PLUS/03-upgrade_firmware.md) ||
+| RK3128 | [Firefly-RK3128](../../核心板/Core-3128J/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3128C](../../主板/AIO-3128C/getting_started/firmware_upgrade/upgrade_firmware.md)  |  |
+| RK3288 | [Firefly-RK3288](../../主板/Firefly-RK3288/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3288J](../../主板/AIO-3288J/getting_started/firmware_upgrade/upgrade_firmware.md),  [AIO-3288C](../../主板/AIO-3288C/getting_started/firmware_upgrade/upgrade_firmware.md) | [Firefly-RK3288](../../主板/Firefly-RK3288/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3288J](../../主板/AIO-3288J/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3288C](../../主板/AIO-3288C/getting_started/firmware_upgrade/upgrade_firmware_sd.md) |
+|RK3308| [ROC-RK3308B-CC-PLUS](../../主板/ROC-RK3308B-CC-PLUS/getting_started/firmware_upgrade/upgrade_firmware.md) ||
 | RK3328 | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/getting_started/firmware_upgrade/upgrade_firmware.md), [ROC-RK3328-PC](../../主板/ROC-RK3328-PC/getting_started/firmware_upgrade/upgrade_firmware.md)  | [ROC-RK3328-CC](../../主板/ROC-RK3328-CC/getting_started/firmware_upgrade/upgrade_firmware_sd.md) |
 |RK3399|[Firefly-RK3399](../../主板/Firefly-RK3399/getting_started/firmware_upgrade/upgrade_firmware.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/getting_started/firmware_upgrade/upgrade_firmware.md) <br> [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3399JD4](../../核心板/Core-3399-JD4/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3399J](../../主板/AIO-3399J/getting_started/firmware_upgrade/upgrade_firmware.md) <br> [AIO-3399C](../../主板/AIO-3399C/getting_started/firmware_upgrade/upgrade_firmware.md) | [Firefly-RK3399](../../主板/Firefly-RK3399/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [ROC-RK3399-PC](../../主板/ROC-RK3399-PC/getting_started/firmware_upgrade/upgrade_firmware_sd.md) <br> [ROC-RK3399-PC-PLUS](../../主板/ROC-RK3399-PC-PLUS/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3399JD4](../../核心板/Core-3399-JD4/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3399J](../../主板/AIO-3399J/getting_started/firmware_upgrade/upgrade_firmware_sd.md) <br> [AIO-3399C](../../主板/AIO-3399C/getting_started/firmware_upgrade/upgrade_firmware_sd.md) |
 |RK3399Pro|[AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3399ProC](../../主板/AIO-3399ProC/getting_started/firmware_upgrade/upgrade_firmware.md)| [AIO-3399Pro-JD4](../../主板/AIO-3399Pro-JD4/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3399ProC](../../主板/AIO-3399ProC/getting_started/firmware_upgrade/upgrade_firmware_sd.md) |
@@ -116,15 +116,15 @@ EC20 是移远通信推出的 LTE Cat 4 无线通信模块，采用 LTE 3GPP Rel
 
 |  系统   |  板卡型号 | 
 |  ----  | ----  | 
-| Android5.1  | [Firefly-RK3288](../../主板/Firefly-RK3288/compile_android_firmware.md#gong-ban-bian-yi), [AIO-3288J](../../主板/AIO-3288J/compile_android_firmware.md#gong-ban-bian-yi), [AIO-3288C](../../主板/AIO-3288C/compile_android_firmware.md#gong-ban-bian-yi) | 
+| Android5.1  | [Firefly-RK3288](../../主板/Firefly-RK3288/software_development/android/compile_android_firmware.md#gong-ban-bian-yi), [AIO-3288J](../../主板/AIO-3288J/software_development/android/compile_android_firmware.md#gong-ban-bian-yi), [AIO-3288C](../../主板/AIO-3288C/software_development/android/compile_android_firmware.md#gong-ban-bian-yi) |
 
 ### RK3288 系列
 
 |  系统   |  板卡型号 | 
 |  ----  | ----  | 
-| Android5.1  | [Firefly-RK3288](../../主板/Firefly-RK3288/compile_android_firmware.md#gong-ban-bian-yi), [AIO-3288J](../../主板/AIO-3288J/compile_android_firmware.md#gong-ban-bian-yi), [AIO-3288C](../../主板/AIO-3288C/compile_android_firmware.md#gong-ban-bian-yi) | 
+| Android5.1  | [Firefly-RK3288](../../主板/Firefly-RK3288/software_development/android/compile_android_firmware.md#gong-ban-bian-yi), [AIO-3288J](../../主板/AIO-3288J/software_development/android/compile_android_firmware.md#gong-ban-bian-yi), [AIO-3288C](../../主板/AIO-3288C/software_development/android/compile_android_firmware.md#gong-ban-bian-yi) |
 | Ubuntu | [Firefly-RK3288](../../主板/Firefly-RK3288/linux_compile_gpt.md), [AIO-3288J](../../主板/AIO-3288J/linux_compile_gpt.md), [AIO-3288C](../../主板/AIO-3288C/linux_compile_gpt.md) | 
-| Buildroot | [Firefly-RK3288](../../主板/Firefly-RK3288/buildroot_compile.md), [AIO-3288J](../../主板/AIO-3288J/buildroot_compile.md), [AIO-3288C](../../主板/AIO-3288C/buildroot_compile.md) |
+| Buildroot | [Firefly-RK3288](../../主板/Firefly-RK3288/software_development/linux/linux_compile.md), [AIO-3288J](../../主板/AIO-3288J/software_development/linux/linux_compile.md), [AIO-3288C](../../主板/AIO-3288C/software_development/linux/linux_compile.md) |
 
 ### RK3308 系列
 
