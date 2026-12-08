@@ -1,4 +1,4 @@
-# AIBOX-9075 开发套件
+# AIBOX-9075 KIT
 
 [规格书](https://download.t-firefly.com/Spec/Suite/AIBOX-9075%20KIT_Specification_CN.pdf) | [购买链接](https://item.taobao.com/item.htm?ft=t&id=1086112677673) | [下载资料](https://community.t-firefly.com/doc/download/420)
 

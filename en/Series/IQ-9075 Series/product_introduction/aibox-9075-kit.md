@@ -1,4 +1,4 @@
-# AIBOX-9075 Development Kit
+# AIBOX-9075 KIT
 
 [Specification](https://download.t-firefly.com/Spec/Suite/AIBOX-9075%20KIT_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/aibox-9075-kit) | [Downloads](https://community.t-firefly.com/en/doc/download/420)
 

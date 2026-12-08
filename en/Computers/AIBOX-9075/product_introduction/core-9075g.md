@@ -1,4 +1,4 @@
-# CORE-9075G Core Board
+# CORE-9075G
 
 [Specification](https://download.t-firefly.com/Spec/CoreBorads/CORE-9075G_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/core-9075g) | [Downloads](https://community.t-firefly.com/en/doc/download/438)
 

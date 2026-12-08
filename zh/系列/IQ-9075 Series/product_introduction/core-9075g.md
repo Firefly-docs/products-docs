@@ -1,4 +1,4 @@
-# CORE-9075G 核心板
+# CORE-9075G
 
 [规格书](https://download.t-firefly.com/Spec/CoreBorads/CORE-9075G_Specification_CN.pdf) | [购买链接](https://www.t-firefly.com.cn/p/core-9075g) | [资料下载](https://community.t-firefly.com/doc/download/438)
 
