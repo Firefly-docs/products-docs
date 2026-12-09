@@ -1,38 +1,10 @@
 # Product Introduction
-- [Introduction](started.md)
-- [Serial Debug](usb_to_ttl.md)
+- [Introduction](product_introduction/index.md)
 # Getting Started
-- [Boot mode description](upgrade_bootmode.md)
-- [Upgrade the firmware via USB cable](upgrade_firmware.md)
-- [Upgrade the firmware via SD card](upgrade_firmware_sd.md)
-# Linux
-- [Compile Linux firmware](linux_compile.md)
-- [Firefly Debian Manual](debian10.md)
-- [Quick Use](quick_usage.md)
-- [RKMedia](rkmedia.md)
-- [Technical Case](linux_technical_cases.md)
-# Port Usage
-- [ADC](usage_adc.md)
-- [Camera](usage_camera.md)
-- [Display](usage_display.md)
-- [Ethernet](usage_ethernet.md)
-- [GPIO](usage_gpio.md)
-- [LED](usage_led.md)
-- [RTC](usage_rtc.md)
-- [UART](usage_uart.md)
-- [Watchdog](usage_watchdog.md)
-- [WiFi](usage_wifi.md)
-- [[4G Module](https://store.t-firefly.com/goods.php?id=49)](usage_4g_5g.md)
-- [Sound Card](usage_sound_card.md)
-- [POE](usage_poe.md)
-- [IR](usage_ir.md)
-# Accessories
-- [Camera module](module_camera.md)
-- [Wireless module](module_wireless.md)
-# Other
-- [NPU](usage_npu.md)
-# Questions and answers
-- [FAQS](faqs.md)
-- [Linux Device Tree (DTS) Manual](linux_dts_manual.md)
-# Hardware resources
-- [Hardware Information](interface_definition.md)
+- [Getting Started](getting_started/index.md)
+# Software Development
+- [Software Development](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)
+# Accessories & Modules
+- [Accessories & Modules](module_overview.md)

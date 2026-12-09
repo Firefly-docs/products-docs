@@ -1,0 +1,21 @@
+{
+  "title": "Hardware Usage",
+  "pages": [
+    "usb_to_ttl.md",
+    "adb_use.md",
+    "usage_adc.md",
+    "usage_camera.md",
+    "usage_display.md",
+    "usage_ethernet.md",
+    "usage_gpio.md",
+    "usage_led.md",
+    "usage_rtc.md",
+    "usage_uart.md",
+    "usage_watchdog.md",
+    "usage_wifi.md",
+    "usage_4g_5g.md",
+    "usage_sound_card.md",
+    "usage_poe.md",
+    "ai.md"
+  ]
+}

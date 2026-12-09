@@ -1,31 +1,10 @@
 # Product Introduction
-- [Introduction](started.md)
-- [Serial Debug](usb_to_ttl.md)
+- [Introduction](product_introduction/index.md)
 # Getting Started
-- [Boot mode description](upgrade_bootmode.md)
-- [Upgrade the firmware via USB cable](upgrade_firmware.md)
-# Linux
-- [Compile Linux firmware](linux_compile.md)
-- [Firefly Debian Manual](debian10.md)
-- [Quick Use](quick_usage.md)
-- [RKMedia](rkmedia.md)
-- [Algorithm Adaptation](algorithm_adaptation.md)
-- [Technical Case](linux_technical_cases.md)
-# Port Usage
-- [Camera](usage_camera.md)
-- [Display](usage_display.md)
-- [Ethernet](usage_ethernet.md)
-- [GPIO](usage_gpio.md)
-- [LED](usage_led.md)
-- [RTC](usage_rtc.md)
-- [Watchdog](usage_watchdog.md)
-- [Sound Card](usage_sound_card.md)
-# Accessories
-- [Camera module](module_camera.md)
-# Other
-- [NPU](usage_npu.md)
-# Questions and answers
-- [FAQS](faqs.md)
-- [Linux Device Tree (DTS) Manual](linux_dts_manual.md)
-# Hardware resources
-- [Hardware Information](interface_definition.md)
+- [Getting Started](getting_started/index.md)
+# Software Development
+- [Software Development](software_development/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)
+# Accessories & Modules
+- [Accessories & Modules](module_overview.md)
