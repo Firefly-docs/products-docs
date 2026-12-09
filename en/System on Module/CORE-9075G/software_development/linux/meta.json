@@ -1,0 +1,8 @@
+{
+  "title": "Linux Development",
+  "pages": [
+    "qcom_linux_1.7_compile.md",
+    "linux_compile.md",
+    "usage_video.md"
+  ]
+}

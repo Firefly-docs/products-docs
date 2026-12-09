@@ -1,0 +1,41 @@
+# AIBOX-9075 KIT
+
+[Specification](https://download.t-firefly.com/Spec/Suite/AIBOX-9075%20KIT_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/aibox-9075-kit) | [Downloads](https://community.t-firefly.com/en/doc/download/420)
+
+
+The AIBOX-9075 development kit is equipped with the Qualcomm IQ-9075 processor, delivering a peak computing power of 200 TOPS and a 13B large model inference performance of 12 TPS, supporting private deployment of edge-side large models. The octa-core CPU runs at up to 2.36GHz, suitable for high-load edge AI and multi-task concurrency. It has a built-in security subsystem and four real-time cores. Based on the Qualcomm Linux software stack, it supports Ubuntu/Yocto systems and mainstream AI inference frameworks. With industrial wide-temperature design and standard GMSL2, CAN-FD, RS485 and optocoupler isolated IO, it is suitable for edge computing, industrial control, intelligent surveillance and robotics scenarios.
+
+<center>
+
+<img alt="" src="../../../../qcom_img/AIBOX-9075/aibox-9075-kit.jpg" width="400">
+</center>
+
+## Interface Description
+
+**AIBOX-9075 Development Kit** provides rich interfaces, mainly including:
+
+* DC Power Port
+* 2 x USB3.0
+* 1 x Type-C (For debug console)
+* 2 x 2.5G Ethernet RJ45
+* 1 x HDMI 2.0
+* 1 x SIM Card Slot
+* 2 x GMSL2 4Pin Mini FAKRA
+* 2 x RS485
+* 2 x CAN-FD
+* 6 x IO in
+* 6 x IO out
+* Download Key
+* Power Key
+
+<center>
+<img alt="" src="../../../../qcom_img/AIBOX-9075/kit_interface_en_01.jpg" width="800">
+<img alt="" src="../../../../qcom_img/AIBOX-9075/kit_interface_en_02.jpg" width="800">
+</center>
+
+## Structure and Dimension
+
+<center>
+
+<img alt="" src="../../../../qcom_img/AIBOX-9075/kit_product_size.jpg" width="800">
+</center>
