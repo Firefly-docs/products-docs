@@ -1,6 +1,6 @@
 # Introduction
 
-[Datasheet](https://download.t-firefly.com/Spec/Computers/AIBOX%20QUA_Specification_EN.pdf) | [Downloads](https://community.t-firefly.com/en/doc/download/)
+[Datasheet](https://download.t-firefly.com/Spec/Computers/AIBOX%20QUA_Specification_EN.pdf) | [Downloads](https://community.t-firefly.com/en/doc/download/441)
 
 **AIBOX QUA** adopts a heterogeneous "main controller + multi-card AI acceleration" architecture. The main core board CORE-3588L is equipped with Rockchip's octa-core 64-bit RK3588 processor, featuring an ARM Mali-G610 MP4 quad-core GPU and a built-in NPU with 6 TOPS of computing power, responsible for system operation, task scheduling, video encoding/decoding and interface management. Four RK1828 AI acceleration cards (RM1828MC0) are mounted inside via M.2 interfaces; each card provides 20 TOPS INT8 computing power and 5GB of on-chip DRAM, delivering 80 TOPS of AI acceleration in total and up to 86 TOPS for the whole system. Large models such as Qwen3 can be deployed locally, and AI tasks such as multi-channel video recognition and object detection/tracking can run concurrently, keeping data within the local network.
 

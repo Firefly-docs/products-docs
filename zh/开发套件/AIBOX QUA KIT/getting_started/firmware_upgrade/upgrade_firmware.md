@@ -6,7 +6,7 @@
 
 ## 准备工具 [step]
 * AIBOX QUA KIT
-* 固件（通过 SDK 编译获得，或从[资源下载](https://community.t-firefly.com/doc/download/)页获取）
+* 固件（通过 SDK 编译获得，或从[资源下载](https://community.t-firefly.com/doc/download/439)页获取）
 * 主机
 * 良好的Type-C 数据线
 

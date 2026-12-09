@@ -6,7 +6,7 @@ This document describes how to flash firmware to the storage of AIBOX QUA KIT fr
 
 ## Tools [step]
 * AIBOX QUA KIT
-* Firmware (built from the SDK, or obtained from the [Downloads](https://community.t-firefly.com/en/doc/download/) page)
+* Firmware (built from the SDK, or obtained from the [Downloads](https://community.t-firefly.com/en/doc/download/439) page)
 * Host computer
 * A good Type-C Cable
 

@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/Spec/Computers/AIBOX%20QUA_Specification_CN.pdf) | [下载资料](https://community.t-firefly.com/doc/download/)
+[规格书](https://download.t-firefly.com/Spec/Computers/AIBOX%20QUA_Specification_CN.pdf) | [下载资料](https://community.t-firefly.com/doc/download/441)
 
 **AIBOX QUA** 采用“主控 + 多卡 AI 加速”的异构架构：主控核心板 CORE-3588L 搭载 Rockchip 八核 64 位处理器 RK3588，内置 ARM Mali-G610 MP4 四核 GPU 与 6 TOPS 算力 NPU，负责系统运行、任务调度、视频编解码与接口管理；机内通过 M.2 接口挂载 4 张 RK1828 AI 加速卡（RM1828MC0），单卡提供 20 TOPS INT8 算力与 5GB 片内 DRAM，AI 加速算力合计 80 TOPS，整机综合算力可达 86 TOPS。可本地部署 Qwen3 等大模型，多路视频识别、目标检测跟踪等 AI 任务可并发执行，数据不出内网。
 

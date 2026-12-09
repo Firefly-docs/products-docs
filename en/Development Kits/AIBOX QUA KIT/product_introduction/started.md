@@ -1,6 +1,6 @@
 # Introduction
 
-[Datasheet](https://download.t-firefly.com/Spec/Suite/AIBOX%20QUA%20KIT_Specification_EN.pdf) | [Downloads](https://community.t-firefly.com/en/doc/download/)
+[Datasheet](https://download.t-firefly.com/Spec/Suite/AIBOX%20QUA%20KIT_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/aibox-qua-kit?variant=63928320655500&_pos=1&_sid=ed76645a9&_ss=r) | [Downloads](https://community.t-firefly.com/en/doc/download/439)
 
 **AIBOX QUA KIT** is provided as a carrier board plus a core board. The core board CORE-3588L is equipped with Rockchip's octa-core 64-bit RK3588 processor, featuring an ARM Mali-G610 MP4 quad-core GPU and a built-in NPU with 6 TOPS of computing power. Four RK1828 AI acceleration cards (RM1828MC0) are mounted on the carrier board via M.2 interfaces; each card provides 20 TOPS INT8 computing power and 5GB of on-chip DRAM, delivering 80 TOPS of AI acceleration in total and up to 86 TOPS for the whole system. The carrier board exposes all functional interfaces and reserves fan, RTC battery, debug serial and acceleration card power connectors, facilitating system integration and secondary development.
 
