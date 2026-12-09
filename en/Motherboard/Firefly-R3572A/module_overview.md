@@ -40,6 +40,7 @@ In the tables below, the bold row marked with ★ is the row of the current mode
 | Board | [IMX415](../../Accessories/IMX415/started.md) | IMX586 | [XC7160](../../Accessories/CAM-8MS1M/started.md) | SC3336 | IMX335 | OS04A10 | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | **★ Firefly-R3572A** | **√** | **—** | **√** | **—** | **—** | **—** | **—** |
+| AIO-3572Q38 | √ | — | — | — | — | — | — |
 
 
   </CodeBlockTab>
@@ -70,6 +71,7 @@ In the tables below, the bold row marked with ★ is the row of the current mode
 | Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | **★ Firefly-R3572A** | **√** | **—** | **—** | **—** | **—** |
+| AIO-3572Q38 | √ | — | — | — | — |
 
 
   </CodeBlockTab>

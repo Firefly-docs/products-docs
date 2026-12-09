@@ -159,4 +159,3 @@ DISPLAY=:0 gst-launch-1.0 -v \
 ## IQ 文件 [step]
 
 raw 摄像头支持的 iq 文件路径为 `external/camera_engine_rkaiq/iqfiles/isp3x`，iq 文件采用 `.json` 的方式（不再是 `.xml`）。若使用 raw 摄像头 sensor，请留意 isp3x 目录所支持的 iq 文件。
-

@@ -53,8 +53,14 @@ The unified firmware unpack/pack tool converts a unified firmware into partition
 
     <center>
 
-    ![](../../../../../rk3576_img/common/upgrade_firmware_install_rk_usb.jpg)
+    ![](../../../../../rk3572_img/upgrade_firmware_install_rk_usb.jpg)
     </center>
+
+    <Callout title="Note" type="warn">
+
+    RK3572 requires the RK USB driver **v5.14 or above**. Firmware flashing fails with older driver versions.
+
+    </Callout>
 
     * Run `RKDevTool.exe` from AndroidTool
 

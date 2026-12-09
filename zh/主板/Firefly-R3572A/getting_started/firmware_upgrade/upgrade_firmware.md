@@ -53,8 +53,14 @@
 
     <center>
 
-    ![](../../../../../rk3576_img/common/upgrade_firmware_install_rk_usb.jpg)
+    ![](../../../../../rk3572_img/upgrade_firmware_install_rk_usb.jpg)
     </center>
+
+    <Callout title="注意" type="warn">
+
+    RK3572 的 RK USB 驱动需要安装 **v5.14 及以上** 版本，使用低版本驱动会导致固件烧录失败。
+
+    </Callout>
 
     * 运行 AndroidTool 的 `RKDevTool.exe`
 

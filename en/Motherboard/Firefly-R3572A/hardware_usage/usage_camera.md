@@ -160,4 +160,3 @@ Besides the cameras supported by default, opening the camera with a camera apk o
 ## IQ Files [step]
 
 The iq files supported by raw cameras are located at `external/camera_engine_rkaiq/iqfiles/isp3x`. The iq files use the `.json` format (no longer `.xml`). If a raw camera sensor is used, pay attention to the iq files supported in the isp3x directory.
-

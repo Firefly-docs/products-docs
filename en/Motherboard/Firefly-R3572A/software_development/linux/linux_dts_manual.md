@@ -35,7 +35,7 @@ Open `SDK/kernel-6.12/arch/arm64/boot/dts/rockchip/rk3572-firefly-r3572a.dts` yo
 #include "rk3572-firefly-r3572a.dtsi"
 
 / {
-        model = "Firefly R3572A";
+        model = "Firefly-R3572A";
         compatible = "rockchip,rk3572-firefly-r3572a", "rockchip,rk3572";
 
 };

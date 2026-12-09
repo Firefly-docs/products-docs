@@ -104,4 +104,3 @@ cat /d/dri/0/summary
 ```
 
 Generally, when the HD/MIPI DSI display does not work, run the commands above first to check whether the connection status, EDID and resolutions are correct.
-

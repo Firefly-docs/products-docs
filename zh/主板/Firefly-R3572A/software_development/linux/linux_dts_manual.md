@@ -35,7 +35,7 @@ export RK_KERNEL_DTS=rk3572-firefly-r3572a
 #include "rk3572-firefly-r3572a.dtsi"
 
 / {
-        model = "Firefly R3572A";
+        model = "Firefly-R3572A";
         compatible = "rockchip,rk3572-firefly-r3572a", "rockchip,rk3572";
 
 };

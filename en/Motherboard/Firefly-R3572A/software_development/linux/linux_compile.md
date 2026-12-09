@@ -199,28 +199,30 @@ docker compose -f docker-compose.yml run --rm firefly-sdk bash
 bash firefly-build.sh config
 
 [firefly] Pick a product:
-  1) firefly_rk3572_aio-3572q38_defconfig                 (AIO-3572Q38)
-  2) firefly_rk3572_ext-icore-3572q38_defconfig           (FlyCamera-RK3572)
-  3) firefly_rk3572_r3572a_defconfig                      (Firefly-R3572A)
-  4) firefly_rk3576_aio-3576q38_defconfig                 (AIO-3576Q38)
-  5) firefly_rk3576_aio-3576q_defconfig                   (AIO-3576Q)
-  6) firefly_rk3576_roc-rk3576-pc_defconfig               (ROC-RK3576-PC)
-  7) firefly_rk3588_aio-3588jd4_defconfig                 (AIO-3588JD4)
-  8) firefly_rk3588_aio-3588l-qua_rk182x_defconfig        (AIBOX-QUA)
-  9) firefly_rk3588_aio-3588l_defconfig                   (AIO-3588L)
-  10) firefly_rk3588_aio-3588q_defconfig                  (AIO-3588Q)
-  11) firefly_rk3588_aio-3588sg_defconfig                 (AIO-3588SG)
-  12) firefly_rk3588_aio-3588sjd4_defconfig               (AIO-3588SJD4)
-  13) firefly_rk3588_itx-3588j_defconfig                  (ITX-3588J)
-  14) firefly_rk3588_lga-3588l-mini-duo_rk182x_defconfig  (AIBOX-DUO)
-  15) firefly_rk3588_roc-rk3588-rt_defconfig              (ROC-RK3588-RT)
-  16) firefly_rk3588_roc-rk3588s-pc-ext_defconfig         (ROC-RK3588S-PC-EXT)
-  17) firefly_rk3588_roc-rk3588s-pc_defconfig             (ROC-RK3588S-PC)
+  1) firefly_rk3572_aio-3572q38_defconfig                  (AIO-3572Q38)
+  2) firefly_rk3572_flycam-3572q38_defconfig               (FLYCAM-3572Q38)
+  3) firefly_rk3572_r3572a_defconfig                       (Firefly-R3572A)
+  4) firefly_rk3576_aio-3576q38_defconfig                  (AIO-3576Q38)
+  5) firefly_rk3576_aio-3576q38_v1_2_defconfig             (AIO-3576Q38-V1.2)
+  6) firefly_rk3576_aio-3576q_defconfig                    (AIO-3576Q)
+  7) firefly_rk3576_flycam_defconfig                       (FLYCAM-3576Q38)
+  8) firefly_rk3576_roc-rk3576-pc_defconfig                (ROC-RK3576-PC)
+  9) firefly_rk3588_aio-3588jd4_defconfig                  (AIO-3588JD4)
+ 10) firefly_rk3588_aio-3588l-aibox-qua_rk182x_defconfig   (AIBOX-QUA)
+ 11) firefly_rk3588_aio-3588l_defconfig                    (AIO-3588L)
+ 12) firefly_rk3588_aio-3588q_defconfig                    (AIO-3588Q)
+ 13) firefly_rk3588_aio-3588sg_defconfig                   (AIO-3588SG)
+ 14) firefly_rk3588_aio-3588sjd4_defconfig                 (AIO-3588SJD4)
+ 15) firefly_rk3588_itx-3588j_defconfig                    (ITX-3588J)
+ 16) firefly_rk3588_lga-3588l-mini-duo_rk182x-ab_defconfig (AIBOX-DUO)
+ 17) firefly_rk3588_lga-3588l-mini-duo_rk182x_defconfig    (AIBOX-DUO)
+ 18) firefly_rk3588_roc-rk3588-rt_defconfig                (ROC-RK3588-RT)
+ 19) firefly_rk3588_roc-rk3588s-pc_defconfig               (ROC-RK3588S-PC)
+ 20) firefly_rk3588_roc-rk3588s-pc-ext_defconfig           (ROC-RK3588S-PC-EXT)
 Which would you like? [1]:
 
 # 3. Generate the .config file:
 Enter the corresponding number after `Which would you like? [1]: `. For example, if the board is `Firefly-R3572A`, select 3
-
 # 4. Choose how the rootfs is built:
 After selecting the xxx_defconfig and pressing Enter, you need to choose how the root filesystem is built. Since a prebuilt rootfs image is used here, select prebuilt_rootfs, i.e. number 2
 
