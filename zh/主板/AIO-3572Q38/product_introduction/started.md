@@ -64,6 +64,11 @@
 
 <center>
 
+![](../../../../rk3572_img/AIO-3572Q38/interface_side_en.jpg)
+</center>
+
+<center>
+
 ![](../../../../rk3572_img/AIO-3572Q38/interface_back_zh.jpg)
 </center>
 
