@@ -21,7 +21,7 @@ AIBOX PRO KIT 接口丰富，主要包括：
 - HDMI
 - TF卡槽
 - SIM卡槽
-- Type-C（OTG烧录）
+- Type-C（固件烧录）
 - Type-C（Debug）
 - RS485
 - CAN

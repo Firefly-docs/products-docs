@@ -20,7 +20,7 @@ AIBOX PRO KIT has rich interfaces, mainly including:
 - HDMI
 - TF Card Slot
 - SIM Card Slot
-- Type-C (OTG/Flash)
+- Type-C (Firmware flashing only)
 - Type-C (Debug)
 - RS485
 - CAN
