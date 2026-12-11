@@ -1,6 +1,6 @@
 # AIBOX-9075
 
-[Specification](https://download.t-firefly.com/Spec/Computers/AIBOX-9075_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/aibox-9075-industrial-edge-computer) | [Downloads](https://community.t-firefly.com/en/doc/download/407)
+[Specification](https://download.t-firefly.com/Spec/Computers/AIBOX-9075_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/core-9075g-series) | [Downloads](https://community.t-firefly.com/en/doc/download/407)
 
 
 AIBOX-9075 is equipped with the Qualcomm IQ-9075 processor, delivering a peak computing power of 200 TOPS and a 13B large model inference performance of 12 TPS, supporting private deployment of edge-side large models. The octa-core CPU runs at up to 2.36GHz, suitable for high-load edge AI and multi-task concurrency. It has a built-in security subsystem and four real-time cores. Based on the Qualcomm Linux software stack, it supports Ubuntu/Yocto systems and mainstream AI inference frameworks. With industrial wide-temperature design and standard GMSL2, CAN-FD, RS485 and optocoupler isolated IO, it is suitable for edge computing, industrial control, intelligent surveillance and robotics scenarios.

@@ -1,6 +1,6 @@
 # CORE-9075G
 
-[规格书](https://download.t-firefly.com/Spec/CoreBorads/CORE-9075G_Specification_CN.pdf) | [购买链接](https://www.t-firefly.com.cn/p/core-9075g) | [资料下载](https://community.t-firefly.com/doc/download/438)
+[规格书](https://download.t-firefly.com/Spec/CoreBorads/CORE-9075G_Specification_CN.pdf) | [购买链接](https://item.taobao.com/item.htm?ft=t&id=1105329926074&skuId=6330832182254) | [资料下载](https://community.t-firefly.com/doc/download/438)
 
 
 CORE-9075G 核心板基于高通 IQ-9075 平台，搭载八核 Kryo Gen6 CPU 与独立四核 Cortex-R52 硬实时子系统，最高 200 TOPS（稀疏 INT8）算力；板载 36GB LPDDR5 内存并支持 Inline-ECC 纠错，支持 Llama、Qwen 等大模型本地私有化推理。支持多路 4K 编解码，具备丰富高速工业接口，-40℃~85℃ 宽温工作，适配 Ubuntu、Yocto Linux 系统，广泛适用于边缘计算、工业控制、工业视觉、机器人等场景。

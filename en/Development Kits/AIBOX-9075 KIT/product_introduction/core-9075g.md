@@ -1,6 +1,6 @@
 # CORE-9075G
 
-[Specification](https://download.t-firefly.com/Spec/CoreBorads/CORE-9075G_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/core-9075g) | [Downloads](https://community.t-firefly.com/en/doc/download/438)
+[Specification](https://download.t-firefly.com/Spec/CoreBorads/CORE-9075G_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/core-9075g-series) | [Downloads](https://community.t-firefly.com/en/doc/download/438)
 
 
 Based on Qualcomm IQ-9075, the CORE-9075G combines an octa-core Kryo Gen6 CPU, an independent quad-core Cortex-R52 hard real-time subsystem, and up to 200 TOPS of AI performance (sparse INT8). It integrates 36GB LPDDR5 memory with inline ECC and supports private, on-device inference with Llama and Qwen models. Multi-channel 4K video encoding and decoding, high-speed industrial interfaces, a -40°C to 85°C operating range, and Ubuntu and Yocto Linux support make it suitable for industrial edge systems.
