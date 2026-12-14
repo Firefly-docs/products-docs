@@ -72,7 +72,7 @@ Related documents and firmware download, see the official website [Resource Down
 
 | CPU | USB upgrade | SD upgrade |
 | ---- | ---- | ---- |
-| PX30 | [AIO-PX30-JD4](../../System%20on%20Module/Core-PX30-JD4/programming_firmware.md) | |
+| PX30 | [AIO-PX30-JD4](../../System%20on%20Module/Core-PX30-JD4/getting_started/firmware_upgrade/upgrade_firmware.md) | |
 | RK3128 | [Firefly-RK3128](../../System%20on%20Module/Core-3128J/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3128C](../../Motherboard/AIO-3128C/getting_started/firmware_upgrade/upgrade_firmware.md)  |  |
 | RK3288 | [Firefly-RK3288](../../Motherboard/Firefly-RK3288/getting_started/firmware_upgrade/upgrade_firmware.md), [AIO-3288J](../../Motherboard/AIO-3288J/getting_started/firmware_upgrade/upgrade_firmware.md),  [AIO-3288C](../../Motherboard/AIO-3288C/getting_started/firmware_upgrade/upgrade_firmware.md) | [Firefly-RK3288](../../Motherboard/Firefly-RK3288/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3288J](../../Motherboard/AIO-3288J/getting_started/firmware_upgrade/upgrade_firmware_sd.md), [AIO-3288C](../../Motherboard/AIO-3288C/getting_started/firmware_upgrade/upgrade_firmware_sd.md) |
 |RK3308| [ROC-RK3308B-CC-PLUS](../../Motherboard/ROC-RK3308B-CC-PLUS/getting_started/firmware_upgrade/upgrade_firmware.md) ||

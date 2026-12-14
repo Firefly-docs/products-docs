@@ -42,6 +42,7 @@ In the tables below, the bold row marked with ★ is the row of the current mode
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | **★ AIO-8550JD4** | **√** | **√** | **√** | **√** | **—** | **—** | **—** | **—** |
 
+
   </CodeBlockTab>
 
   <CodeBlockTab value="wireless">
