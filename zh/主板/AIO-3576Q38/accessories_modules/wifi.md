@@ -14,19 +14,24 @@ Firefly 提供以下无线扩展模组，满足 WiFi/蓝牙扩展需求。下表
 
 在售无线模组与产品资料的对应关系如下：
 
-- WXT14R2201 → [WXT14R2201 WiFi/BT 模组](../../配件/WXT14R2201/started.md)
+- WXT14R2201 → [WXT14R2201 WiFi/BT 模组](../../../accessories/WXT14R2201/started)
 
 
 下表中整行加粗并标 ★ 的为当前机型所在行。
 
 **RK3576**
 
-| 板型 | [WXT14R2201](../../配件/WXT14R2201/started.md) |
-| ---- | ---- |
-| AIO-3576C | — |
-| AIO-3576JD4 | √ |
-| AIO-3576Q | — |
-| **★ AIO-3576Q38** | **—** |
-| EXT-ICORE-3576Q38 | — |
-| ROC-RK3576-PC | — |
+<table>
+<thead>
+<tr><th>板型</th><th><a href="../../../accessories/WXT14R2201/started">WXT14R2201</a></th></tr>
+</thead>
+<tbody>
+<tr><td>AIO-3576C</td><td>—</td></tr>
+<tr><td>AIO-3576JD4</td><td>√</td></tr>
+<tr><td>AIO-3576Q</td><td>—</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ AIO-3576Q38</strong></td><td><strong>—</strong></td></tr>
+<tr><td>EXT-ICORE-3576Q38</td><td>—</td></tr>
+<tr><td>ROC-RK3576-PC</td><td>—</td></tr>
+</tbody>
+</table>
 

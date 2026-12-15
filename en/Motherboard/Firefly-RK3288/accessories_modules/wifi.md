@@ -13,16 +13,21 @@ In the table, `√` means the corresponding board has a place where the module c
 
 The relationship between on-sale wireless modules and their product pages:
 
-- WXT14R2201 → [WXT14R2201 WiFi/BT Module](../../Accessories/WXT14R2201/started.md)
+- WXT14R2201 → [WXT14R2201 WiFi/BT Module](../../../accessories/WXT14R2201/started)
 
 
 In the tables below, the bold row marked with ★ is the row of the current model.
 
 **RK3288**
 
-| Board | [WXT14R2201](../../Accessories/WXT14R2201/started.md) |
-| ---- | ---- |
-| AIO-3288C | — |
-| AIO-3288J | — |
-| **★ Firefly-RK3288** | **—** |
+<table>
+<thead>
+<tr><th>Board</th><th><a href="../../../accessories/WXT14R2201/started">WXT14R2201</a></th></tr>
+</thead>
+<tbody>
+<tr><td>AIO-3288C</td><td>—</td></tr>
+<tr><td>AIO-3288J</td><td>—</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ Firefly-RK3288</strong></td><td><strong>—</strong></td></tr>
+</tbody>
+</table>
 

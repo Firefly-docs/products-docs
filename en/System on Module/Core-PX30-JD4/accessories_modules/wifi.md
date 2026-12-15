@@ -13,7 +13,7 @@ In the table, `√` means the corresponding board has a place where the module c
 
 The relationship between on-sale wireless modules and their product pages:
 
-- WXT14R2201 → [WXT14R2201 WiFi/BT Module](../../Accessories/WXT14R2201/started.md)
+- WXT14R2201 → [WXT14R2201 WiFi/BT Module](../../../accessories/WXT14R2201/started)
 
 
 In the tables below, the bold row marked with ★ is the row of the current model.

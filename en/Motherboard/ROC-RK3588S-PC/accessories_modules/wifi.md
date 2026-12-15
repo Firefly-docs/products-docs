@@ -13,21 +13,26 @@ In the table, `√` means the corresponding board has a place where the module c
 
 The relationship between on-sale wireless modules and their product pages:
 
-- WXT14R2201 → [WXT14R2201 WiFi/BT Module](../../Accessories/WXT14R2201/started.md)
+- WXT14R2201 → [WXT14R2201 WiFi/BT Module](../../../accessories/WXT14R2201/started)
 
 
 In the tables below, the bold row marked with ★ is the row of the current model.
 
 **RK3588**
 
-| Board | [WXT14R2201](../../Accessories/WXT14R2201/started.md) |
-| ---- | ---- |
-| AIO-3588Q | — |
-| ITX-3588 | — |
-| AIO-3588L | √ |
-| AIO-3588JD4 | √ |
-| AIO-3588SG | — |
-| AIO-3588SJD4-AI | √ |
-| AIO-3588SJD4 | — |
-| **★ ROC-3588S-PC** | **—** |
+<table>
+<thead>
+<tr><th>Board</th><th><a href="../../../accessories/WXT14R2201/started">WXT14R2201</a></th></tr>
+</thead>
+<tbody>
+<tr><td>AIO-3588Q</td><td>—</td></tr>
+<tr><td>ITX-3588</td><td>—</td></tr>
+<tr><td>AIO-3588L</td><td>√</td></tr>
+<tr><td>AIO-3588JD4</td><td>√</td></tr>
+<tr><td>AIO-3588SG</td><td>—</td></tr>
+<tr><td>AIO-3588SJD4-AI</td><td>√</td></tr>
+<tr><td>AIO-3588SJD4</td><td>—</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ ROC-3588S-PC</strong></td><td><strong>—</strong></td></tr>
+</tbody>
+</table>
 

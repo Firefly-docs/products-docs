@@ -15,26 +15,30 @@ Firefly provides MIPI camera modules for image capture and AI vision application
 
 Only the following three cameras are for sale. The sensor-to-product mapping is as follows:
 
-- IMX415 → [800W CAM-8MS1M (IMX415)](../../Accessories/IMX415/started.md)
-- XC7160 → [800W single-lens camera CAM-8MS1M](../../Accessories/CAM-8MS1M/started.md)
-- gc2053/gc2093 → [2MP dual-lens camera CAM-2MS2MF](../../Accessories/CAM-2MS2MF/started.md)
+- IMX415 → [800W CAM-8MS1M (IMX415)](../../../accessories/IMX415/started)
+- XC7160 → [800W single-lens camera CAM-8MS1M](../../../accessories/CAM-8MS1M/started)
+- gc2053/gc2093 → [2MP dual-lens camera CAM-2MS2MF](../../../accessories/CAM-2MS2MF/started)
 
 Other sensors/cameras are only covered by adaptation notes and are not sold by Firefly. If you need to purchase one, please source the camera and its matching FPC cable yourself.
 
 
 In the tables below, the bold row marked with ★ is the row of the current model.
 
-
 **RK3399**
 
-| Board | [IMX415](../../Accessories/IMX415/started.md) | [XC7160](../../Accessories/CAM-8MS1M/started.md) | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- |
-| AIO-3399C | — | — | — |
-| **★ AIO-3399J** | **—** | **√** | **—** |
-| Face-RK3399 | — | — | — |
-| Firefly-RK3399 | — | — | — |
-| Core-3399-JD4 (AIO-3399JD4 kit) | — | √ | — |
-| ROC-RK3399-PC | — | — | — |
-| ROC-RK3399-PC-PLUS | — | √ | — |
-| ROC-RK3399-PC Pro | — | √ | — |
+<table>
+<thead>
+<tr><th>Board</th><th><a href="../../../accessories/IMX415/started">IMX415</a></th><th><a href="../../../accessories/CAM-8MS1M/started">XC7160</a></th><th><a href="../../../accessories/CAM-2MS2MF/started">gc2053/gc2093</a></th></tr>
+</thead>
+<tbody>
+<tr><td>AIO-3399C</td><td>—</td><td>—</td><td>—</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ AIO-3399J</strong></td><td><strong>—</strong></td><td><strong>√</strong></td><td><strong>—</strong></td></tr>
+<tr><td>Face-RK3399</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Firefly-RK3399</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Core-3399-JD4 (AIO-3399JD4 kit)</td><td>—</td><td>√</td><td>—</td></tr>
+<tr><td>ROC-RK3399-PC</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>ROC-RK3399-PC-PLUS</td><td>—</td><td>√</td><td>—</td></tr>
+<tr><td>ROC-RK3399-PC Pro</td><td>—</td><td>√</td><td>—</td></tr>
+</tbody>
+</table>
 

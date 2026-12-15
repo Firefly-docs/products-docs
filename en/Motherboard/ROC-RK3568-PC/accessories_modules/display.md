@@ -11,7 +11,7 @@ Firefly has adapted the following displays. Only the **DM-M10R800-V3S** (10.1" 8
 
 Adapted screen models:
 
-- [**DM-M10R800-V3S**](../../Accessories/DM-M10R800-V3S/started.md): 10.1" / 800×1280 / MIPI, for sale
+- [**DM-M10R800-V3S**](../../../accessories/DM-M10R800-V3S/started): 10.1" / 800×1280 / MIPI, for sale
 - NE156QUM-N66: 15.6" / 4K / EDP, not sold (DTS reference only)
 - 156FHM-T06: 15.6" / 1080P / EDP, not sold (DTS reference only)
 - 10.1" 1080P dual-channel LVDS screen: not sold (DTS reference only)
@@ -20,15 +20,19 @@ Adapted screen models:
 
 In the tables below, the bold row marked with ★ is the row of the current model.
 
-
 **RK356X**
 
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| AIO-3566JD4 | √ | — | √ | — | — |
-| ROC-RK3566-PC | √ | — | — | — | — |
-| AIO-3568J | √ | — | √ | — | — |
-| ITX-3568Q | √ | — | — | — | √ |
-| **★ ROC-RK3568-PC** | **√** | **—** | **—** | **—** | **—** |
-| ROC-RK3568-PC-SE | √ | — | √ | — | — |
+<table>
+<thead>
+<tr><th>Board</th><th><a href="../../../accessories/DM-M10R800-V3S/started">10.1" 800×1280 MIPI</a></th><th>15.6" 4K EDP</th><th>15.6" 1080P EDP</th><th>10.1" 1080P LVDS</th><th>10.1" 800×1280 LVDS</th></tr>
+</thead>
+<tbody>
+<tr><td>AIO-3566JD4</td><td>√</td><td>—</td><td>√</td><td>—</td><td>—</td></tr>
+<tr><td>ROC-RK3566-PC</td><td>√</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>AIO-3568J</td><td>√</td><td>—</td><td>√</td><td>—</td><td>—</td></tr>
+<tr><td>ITX-3568Q</td><td>√</td><td>—</td><td>—</td><td>—</td><td>√</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ ROC-RK3568-PC</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td></tr>
+<tr><td>ROC-RK3568-PC-SE</td><td>√</td><td>—</td><td>√</td><td>—</td><td>—</td></tr>
+</tbody>
+</table>
 

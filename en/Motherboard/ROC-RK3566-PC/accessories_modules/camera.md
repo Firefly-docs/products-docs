@@ -13,24 +13,28 @@ Firefly provides MIPI camera modules for image capture and AI vision application
 
 Only the following three cameras are for sale. The sensor-to-product mapping is as follows:
 
-- IMX415 → [800W CAM-8MS1M (IMX415)](../../Accessories/IMX415/started.md)
-- XC7160 → [800W single-lens camera CAM-8MS1M](../../Accessories/CAM-8MS1M/started.md)
-- gc2053/gc2093 → [2MP dual-lens camera CAM-2MS2MF](../../Accessories/CAM-2MS2MF/started.md)
+- IMX415 → [800W CAM-8MS1M (IMX415)](../../../accessories/IMX415/started)
+- XC7160 → [800W single-lens camera CAM-8MS1M](../../../accessories/CAM-8MS1M/started)
+- gc2053/gc2093 → [2MP dual-lens camera CAM-2MS2MF](../../../accessories/CAM-2MS2MF/started)
 
 Other sensors/cameras are only covered by adaptation notes and are not sold by Firefly. If you need to purchase one, please source the camera and its matching FPC cable yourself.
 
 
 In the tables below, the bold row marked with ★ is the row of the current model.
 
-
 **RK356X**
 
-| Board | [IMX415](../../Accessories/IMX415/started.md) | IMX586 | [XC7160](../../Accessories/CAM-8MS1M/started.md) | SC3336 | IMX335 | OS04A10 | [gc2053/gc2093](../../Accessories/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| AIO-3566JD4 | √ | — | √ | — | — | — | √ |
-| **★ ROC-RK3566-PC** | **√** | **—** | **√** | **—** | **—** | **—** | **√** |
-| AIO-3568J | √ | — | √ | — | — | — | √ |
-| ITX-3568Q | √ | — | √ | — | — | — | √ |
-| ROC-RK3568-PC | — | — | √ | — | — | — | √ |
-| ROC-RK3568-PC-SE | √ | — | √ | — | — | — | √ |
+<table>
+<thead>
+<tr><th>Board</th><th><a href="../../../accessories/IMX415/started">IMX415</a></th><th>IMX586</th><th><a href="../../../accessories/CAM-8MS1M/started">XC7160</a></th><th>SC3336</th><th>IMX335</th><th>OS04A10</th><th><a href="../../../accessories/CAM-2MS2MF/started">gc2053/gc2093</a></th></tr>
+</thead>
+<tbody>
+<tr><td>AIO-3566JD4</td><td>√</td><td>—</td><td>√</td><td>—</td><td>—</td><td>—</td><td>√</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ ROC-RK3566-PC</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>√</strong></td></tr>
+<tr><td>AIO-3568J</td><td>√</td><td>—</td><td>√</td><td>—</td><td>—</td><td>—</td><td>√</td></tr>
+<tr><td>ITX-3568Q</td><td>√</td><td>—</td><td>√</td><td>—</td><td>—</td><td>—</td><td>√</td></tr>
+<tr><td>ROC-RK3568-PC</td><td>—</td><td>—</td><td>√</td><td>—</td><td>—</td><td>—</td><td>√</td></tr>
+<tr><td>ROC-RK3568-PC-SE</td><td>√</td><td>—</td><td>√</td><td>—</td><td>—</td><td>—</td><td>√</td></tr>
+</tbody>
+</table>
 

@@ -13,9 +13,9 @@ In the table, `√` means the corresponding board has a place where the module c
 
 The relationship between on-sale cellular modules and their product pages:
 
-- EC20 → [EC20 4G-LTE Module](../../Accessories/EC20/started.md)
-- EG25-G → [EG25-G 4G Module](../../Accessories/EG25/started.md)
-- RM500Q-GL → [RM500Q-GL 5G Module](../../Accessories/RM500Q-GL-5G/started.md)
+- EC20 → [EC20 4G-LTE Module](../../../accessories/EC20/started)
+- EG25-G → [EG25-G 4G Module](../../../accessories/EG25/started)
+- RM500Q-GL → [RM500Q-GL 5G Module](../../../accessories/RM500Q-GL-5G/started)
 
 > EC200T, EC25, RM500U, RM520N-GL and RG200U-CN have no independent accessory documentation for now (EC200T's module parameters are only recorded in some platforms' wireless module docs); please refer to the official mounting instructions of the corresponding module.
 
@@ -24,12 +24,17 @@ In the tables below, the bold row marked with ★ is the row of the current mode
 
 **RK356X**
 
-| Board | EC200T | [EC20](../../Accessories/EC20/started.md) | EC25 | [EG25](../../Accessories/EG25/started.md) | [RM500Q-GL](../../Accessories/RM500Q-GL-5G/started.md) | RM500U | RM520N-GL | RG200U-CN |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| **★ AIO-3566JD4** | **√** | **√** | **√** | **√** | **—** | **—** | **—** | **—** |
-| ROC-RK3566-PC | — | — | — | — | — | — | — | — |
-| AIO-3568J | √ | √ | √ | √ | — | — | — | — |
-| ITX-3568Q | √ | √ | √ | √ | √ | √ | √ | — |
-| ROC-RK3568-PC | — | — | — | — | — | — | — | — |
-| ROC-RK3568-PC-SE | √ | √ | √ | √ | — | — | — | — |
+<table>
+<thead>
+<tr><th>Board</th><th>EC200T</th><th><a href="../../../accessories/EC20/started">EC20</a></th><th>EC25</th><th><a href="../../../accessories/EG25/started">EG25</a></th><th><a href="../../../accessories/RM500Q-GL-5G/started">RM500Q-GL</a></th><th>RM500U</th><th>RM520N-GL</th><th>RG200U-CN</th></tr>
+</thead>
+<tbody>
+<tr style="background-color:#ffe0cc"><td><strong>★ AIO-3566JD4</strong></td><td><strong>√</strong></td><td><strong>√</strong></td><td><strong>√</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td></tr>
+<tr><td>ROC-RK3566-PC</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>AIO-3568J</td><td>√</td><td>√</td><td>√</td><td>√</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>ITX-3568Q</td><td>√</td><td>√</td><td>√</td><td>√</td><td>√</td><td>√</td><td>√</td><td>—</td></tr>
+<tr><td>ROC-RK3568-PC</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>ROC-RK3568-PC-SE</td><td>√</td><td>√</td><td>√</td><td>√</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody>
+</table>
 

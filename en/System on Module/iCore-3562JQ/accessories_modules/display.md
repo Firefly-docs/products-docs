@@ -11,7 +11,7 @@ Firefly has adapted the following displays. Only the **DM-M10R800-V3S** (10.1" 8
 
 Adapted screen models:
 
-- [**DM-M10R800-V3S**](../../Accessories/DM-M10R800-V3S/started.md): 10.1" / 800×1280 / MIPI, for sale
+- [**DM-M10R800-V3S**](../../../accessories/DM-M10R800-V3S/started): 10.1" / 800×1280 / MIPI, for sale
 - NE156QUM-N66: 15.6" / 4K / EDP, not sold (DTS reference only)
 - 156FHM-T06: 15.6" / 1080P / EDP, not sold (DTS reference only)
 - 10.1" 1080P dual-channel LVDS screen: not sold (DTS reference only)
@@ -20,10 +20,14 @@ Adapted screen models:
 
 In the tables below, the bold row marked with ★ is the row of the current model.
 
-
 **RK3562**
 
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) | 15.6" 4K EDP | 15.6" 1080P EDP | 10.1" 1080P LVDS | 10.1" 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| **★ AIO-3562JQ** | **√** | **—** | **—** | **—** | **—** |
+<table>
+<thead>
+<tr><th>Board</th><th><a href="../../../accessories/DM-M10R800-V3S/started">10.1" 800×1280 MIPI</a></th><th>15.6" 4K EDP</th><th>15.6" 1080P EDP</th><th>10.1" 1080P LVDS</th><th>10.1" 800×1280 LVDS</th></tr>
+</thead>
+<tbody>
+<tr style="background-color:#ffe0cc"><td><strong>★ AIO-3562JQ</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td></tr>
+</tbody>
+</table>
 

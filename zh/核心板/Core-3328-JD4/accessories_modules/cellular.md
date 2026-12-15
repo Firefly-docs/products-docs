@@ -15,9 +15,9 @@ Firefly 提供 4G/5G 蜂窝通信模组，满足移动网络接入需求：4G �
 
 在售蜂窝模组与产品资料的对应关系如下：
 
-- EC20 → [EC20 4G-LTE 模组](../../配件/EC20/started.md)
-- EG25-G → [EG25-G 4G模组](../../配件/EG25/started.md)
-- RM500Q-GL → [RM500Q-GL 5G 模组](../../配件/RM500Q-GL-5G/started.md)
+- EC20 → [EC20 4G-LTE 模组](../../../accessories/EC20/started)
+- EG25-G → [EG25-G 4G模组](../../../accessories/EG25/started)
+- RM500Q-GL → [RM500Q-GL 5G 模组](../../../accessories/RM500Q-GL-5G/started)
 
 > EC200T、EC25、RM500U、RM520N-GL、RG200U-CN 暂无独立配件资料（EC200T 的模组参数仅在部分平台《通信模组》文档中记载），是否可用请以对应模组的官方装机说明为准。
 
@@ -26,9 +26,14 @@ Firefly 提供 4G/5G 蜂窝通信模组，满足移动网络接入需求：4G �
 
 **RK3328**
 
-| 板型 | EC200T | [EC20](../../配件/EC20/started.md) | EC25 | [EG25](../../配件/EG25/started.md) | [RM500Q-GL](../../配件/RM500Q-GL-5G/started.md) | RM500U | RM520N-GL | RG200U-CN |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| ROC-RK3328-CC | — | — | — | — | — | — | — | — |
-| ROC-RK3328-PC | — | — | — | — | — | — | — | — |
-| **★ Core-3328-JD4** | **√** | **√** | **√** | **√** | **—** | **—** | **—** | **—** |
+<table>
+<thead>
+<tr><th>板型</th><th>EC200T</th><th><a href="../../../accessories/EC20/started">EC20</a></th><th>EC25</th><th><a href="../../../accessories/EG25/started">EG25</a></th><th><a href="../../../accessories/RM500Q-GL-5G/started">RM500Q-GL</a></th><th>RM500U</th><th>RM520N-GL</th><th>RG200U-CN</th></tr>
+</thead>
+<tbody>
+<tr><td>ROC-RK3328-CC</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>ROC-RK3328-PC</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ Core-3328-JD4</strong></td><td><strong>√</strong></td><td><strong>√</strong></td><td><strong>√</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td></tr>
+</tbody>
+</table>
 

@@ -11,7 +11,7 @@ Firefly 适配了以下显示屏，其中仅 **DM-M10R800-V3S**（10.1寸 800×1
 
 已适配屏幕型号：
 
-- [**DM-M10R800-V3S**](../../配件/DM-M10R800-V3S/started.md)：10.1寸 / 800×1280 / MIPI，在售
+- [**DM-M10R800-V3S**](../../../accessories/DM-M10R800-V3S/started)：10.1寸 / 800×1280 / MIPI，在售
 - NE156QUM-N66：15.6寸 / 4K / EDP，未售卖（仅作 DTS 参考）
 - 156FHM-T06：15.6寸 / 1080P / EDP，未售卖（仅作 DTS 参考）
 - 10.1寸 1080P 双通道 LVDS 屏：未售卖（仅作 DTS 参考）
@@ -20,15 +20,19 @@ Firefly 适配了以下显示屏，其中仅 **DM-M10R800-V3S**（10.1寸 800×1
 
 下表中整行加粗并标 ★ 的为当前机型所在行。
 
-
 **RK356X**
 
-| 板型 | [10.1寸 800×1280 MIPI](../../配件/DM-M10R800-V3S/started.md) | 15.6寸 4K EDP | 15.6寸 1080P EDP | 10.1寸 1080P LVDS | 10.1寸 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| AIO-3566JD4 | √ | — | √ | — | — |
-| ROC-RK3566-PC | √ | — | — | — | — |
-| AIO-3568J | √ | — | √ | — | — |
-| ITX-3568Q | √ | — | — | — | √ |
-| ROC-RK3568-PC | √ | — | — | — | — |
-| **★ ROC-RK3568-PC-SE** | **√** | **—** | **√** | **—** | **—** |
+<table>
+<thead>
+<tr><th>板型</th><th><a href="../../../accessories/DM-M10R800-V3S/started">10.1寸 800×1280 MIPI</a></th><th>15.6寸 4K EDP</th><th>15.6寸 1080P EDP</th><th>10.1寸 1080P LVDS</th><th>10.1寸 800×1280 LVDS</th></tr>
+</thead>
+<tbody>
+<tr><td>AIO-3566JD4</td><td>√</td><td>—</td><td>√</td><td>—</td><td>—</td></tr>
+<tr><td>ROC-RK3566-PC</td><td>√</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>AIO-3568J</td><td>√</td><td>—</td><td>√</td><td>—</td><td>—</td></tr>
+<tr><td>ITX-3568Q</td><td>√</td><td>—</td><td>—</td><td>—</td><td>√</td></tr>
+<tr><td>ROC-RK3568-PC</td><td>√</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ ROC-RK3568-PC-SE</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>—</strong></td></tr>
+</tbody>
+</table>
 

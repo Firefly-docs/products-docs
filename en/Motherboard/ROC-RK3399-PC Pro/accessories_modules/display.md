@@ -13,7 +13,7 @@ Firefly has adapted the following displays. Only the **DM-M10R800-V3S** (10.1" 8
 
 Adapted screen models:
 
-- [**DM-M10R800-V3S**](../../Accessories/DM-M10R800-V3S/started.md): 10.1" / 800×1280 / MIPI, for sale
+- [**DM-M10R800-V3S**](../../../accessories/DM-M10R800-V3S/started): 10.1" / 800×1280 / MIPI, for sale
 - NE156QUM-N66: 15.6" / 4K / EDP, not sold (DTS reference only)
 - 156FHM-T06: 15.6" / 1080P / EDP, not sold (DTS reference only)
 - 10.1" 1080P dual-channel LVDS screen: not sold (DTS reference only)
@@ -22,17 +22,21 @@ Adapted screen models:
 
 In the tables below, the bold row marked with ★ is the row of the current model.
 
-
 **RK3399**
 
-| Board | [10.1" 800×1280 MIPI](../../Accessories/DM-M10R800-V3S/started.md) |
-| ---- | ---- |
-| AIO-3399C | √ |
-| AIO-3399J | — |
-| Face-RK3399 | — |
-| Firefly-RK3399 | — |
-| Core-3399-JD4 (AIO-3399JD4 kit) | — |
-| ROC-RK3399-PC | — |
-| ROC-RK3399-PC-PLUS | √ |
-| **★ ROC-RK3399-PC Pro** | **√** |
+<table>
+<thead>
+<tr><th>Board</th><th><a href="../../../accessories/DM-M10R800-V3S/started">10.1" 800×1280 MIPI</a></th></tr>
+</thead>
+<tbody>
+<tr><td>AIO-3399C</td><td>√</td></tr>
+<tr><td>AIO-3399J</td><td>—</td></tr>
+<tr><td>Face-RK3399</td><td>—</td></tr>
+<tr><td>Firefly-RK3399</td><td>—</td></tr>
+<tr><td>Core-3399-JD4 (AIO-3399JD4 kit)</td><td>—</td></tr>
+<tr><td>ROC-RK3399-PC</td><td>—</td></tr>
+<tr><td>ROC-RK3399-PC-PLUS</td><td>√</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ ROC-RK3399-PC Pro</strong></td><td><strong>√</strong></td></tr>
+</tbody>
+</table>
 

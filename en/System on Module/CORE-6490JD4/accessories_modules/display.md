@@ -11,7 +11,7 @@ Firefly has adapted the following displays. Only the **DM-M10R800-V3S** (10.1" 8
 
 Adapted screen models:
 
-- [**DM-M10R800-V3S**](../../Accessories/DM-M10R800-V3S/started.md): 10.1" / 800×1280 / MIPI, for sale
+- [**DM-M10R800-V3S**](../../../accessories/DM-M10R800-V3S/started): 10.1" / 800×1280 / MIPI, for sale
 - NE156QUM-N66: 15.6" / 4K / EDP, not sold (DTS reference only)
 - 156FHM-T06: 15.6" / 1080P / EDP, not sold (DTS reference only)
 - 10.1" 1080P dual-channel LVDS screen: not sold (DTS reference only)
@@ -19,7 +19,6 @@ Adapted screen models:
 
 
 In the tables below, the bold row marked with ★ is the row of the current model.
-
 
 **QCS6490**
 

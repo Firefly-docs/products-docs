@@ -15,26 +15,30 @@ Firefly 提供 MIPI 接口摄像头模组，满足图像采集与 AI 视觉应�
 
 在售摄像头仅以下三款，传感器与产品的对应关系如下：
 
-- IMX415 → [800W CAM-8MS1M(IMX415)](../../配件/IMX415/started.md)
-- XC7160 → [800W 单目摄像头 CAM-8MS1M](../../配件/CAM-8MS1M/started.md)
-- gc2053/gc2093 → [200W 双目摄像头 CAM-2MS2MF](../../配件/CAM-2MS2MF/started.md)
+- IMX415 → [800W CAM-8MS1M(IMX415)](../../../accessories/IMX415/started)
+- XC7160 → [800W 单目摄像头 CAM-8MS1M](../../../accessories/CAM-8MS1M/started)
+- gc2053/gc2093 → [200W 双目摄像头 CAM-2MS2MF](../../../accessories/CAM-2MS2MF/started)
 
 其他传感器/摄像头仅完成适配说明，Firefly 并不售卖；如需采购，请自行寻找摄像头及对应排线。
 
 
 下表中整行加粗并标 ★ 的为当前机型所在行。
 
-
 **RK3399**
 
-| 板型 | [IMX415](../../配件/IMX415/started.md) | [XC7160](../../配件/CAM-8MS1M/started.md) | [gc2053/gc2093](../../配件/CAM-2MS2MF/started.md) |
-| ---- | ---- | ---- | ---- |
-| AIO-3399C | — | — | — |
-| AIO-3399J | — | √ | — |
-| Face-RK3399 | — | — | — |
-| Firefly-RK3399 | — | — | — |
-| Core-3399-JD4（AIO-3399JD4套件） | — | √ | — |
-| ROC-RK3399-PC | — | — | — |
-| ROC-RK3399-PC-PLUS | — | √ | — |
-| **★ ROC-RK3399-PC Pro** | **—** | **√** | **—** |
+<table>
+<thead>
+<tr><th>板型</th><th><a href="../../../accessories/IMX415/started">IMX415</a></th><th><a href="../../../accessories/CAM-8MS1M/started">XC7160</a></th><th><a href="../../../accessories/CAM-2MS2MF/started">gc2053/gc2093</a></th></tr>
+</thead>
+<tbody>
+<tr><td>AIO-3399C</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>AIO-3399J</td><td>—</td><td>√</td><td>—</td></tr>
+<tr><td>Face-RK3399</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Firefly-RK3399</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Core-3399-JD4（AIO-3399JD4套件）</td><td>—</td><td>√</td><td>—</td></tr>
+<tr><td>ROC-RK3399-PC</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>ROC-RK3399-PC-PLUS</td><td>—</td><td>√</td><td>—</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ ROC-RK3399-PC Pro</strong></td><td><strong>—</strong></td><td><strong>√</strong></td><td><strong>—</strong></td></tr>
+</tbody>
+</table>
 

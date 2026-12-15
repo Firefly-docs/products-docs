@@ -11,7 +11,7 @@ Firefly 适配了以下显示屏，其中仅 **DM-M10R800-V3S**（10.1寸 800×1
 
 已适配屏幕型号：
 
-- [**DM-M10R800-V3S**](../../配件/DM-M10R800-V3S/started.md)：10.1寸 / 800×1280 / MIPI，在售
+- [**DM-M10R800-V3S**](../../../accessories/DM-M10R800-V3S/started)：10.1寸 / 800×1280 / MIPI，在售
 - NE156QUM-N66：15.6寸 / 4K / EDP，未售卖（仅作 DTS 参考）
 - 156FHM-T06：15.6寸 / 1080P / EDP，未售卖（仅作 DTS 参考）
 - 10.1寸 1080P 双通道 LVDS 屏：未售卖（仅作 DTS 参考）
@@ -20,13 +20,17 @@ Firefly 适配了以下显示屏，其中仅 **DM-M10R800-V3S**（10.1寸 800×1
 
 下表中整行加粗并标 ★ 的为当前机型所在行。
 
-
 **RV1126B**
 
-| 板型 | [10.1寸 800×1280 MIPI](../../配件/DM-M10R800-V3S/started.md) | 15.6寸 4K EDP | 15.6寸 1080P EDP | 10.1寸 1080P LVDS | 10.1寸 800×1280 LVDS |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| **★ AIO-1126BJD4** | **√** | **—** | **—** | **—** | **—** |
-| AIO-1126BQ38 | √ | — | — | — | — |
-| CAM-1126BQ38 | — | — | — | — | — |
-| AIO-1126BJD4V0（旧底板） | √ | — | — | — | — |
+<table>
+<thead>
+<tr><th>板型</th><th><a href="../../../accessories/DM-M10R800-V3S/started">10.1寸 800×1280 MIPI</a></th><th>15.6寸 4K EDP</th><th>15.6寸 1080P EDP</th><th>10.1寸 1080P LVDS</th><th>10.1寸 800×1280 LVDS</th></tr>
+</thead>
+<tbody>
+<tr style="background-color:#ffe0cc"><td><strong>★ AIO-1126BJD4</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td></tr>
+<tr><td>AIO-1126BQ38</td><td>√</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>CAM-1126BQ38</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>AIO-1126BJD4V0（旧底板）</td><td>√</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody>
+</table>
 
