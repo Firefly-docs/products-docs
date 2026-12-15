@@ -60,7 +60,7 @@
 </br>
 
 * ROC-RK3308B-CC-PLUS的板级配置文件：`rk3308b-roc-cc-plus-amic-rgb_4.0inch_emmc.dts`
-* 屏幕模组的配置文件：`rk3308b-rgb_4.0inch_ST7701S.dtsi`
+* 显示屏模组的配置文件：`rk3308b-rgb_4.0inch_ST7701S.dtsi`
 
 <!-- ### 技术资料 -->
 
@@ -99,7 +99,7 @@
 </br>
 
 * ROC-RK3308B-CC-PLUS的板级配置文件：`rk3308b-roc-cc-plus-amic-rgb_7.0inch_emmc.dts`
-* 屏幕模组的配置文件：`rk3308b-rgb_7.0inch_CZNB070762T.dtsi`
+* 显示屏模组的配置文件：`rk3308b-rgb_7.0inch_CZNB070762T.dtsi`
 
 <!-- ### 技术资料 -->
 

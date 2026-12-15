@@ -9,4 +9,4 @@
 # AI
 - [AI](ai/index.md)
 # Accessories & Modules
-- [Accessories & Modules](module_overview.md)
+- [Accessories & Modules](accessories_modules/index.md)

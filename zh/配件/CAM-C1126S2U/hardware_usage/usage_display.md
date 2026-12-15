@@ -1,6 +1,6 @@
 # Display 使用
 
-* RV1126/RV1109 配套的屏幕为[10.1 寸 IPS 全视觉屏幕模组 MIPI 多点触摸 1280x800 像素](https://item.taobao.com/item.htm?spm=a1z10.5-c-s.w4002-24147662620.19.187cce42Nq5fe8&id=655100190974)。MIPI 屏幕如图所示：
+* RV1126/RV1109 配套的屏幕为[10.1 寸 IPS 全视觉显示屏模组 MIPI 多点触摸 1280x800 像素](https://item.taobao.com/item.htm?spm=a1z10.5-c-s.w4002-24147662620.19.187cce42Nq5fe8&id=655100190974)。MIPI 屏幕如图所示：
 
 <center>
 

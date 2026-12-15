@@ -7,4 +7,4 @@
 # Hardware Usage
 - [Hardware Usage](hardware_usage/index.md)
 # Accessories & Modules
-- [Accessories & Modules](module_overview.md)
+- [Accessories & Modules](accessories_modules/index.md)

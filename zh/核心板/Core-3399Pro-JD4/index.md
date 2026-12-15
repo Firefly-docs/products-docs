@@ -9,4 +9,4 @@
 # AI
 - [AI](ai/index.md)
 # 配件与模组
-- [配件与模组](module_overview.md)
+- [配件与模组](accessories_modules/index.md)

@@ -8,3 +8,5 @@
 - [Hardware Usage](hardware_usage/index.md)
 # AI
 - [AI](ai/index.md)
+# Accessories & Modules
+- [Accessories & Modules](accessories_modules/index.md)

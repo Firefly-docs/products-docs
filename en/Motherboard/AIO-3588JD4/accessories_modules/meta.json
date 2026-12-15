@@ -1,0 +1,9 @@
+{
+  "title": "Accessories & Modules",
+  "pages": [
+    "camera.md",
+    "display.md",
+    "cellular.md",
+    "wifi.md"
+  ]
+}

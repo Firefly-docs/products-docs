@@ -283,18 +283,18 @@ buildroot的配置文件介绍：
 
 - roc-rk3308b-cc-plus-buildroot.mk
 
-  - 屏幕模组：不支持
+  - 显示屏模组：不支持
 
   - UI界面：无
 
 - roc-rk3308b-cc-plus-rgb-4.0inch-qt.mk
 
-  - 屏幕模组： 4.0寸RGB液晶屏模组
+  - 显示屏模组： 4.0寸RGB液晶屏模组
   - UI界面：Qt demo
 
 - roc-rk3308b-cc-plus-rgb-7.0inch-qt.mk
 
-  - 屏幕模组： 7.0寸RGB液晶屏模组
+  - 显示屏模组： 7.0寸RGB液晶屏模组
   - UI界面：Qt demo
 
 

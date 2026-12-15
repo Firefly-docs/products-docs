@@ -1,0 +1,9 @@
+{
+  "title": "配件与模组",
+  "pages": [
+    "camera.md",
+    "display.md",
+    "cellular.md",
+    "wifi.md"
+  ]
+}
