@@ -11,4 +11,4 @@
 
 ## 如何升级 Rockchip 固件？
 
-SD 卡升级步骤请参阅 [Rockchip 平台固件升级](upgrade_rockchip.md)。
+SD 卡升级步骤请参阅 [Rockchip 平台固件升级](getting_started/upgrade_rockchip.md)。

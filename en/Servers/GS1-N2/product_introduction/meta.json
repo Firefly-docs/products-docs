@@ -1,0 +1,8 @@
+{
+  "title": "Product Introduction",
+  "pages": [
+    "preface.md",
+    "started.md",
+    "interface_definition.md"
+  ]
+}

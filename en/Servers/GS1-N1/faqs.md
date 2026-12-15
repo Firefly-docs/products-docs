@@ -11,4 +11,4 @@ The default credentials depend on the installed main module:
 
 ## How do I upgrade the Rockchip firmware?
 
-See [Rockchip firmware upgrade](upgrade_rockchip.md) for the SD card upgrade procedure.
+See [Rockchip firmware upgrade](getting_started/upgrade_rockchip.md) for the SD card upgrade procedure.

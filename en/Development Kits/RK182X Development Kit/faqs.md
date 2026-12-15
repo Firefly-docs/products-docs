@@ -6,7 +6,7 @@ The default Debian user name and password are both `firefly`. Run `sudo -s` when
 
 ## How do I verify that the RK182X module is detected?
 
-Check the module connection and power supply first, then follow the environment checks and examples in [RK182X platform](ai_rk182x.md).
+Check the module connection and power supply first, then follow the environment checks and examples in [RK182X platform](ai/ai_rk182x.md).
 
 ## The board cannot enter USB upgrade mode
 

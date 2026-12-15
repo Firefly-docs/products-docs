@@ -1,0 +1,8 @@
+{
+  "title": "AI",
+  "pages": [
+    "ai_rockchip.md",
+    "ai_nvidia.md",
+    "ai_sophgo.md"
+  ]
+}

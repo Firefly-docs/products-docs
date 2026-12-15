@@ -1,18 +1,10 @@
-# GS1-N1
-- [前言](preface.md)
-# 使用手册
-- [简介](started.md)
-- [接口](interface_definition.md)
-- [登录](login.md)
-- [看门狗](usage_watchdog.md)
-- [RTC](usage_rtc.md)
-- [WIFI](usage_wifi.md)
-- [IO ](usage_io.md)
-- [其他](usage_others.md)
-# AI
-- [ROCKCHIP 平台](ai_rockchip.md)
-- [NVIDIA 平台](ai_nvidia.md)
-# FAQs
-- [常见问题](faqs.md)
+# 产品简介
+- [产品简介](product_introduction/index.md)
 # 上手指南
-- [ROCKCHIP 平台 ](upgrade_rockchip.md)
+- [上手指南](getting_started/index.md)
+# 硬件功能使用
+- [硬件功能使用](hardware_usage/index.md)
+# AI
+- [AI](ai/index.md)
+# 常见问题解答
+- [常见问题解答](faqs.md)

@@ -1,18 +1,10 @@
-# GS1-N1
-- [Preface](preface.md)
-# User Manual
-- [Introduction](started.md)
-- [Interface ](interface_definition.md)
-- [Login](login.md)
-- [Watchdog](usage_watchdog.md)
-- [RTC](usage_rtc.md)
-- [WIFI](usage_wifi.md)
-- [IO ](usage_io.md)
-- [Others](usage_others.md)
-# AI
-- [ROCKCHIP ](ai_rockchip.md)
-- [NVIDIA ](ai_nvidia.md)
-# FAQs
-- [FAQs](faqs.md)
+# Product Introduction
+- [Product Introduction](product_introduction/index.md)
 # Getting Started
-- [ROCKCHIP ](upgrade_rockchip.md)
+- [Getting Started](getting_started/index.md)
+# Hardware Usage
+- [Hardware Usage](hardware_usage/index.md)
+# AI
+- [AI](ai/index.md)
+# FAQ
+- [FAQ](faqs.md)
