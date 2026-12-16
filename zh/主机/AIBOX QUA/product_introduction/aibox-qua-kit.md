@@ -1,4 +1,4 @@
-# 简介
+# AIBOX QUA KIT
 
 [规格书](https://download.t-firefly.com/Spec/Suite/AIBOX%20QUA%20KIT_Specification_CN.pdf) | [购买链接](https://item.taobao.com/item.htm?abbucket=0&id=1091245468186&sku_properties=5919063%3A6536025) | [下载资料](https://community.t-firefly.com/doc/download/439)
 
@@ -6,7 +6,7 @@
 
 <center>
 
-<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT.png" width="480">
+<img alt="" src="../../../../aibox_img/AIBOX-QUA/AIBOX-QUA-KIT.png" width="480">
 </center>
 
 ## 接口描述
@@ -32,23 +32,12 @@
 
 <center>
 
-<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT-interface.png" width="1000">
+<img alt="" src="../../../../aibox_img/AIBOX-QUA/AIBOX-QUA-KIT-interface.png" width="1000">
 </center>
 
 ## 结构尺寸
 
 <center>
 
-<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT-size.png" width="800">
+<img alt="" src="../../../../aibox_img/AIBOX-QUA/AIBOX-QUA-KIT-size.png" width="800">
 </center>
-
-## 资源与技术支持
-
-* [技术交流论坛](https://forum.t-firefly.com/)：超过10万企业客户和用户沟通交流平台
-
-### 联系方式
-
-* 邮箱：sales@t-firefly.com
-* 手机：(+86) 186 8811 7175
-* 座机：0760-89881218
-* 地址：广东省中山市东区中山四路 57 号宏宇大厦 2101 室

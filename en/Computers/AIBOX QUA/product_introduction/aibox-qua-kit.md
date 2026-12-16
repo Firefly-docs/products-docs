@@ -1,4 +1,4 @@
-# Introduction
+# AIBOX QUA KIT
 
 [Datasheet](https://download.t-firefly.com/Spec/Suite/AIBOX%20QUA%20KIT_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/aibox-qua-kit?variant=63928320655500&_pos=1&_sid=ed76645a9&_ss=r) | [Downloads](https://community.t-firefly.com/en/doc/download/439)
 
@@ -6,7 +6,7 @@
 
 <center>
 
-<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT.png" width="480">
+<img alt="" src="../../../../aibox_img/AIBOX-QUA/AIBOX-QUA-KIT.png" width="480">
 </center>
 
 ## Interface Description
@@ -32,23 +32,12 @@ The interfaces are shown in the figure below:
 
 <center>
 
-<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT-interface-en.png" width="1000">
+<img alt="" src="../../../../aibox_img/AIBOX-QUA/AIBOX-QUA-KIT-interface-en.png" width="1000">
 </center>
 
 ## Dimensions
 
 <center>
 
-<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT-size.png" width="800">
+<img alt="" src="../../../../aibox_img/AIBOX-QUA/AIBOX-QUA-KIT-size.png" width="800">
 </center>
-
-## Resources and Support
-
-* [Technical Support Forum](https://forum.t-firefly.com/): a communication platform with more than 100,000 enterprise customers and users
-
-### Contact
-
-* Email: sales@t-firefly.com
-* Mobile: (+86) 186 8811 7175
-* Tel: 0760-89881218
-* Address: Room 2101, Hongyu Building, No. 57 Zhongshan 4th Road, East District, Zhongshan City, Guangdong Province

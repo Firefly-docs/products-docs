@@ -32,7 +32,7 @@ rknn/
 
 <center>
 
-![](../../../../aibox_img/AIBOX-QUA-KIT/RKNN3-SDK-Block-Diagram.png)
+![](../../../../aibox_img/AIBOX-QUA/RKNN3-SDK-Block-Diagram.png)
 </center>
 
 ### RKNN3 Model Zoo

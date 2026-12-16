@@ -1,5 +1,11 @@
 # Hardware Function Usage
 
+<Callout title="Note" type="info">
+
+This page applies to both AIBOX QUA and AIBOX QUA KIT. Functions without a specific model note are shared by both; functions marked AIBOX QUA KIT are available only on the development kit.
+
+</Callout>
+
 ## Debug UART [step]
 
 The debug UART of AIBOX QUA KIT is brought out on the 3P-2mm Debug header on the carrier board, and appears as `ttyFIQ0` in the system.
@@ -11,7 +17,7 @@ Connect a USB-to-TTL cable to the Debug header. TX and RX must be crossed: the b
 The Debug header is located as shown below:
 
 <center>
-<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT-interface-Debug.png" width="900">
+<img alt="" src="../../../../aibox_img/AIBOX-QUA/AIBOX-QUA-KIT-interface-Debug.png" width="900">
 </center>
 
 ### Serial Parameters
@@ -60,7 +66,7 @@ Choose `Serial port setup`, set `Bps/Par/Bits` to `1500000 8N1`, set both flow c
 
 ## HDMI [step]
 
-AIBOX QUA KIT provides one HDMI 2.1 port with up to 8K@60Hz output for monitors and TVs. The system logs in as `firefly` (password `firefly`) by default.
+AIBOX QUA and AIBOX QUA KIT each provide one HDMI 2.1 port with up to 8K@60Hz output for monitors and TVs. The system logs in as `firefly` (password `firefly`) by default.
 
 ### Resolution
 
@@ -93,7 +99,7 @@ aplay -D plughw:0,0 test.wav
 
 ## Ethernet [step]
 
-AIBOX QUA KIT provides two Ethernet ports:
+AIBOX QUA and AIBOX QUA KIT each provide two Ethernet ports:
 
 | Port | Controller | Speed | Interface | Note |
 | --- | --- | --- | --- | --- |
@@ -126,7 +132,7 @@ ethtool eth1 | grep -i speed
 
 ## Wi-Fi & Bluetooth [step]
 
-AIBOX QUA KIT has an on-board Wi-Fi 6 and Bluetooth 5.2 module (dual band); Wi-Fi is connected over SDIO and Bluetooth over UART7. There are two ways to configure Wi-Fi.
+AIBOX QUA and AIBOX QUA KIT have an on-board Wi-Fi 6 and Bluetooth 5.2 module (dual band); Wi-Fi is connected over SDIO and Bluetooth over UART7. There are two ways to configure Wi-Fi.
 
 ### Desktop
 
@@ -255,7 +261,7 @@ bluetoothctl
 
 ## SD Card [step]
 
-AIBOX QUA KIT provides one TF (Micro SD) card slot; the card is detected automatically.
+AIBOX QUA and AIBOX QUA KIT each provide one TF (Micro SD) card slot; the card is detected automatically.
 
 List the block devices:
 
@@ -287,7 +293,7 @@ sudo umount /mnt/sdcard
 
 ### Introduction
 
-AIBOX QUA KIT uses a HYM8563 as the external RTC, connected over I2C and backed by a coin battery, so it keeps time across short power losses. It is exposed as `rtc0`.
+AIBOX QUA and AIBOX QUA KIT use a HYM8563 as the external RTC, connected over I2C and backed by a coin battery, so it keeps time across short power losses. It is exposed as `rtc0`.
 
 ### Interfaces
 
@@ -400,7 +406,7 @@ echo none | sudo tee /sys/class/leds/led1\:green/trigger
 
 ## Buzzer [step]
 
-The on-board buzzer of AIBOX QUA KIT is driven by PWM13 and appears as `pwm-beeper`. The driver sounds through the virtual console bell path, so write a bell character to a console device (for example `/dev/tty1`) or send the KDMKTONE command.
+The on-board buzzer of AIBOX QUA and the carrier-board buzzer of AIBOX QUA KIT are both driven by PWM13 and appear as `pwm-beeper`. The driver sounds through the virtual console bell path, so write a bell character to a console device (for example `/dev/tty1`) or send the KDMKTONE command.
 
 Play the default beep:
 
@@ -416,6 +422,12 @@ sudo python3 -c 'import fcntl,os;fd=os.open("/dev/tty1",os.O_RDWR);fcntl.ioctl(f
 
 ## Fan [step]
 
+### AIBOX QUA
+
+AIBOX QUA has a built-in cooling fan controlled by the `pwm-fan` driver, which adjusts the speed automatically according to temperature after boot.
+
+### AIBOX QUA KIT
+
 The AIBOX QUA KIT carrier board provides three 4P-1.25 fan headers driven by PWM3, PWM11 and PWM0, each with an FG tachometer pin:
 
 | Header | PWM | Tachometer |
@@ -424,14 +436,16 @@ The AIBOX QUA KIT carrier board provides three 4P-1.25 fan headers driven by PWM
 | FAN2 | PWM11 | GPIO1_PC6 |
 | FAN3 | PWM0 | GPIO1_PA3 |
 
-The fan is exported through hwmon. First confirm the device name (`name` is `pwmfan`):
+### Fan Control
+
+The built-in fan of AIBOX QUA and each fan header of AIBOX QUA KIT are exported through hwmon. First confirm the device name (`name` is `pwmfan`):
 
 ```shell
 ls /sys/class/hwmon/
 grep -H . /sys/class/hwmon/hwmon*/name
 ```
 
-Each fan has its own hwmon directory; read and set the duty cycle there (the number depends on enumeration order):
+Each fan has its own hwmon directory; read and set the duty cycle there (the number depends on enumeration order, for example `hwmon5`):
 
 ```shell
 cat /sys/class/hwmon/hwmon5/pwm1
@@ -449,6 +463,7 @@ Check the current HOST chip temperature:
 ```shell
 cat /sys/class/thermal/thermal_zone0/temp
 ```
+
 
 ## PCIe M.2 Slots [step]
 
@@ -493,7 +508,7 @@ lspci -vv | grep -i "LnkSta"
 
 ## Watchdog [step]
 
-AIBOX QUA KIT uses the external PC9202 watchdog; the driver registers `/dev/wdt_core`.
+AIBOX QUA and AIBOX QUA KIT use the external PC9202 watchdog; the driver registers `/dev/wdt_core`.
 
 Check that the device exists:
 
@@ -519,7 +534,7 @@ Once enabled, the watchdog must be fed by writing to it again before the timeout
 
 ## Type-C Interface [step]
 
-The Type-C port of AIBOX QUA KIT is a full-function port that supports USB 3.0 data transfer, DP audio/video output, ADB debugging and firmware flashing.
+The Type-C ports of AIBOX QUA and AIBOX QUA KIT are full-function ports that support USB 3.0 data transfer, DP audio/video output, ADB debugging and firmware flashing.
 
 ### USB 3.0 Data Transfer
 
@@ -588,7 +603,7 @@ The same Type-C port can be used for flashing: put the device into Loader or Mas
 
 ## USB 3.0 HOST Ports [step]
 
-AIBOX QUA KIT provides two USB 3.0 HOST (Type-A) ports for USB drives, keyboards, mice and other peripherals.
+AIBOX QUA and AIBOX QUA KIT each provide two USB 3.0 HOST (Type-A) ports for USB drives, keyboards, mice and other peripherals.
 
 Check the device after plugging in a USB drive:
 

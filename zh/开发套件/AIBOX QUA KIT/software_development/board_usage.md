@@ -1,5 +1,11 @@
 # 硬件功能使用
 
+<Callout title="说明" type="info">
+
+本页同时适用于 AIBOX QUA 与 AIBOX QUA KIT。未注明适用型号的功能为两者通用；标注为 AIBOX QUA KIT 的功能仅在该开发套件上提供。
+
+</Callout>
+
 ## 调试串口 [step]
 
 AIBOX QUA KIT 的调试串口由载板上的 Debug 接口（3P-2mm 排针）引出，在系统中对应 `ttyFIQ0`。
@@ -11,7 +17,7 @@ AIBOX QUA KIT 的调试串口由载板上的 Debug 接口（3P-2mm 排针）引�
 串口位置参考下图：
 
 <center>
-<img alt="" src="../../../../aibox_img/AIBOX-QUA-KIT/AIBOX-QUA-KIT-interface-Debug.png" width="900">
+<img alt="" src="../../../../aibox_img/AIBOX-QUA/AIBOX-QUA-KIT-interface-Debug.png" width="900">
 </center>
 
 ### 串口参数
@@ -62,7 +68,7 @@ sudo minicom -s
 
 ## HDMI [step]
 
-AIBOX QUA KIT 提供 1 路 HDMI 2.1 接口，最高支持 8K@60Hz 输出，可连接显示器或电视使用。系统默认自动登录 `firefly` 用户（密码 `firefly`）。
+AIBOX QUA 与 AIBOX QUA KIT 均提供 1 路 HDMI 2.1 接口，最高支持 8K@60Hz 输出，可连接显示器或电视使用。系统默认自动登录 `firefly` 用户（密码 `firefly`）。
 
 ### 查看与设置分辨率
 
@@ -95,7 +101,7 @@ aplay -D plughw:0,0 test.wav
 
 ## 以太网 [step]
 
-AIBOX QUA KIT 提供两个以太网口：
+AIBOX QUA 与 AIBOX QUA KIT 均提供两个以太网口：
 
 | 接口 | 控制器 | 速率 | 系统设备名 | 说明 |
 | --- | --- | --- | --- | --- |
@@ -128,7 +134,7 @@ ethtool eth1 | grep -i speed
 
 ## Wi-Fi 与蓝牙 [step]
 
-AIBOX QUA KIT 板载 Wi-Fi 6 与蓝牙 5.2 模块（双频），Wi-Fi 走 SDIO 总线，蓝牙走 UART7。系统中有两种方式配置 Wi-Fi。
+AIBOX QUA 与 AIBOX QUA KIT 板载 Wi-Fi 6 与蓝牙 5.2 模块（双频），Wi-Fi 走 SDIO 总线，蓝牙走 UART7。系统中有两种方式配置 Wi-Fi。
 
 ### 界面方式
 
@@ -257,7 +263,7 @@ bluetoothctl
 
 ## SD 卡 [step]
 
-AIBOX QUA KIT 提供 1 个 TF 卡（Micro SD 卡）接口，插入 TF 卡后系统会自动识别。
+AIBOX QUA 与 AIBOX QUA KIT 均提供 1 个 TF 卡（Micro SD 卡）接口，插入 TF 卡后系统会自动识别。
 
 查看块设备：
 
@@ -289,7 +295,7 @@ sudo umount /mnt/sdcard
 
 ### 简介
 
-AIBOX QUA KIT 使用 HYM8563 作为外部 RTC，通过 I2C 总线连接，并配有纽扣电池座，可以在短时间掉电后继续计时。系统中对应 `rtc0`。
+AIBOX QUA 与 AIBOX QUA KIT 均使用 HYM8563 作为外部 RTC，通过 I2C 总线连接，并配有纽扣电池座，可以在短时间掉电后继续计时。系统中对应 `rtc0`。
 
 ### 接口使用
 
@@ -402,7 +408,7 @@ echo none | sudo tee /sys/class/leds/led1\:green/trigger
 
 ## 蜂鸣器 [step]
 
-AIBOX QUA KIT 载板上的蜂鸣器由 PWM13 驱动，设备名为 `pwm-beeper`。该驱动通过虚拟控制台的响铃路径发声，需要向控制台设备（如 `/dev/tty1`）写入响铃字符或发送 KDMKTONE 指令。
+AIBOX QUA 板载蜂鸣器与 AIBOX QUA KIT 载板上的蜂鸣器均由 PWM13 驱动，设备名为 `pwm-beeper`。该驱动通过虚拟控制台的响铃路径发声，需要向控制台设备（如 `/dev/tty1`）写入响铃字符或发送 KDMKTONE 指令。
 
 播放一声默认提示音：
 
@@ -418,6 +424,12 @@ sudo python3 -c 'import fcntl,os;fd=os.open("/dev/tty1",os.O_RDWR);fcntl.ioctl(f
 
 ## 风扇 [step]
 
+### AIBOX QUA
+
+AIBOX QUA 内置散热风扇，由 `pwm-fan` 驱动控制，系统启动后根据温度自动调速。
+
+### AIBOX QUA KIT
+
 AIBOX QUA KIT 载板提供 3 路 4P-1.25 风扇接口，分别由 PWM3、PWM11、PWM0 控制，并带 FG 测速引脚：
 
 | 接口 | PWM | 测速引脚 |
@@ -426,14 +438,16 @@ AIBOX QUA KIT 载板提供 3 路 4P-1.25 风扇接口，分别由 PWM3、PWM11�
 | FAN2 | PWM11 | GPIO1_PC6 |
 | FAN3 | PWM0 | GPIO1_PA3 |
 
-风扇节点由 hwmon 导出，先确认设备名（`name` 为 `pwmfan`）：
+### 风扇控制
+
+AIBOX QUA 的内置风扇与 AIBOX QUA KIT 的各路风扇均由 hwmon 导出，先确认设备名（`name` 为 `pwmfan`）：
 
 ```shell
 ls /sys/class/hwmon/
 grep -H . /sys/class/hwmon/hwmon*/name
 ```
 
-每个风扇对应一个 hwmon 目录，找到后即可查看与设置占空比（编号以实际枚举为准）：
+每个风扇对应一个 hwmon 目录，找到后即可查看与设置占空比（编号以实际枚举为准，例如 `hwmon5`）：
 
 ```shell
 cat /sys/class/hwmon/hwmon5/pwm1
@@ -451,6 +465,7 @@ sudo sh -c 'echo 255 > /sys/class/hwmon/hwmon5/pwm1'
 ```shell
 cat /sys/class/thermal/thermal_zone0/temp
 ```
+
 
 ## PCIe M.2 插槽 [step]
 
@@ -495,7 +510,7 @@ lspci -vv | grep -i "LnkSta"
 
 ## 看门狗 [step]
 
-AIBOX QUA KIT 使用外部看门狗芯片 PC9202，驱动注册的设备名为 `/dev/wdt_core`。
+AIBOX QUA 与 AIBOX QUA KIT 均使用外部看门狗芯片 PC9202，驱动注册的设备名为 `/dev/wdt_core`。
 
 确认设备存在：
 
@@ -521,7 +536,7 @@ echo d | sudo tee /dev/wdt_core
 
 ## Type-C 接口 [step]
 
-AIBOX QUA KIT 的 Type-C 接口属于全功能接口，支持 USB 3.0 数据传输、DP 音视频输出、ADB 调试和固件烧录等功能，下面分别演示。
+AIBOX QUA 与 AIBOX QUA KIT 的 Type-C 接口均属于全功能接口，支持 USB 3.0 数据传输、DP 音视频输出、ADB 调试和固件烧录等功能，下面分别演示。
 
 ### USB 3.0 数据传输
 
@@ -590,7 +605,7 @@ Type-C 接口也可以用于烧写固件：设备进入 Loader 或 MaskRom 模�
 
 ## USB 3.0 HOST 接口 [step]
 
-AIBOX QUA KIT 提供 2 路 USB 3.0 HOST 接口（Type-A），可连接 U 盘、键盘、鼠标等外设。
+AIBOX QUA 与 AIBOX QUA KIT 均提供 2 路 USB 3.0 HOST 接口（Type-A），可连接 U 盘、键盘、鼠标等外设。
 
 插入 U 盘后查看设备：
 

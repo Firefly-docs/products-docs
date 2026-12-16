@@ -76,7 +76,7 @@ Usually there are two modes for firmware upgrade: Loader mode and MaskRom mode. 
     ### Loader Mode
     Connect one end of the Type-C cable to the host and the other end to the Type-C (OTG) interface of AIBOX QUA.
 
-    After connecting the Type-C Cable, run the following command in the terminal of the HDMI desktop:
+    After connecting the Type-C Cable, run the following command in the serial terminal or the terminal of the HDMI desktop:
 
     ```shell
     reboot loader

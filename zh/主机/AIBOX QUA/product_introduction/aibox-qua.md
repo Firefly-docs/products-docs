@@ -1,4 +1,4 @@
-# 简介
+# AIBOX QUA
 
 [规格书](https://download.t-firefly.com/Spec/Computers/AIBOX%20QUA_Specification_CN.pdf) | [下载资料](https://community.t-firefly.com/doc/download/441)
 

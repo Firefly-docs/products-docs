@@ -1,13 +1,13 @@
 # 大语言模型
 ## RKLLM 介绍 [step]
-RKLLM SDK可以帮助用户快速将大语言模型部署到AIBOX QUA KIT上。
+RKLLM SDK可以帮助用户快速将大语言模型部署到AIBOX QUA上。
 [SDK下载](https://github.com/airockchip/rknn-llm)
 ### 1.1 RKLLM-Toolkit 功能介绍
 RKLLM-Toolkit 是为用户提供在计算机上进行大语言模型的量化、转换的开发套件。通过该工具提供的 Python 接口可以便捷地完成以下功能：
 * 模型转换：支持将 Hugging Face 格式的大语言模型（Large Language Model, LLM）转换为RKLLM 模型，转换后的 RKLLM 模型能够在 Rockchip NPU 平台上加载使用。
 * 量化功能：支持将浮点模型量化为定点模型，目前支持的量化类型包括 w4a16 和 w8a8。
 ### 1.2 RKLLM Runtime 功能介绍
-RKLLM Runtime 主 要 负 责 加 载 RKLLM-Toolkit 转换得到的 RKLLM 模型，并在AIBOX QUA KIT 板端通过调用 NPU 驱动在 Rockchip NPU 上实现 RKLLM 模型的推理。在推理RKLLM 模型时，用户可以自行定义 RKLLM 模型的推理参数设置，定义不同的文本生成方式，并通过预先定义的回调函数不断获得模型的推理结果。
+RKLLM Runtime 主 要 负 责 加 载 RKLLM-Toolkit 转换得到的 RKLLM 模型，并在AIBOX QUA 板端通过调用 NPU 驱动在 Rockchip NPU 上实现 RKLLM 模型的推理。在推理RKLLM 模型时，用户可以自行定义 RKLLM 模型的推理参数设置，定义不同的文本生成方式，并通过预先定义的回调函数不断获得模型的推理结果。
 
 ## RKLLM-Toolkit 安装 [step]
 RKLLM-Toolkit目前只适用于Linux PC，建议使用`Ubuntu20.04(x64)`。因为系统中可能同时有多个版本的 Python 环境，建议使用 miniforge3 管理 Python 环境。
@@ -90,7 +90,7 @@ INFO: Exporting the model, please wait ....
 [=================================================>] 597/597 (100%)
 INFO: Model has been saved to ./DeepSeek-R1-Distill-Qwen-1.5B_W8A8_RK3588.rkllm!
 ```
-#### 3.1.2 在 AIBOX QUA KIT 上部署运行RKLLM模型
+#### 3.1.2 在 AIBOX QUA 上部署运行RKLLM模型
 ##### 3.1.2.1 板端内核要求
 在板端使用RKLLM Runtime 进行模型推理前，首先需要确认板端的NPU 内核是否为`v0.9.8`版本以上
 ```

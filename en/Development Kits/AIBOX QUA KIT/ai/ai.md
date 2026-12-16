@@ -13,7 +13,7 @@
   <CodeBlockTab value="llm">
 
 ### RKLLM Introduction [step]
-The RKLLM SDK helps users quickly deploy large language models onto AIBOX QUA KIT.
+The RKLLM SDK helps users quickly deploy large language models onto AIBOX QUA.
 [SDK Download](https://github.com/airockchip/rknn-llm)
 
 #### RKLLM-Toolkit Functions Introduction
@@ -22,7 +22,7 @@ The RKLLM-Toolkit is a development suite designed for users to perform quantizat
 * Quantization: Supports quantizing floating-point models to fixed-point models. Currently supported quantization types include w4a16 and w8a8.
 
 #### RKLLM Runtime Functions Introduction
-The RKLLM Runtime is primarily responsible for loading RKLLM models converted using the RKLLM-Toolkit and performing inference on the Rockchip NPU by invoking the NPU driver on the AIBOX QUA KIT board. During the inference of RKLLM models, users can customize the inference parameters, define various text generation methods, and continuously receive inference results through predefined callback functions.
+The RKLLM Runtime is primarily responsible for loading RKLLM models converted using the RKLLM-Toolkit and performing inference on the Rockchip NPU by invoking the NPU driver on the AIBOX QUA board. During the inference of RKLLM models, users can customize the inference parameters, define various text generation methods, and continuously receive inference results through predefined callback functions.
 
 ### RKLLM-Toolkit Installation [step]
 The RKLLM-Toolkit is currently only available for Linux PC, with `Ubuntu 20.04(x64)` recommended. Since multiple versions of Python environments might be present on the system, it is advisable to use miniforge3 to manage Python environments.
@@ -106,7 +106,7 @@ INFO: Exporting the model, please wait ....
 [=================================================>] 597/597 (100%)
 INFO: Model has been saved to ./DeepSeek-R1-Distill-Qwen-1.5B_W8A8_RK3588.rkllm!
 ```
-##### Deploy And Run The RKLLM Model On AIBOX QUA KIT.
+##### Deploy And Run The RKLLM Model On AIBOX QUA.
 
 ###### Kernel Requirements
 Before performing model inference with RKLLM Runtime, you must first verify that the NPU kernel on the board is version `v0.9.8` or higher.
@@ -126,7 +126,7 @@ chmod +x ./build-linux.sh
 # Compilation
 ./build-linux.sh
 ```
-###### Running Inference On AIBOX QUA KIT
+###### Running Inference On AIBOX QUA
 After compiling, generate the executable program `install/demo_Linux_aarch64/llm_demo`. Transfer the compiled `llm_demo` executable and the library file `rkllm-runtime/runtime/Linux/librkllm_api/aarch64/librkllmrt.so` and fixed frequency script `rknn-llm/scripts/fix_freq_rk3588.sh` to the board using `scp` command.
 ```
 firefly@firefly:~$ ./fix_freq_rk3588.sh
@@ -166,7 +166,7 @@ A1: Check the available RAM on your PC.Models with larger parameter sizes requir
 
   <CodeBlockTab value="npu">
 
-AIBOX QUA KIT supports the deployment of a range of mainstream artificial intelligence algorithms, including but not limited to the following categories of algorithms:
+AIBOX QUA supports the deployment of a range of mainstream artificial intelligence algorithms, including but not limited to the following categories of algorithms:
 
 | sample                                                                                                | category	                 |
 | ---------------------------------------------------------------------------------------               | --------------                 |
@@ -194,10 +194,10 @@ AIBOX QUA KIT supports the deployment of a range of mainstream artificial intell
 | [yolov8_seg](https://github.com/airockchip/rknn_model_zoo/tree/main/examples/yolov8_seg)              | Instance segmentation          |
 | [yolox](https://github.com/airockchip/rknn_model_zoo/tree/main/examples/yolox)                        | Object Detection               |
 
-In addition to the above artificial intelligence algorithms,see [rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo) for more examples.AIBOX QUA KIT also supports large language models. For information on deploying large language models, please refer to the [Large Language Model](usage_llm_rockchip.md) section.
+In addition to the above artificial intelligence algorithms,see [rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo) for more examples.AIBOX QUA also supports large language models. For information on deploying large language models, please refer to the [Large Language Model](usage_llm_rockchip.md) section.
 
 ### NPU Usage [step]
-AIBOX QUA KIT comes with a built-in NPU module,offering processing performance of up to 6 TOPS.To use this NPU,you need to download the [RKNN SDK](https://github.com/airockchip/rknn-toolkit2).The RKNN SDK provides C++/Python programming interfaces, which help users deploy RKNN models exported by RKNN-Toolkit2,accelerating the deployment of AI applications. The overall development steps for RKNN are divided into three main parts: model conversion, model evaluation, board-side deployment and execution.
+AIBOX QUA comes with a built-in NPU module,offering processing performance of up to 6 TOPS.To use this NPU,you need to download the [RKNN SDK](https://github.com/airockchip/rknn-toolkit2).The RKNN SDK provides C++/Python programming interfaces, which help users deploy RKNN models exported by RKNN-Toolkit2,accelerating the deployment of AI applications. The overall development steps for RKNN are divided into three main parts: model conversion, model evaluation, board-side deployment and execution.
 
 <center>
 
@@ -208,7 +208,7 @@ AIBOX QUA KIT comes with a built-in NPU module,offering processing performance o
 *  <font color=blue>**Board-Side Deployment and Execution**</font>:Involves loading the RKNN model onto the RKNPU platform, and performing model preprocessing, inference, post-processing, and release.<br></br>
 
 ### RKNN-Toolkit2 [step]
-RKNN-Toolkit2 RKNN-Toolkit2 is a development suite provided for model conversion, inference, and performance evaluation on `PC` and Rockchip NPU platforms. Users can conveniently perform various operations using the Python interface provided by this tool.**Note**:The RKNN-Toolkit2 development suite runs on the `PC x86_64` platform and should not be installed on the AIBOX QUA KIT board.
+RKNN-Toolkit2 RKNN-Toolkit2 is a development suite provided for model conversion, inference, and performance evaluation on `PC` and Rockchip NPU platforms. Users can conveniently perform various operations using the Python interface provided by this tool.**Note**:The RKNN-Toolkit2 development suite runs on the `PC x86_64` platform and should not be installed on the AIBOX QUA board.
 
 #### RKNN-Toolkit2 Installation
 The RKNN SDK offers two installation methods for RKNN-Toolkit2: via Docker and via pip. Users can choose either method for installation. Here is an example using pip on `PC Ubuntu20.04(x64)`.Since there may be multiple versions of Python environments on the system, it is recommended to use miniforge3 to manage the Python environment.

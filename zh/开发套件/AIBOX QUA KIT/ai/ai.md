@@ -13,14 +13,14 @@
   <CodeBlockTab value="llm">
 
 ### RKLLM 介绍 [step]
-RKLLM SDK可以帮助用户快速将大语言模型部署到AIBOX QUA KIT上。
+RKLLM SDK可以帮助用户快速将大语言模型部署到AIBOX QUA上。
 [SDK下载](https://github.com/airockchip/rknn-llm)
 #### RKLLM-Toolkit 功能介绍
 RKLLM-Toolkit 是为用户提供在计算机上进行大语言模型的量化、转换的开发套件。通过该工具提供的 Python 接口可以便捷地完成以下功能：
 * 模型转换：支持将 Hugging Face 格式的大语言模型（Large Language Model, LLM）转换为RKLLM 模型，转换后的 RKLLM 模型能够在 Rockchip NPU 平台上加载使用。
 * 量化功能：支持将浮点模型量化为定点模型，目前支持的量化类型包括 w4a16 和 w8a8。
 #### RKLLM Runtime 功能介绍
-RKLLM Runtime 主 要 负 责 加 载 RKLLM-Toolkit 转换得到的 RKLLM 模型，并在AIBOX QUA KIT 板端通过调用 NPU 驱动在 Rockchip NPU 上实现 RKLLM 模型的推理。在推理RKLLM 模型时，用户可以自行定义 RKLLM 模型的推理参数设置，定义不同的文本生成方式，并通过预先定义的回调函数不断获得模型的推理结果。
+RKLLM Runtime 主 要 负 责 加 载 RKLLM-Toolkit 转换得到的 RKLLM 模型，并在AIBOX QUA 板端通过调用 NPU 驱动在 Rockchip NPU 上实现 RKLLM 模型的推理。在推理RKLLM 模型时，用户可以自行定义 RKLLM 模型的推理参数设置，定义不同的文本生成方式，并通过预先定义的回调函数不断获得模型的推理结果。
 
 ### RKLLM-Toolkit 安装 [step]
 RKLLM-Toolkit目前只适用于Linux PC，建议使用`Ubuntu20.04(x64)`。因为系统中可能同时有多个版本的 Python 环境，建议使用 miniforge3 管理 Python 环境。
@@ -103,7 +103,7 @@ INFO: Exporting the model, please wait ....
 [=================================================>] 597/597 (100%)
 INFO: Model has been saved to ./DeepSeek-R1-Distill-Qwen-1.5B_W8A8_RK3588.rkllm!
 ```
-##### 在 AIBOX QUA KIT 上部署运行RKLLM模型
+##### 在 AIBOX QUA 上部署运行RKLLM模型
 ###### 板端内核要求
 在板端使用RKLLM Runtime 进行模型推理前，首先需要确认板端的NPU 内核是否为`v0.9.8`版本以上
 ```
@@ -179,7 +179,7 @@ A1：检查 PC 可用运行内存，参数量越大的模型转换或者运行�
 
   <CodeBlockTab value="npu">
 
-AIBOX QUA KIT支持一系列主流人工智能算法的部署，支持但不限于以下算法类別：
+AIBOX QUA支持一系列主流人工智能算法的部署，支持但不限于以下算法类別：
 
 | sample                                                                                                | 算法类别	       |
 | ---------------------------------------------------------------------------------------               | -------------- |
@@ -207,10 +207,10 @@ AIBOX QUA KIT支持一系列主流人工智能算法的部署，支持但不限�
 | [yolov8_seg](https://github.com/airockchip/rknn_model_zoo/tree/main/examples/yolov8_seg)              | 实例分割        |
 | [yolox](https://github.com/airockchip/rknn_model_zoo/tree/main/examples/yolox)                        | 目标检测        |
 
-除了以上人工智能算法，更多RK官方例程请参考[rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo)。AIBOX QUA KIT还支持大语言模型，大语言模型部署请参考[大模型部署](usage_llm_rockchip.md)这一章节
+除了以上人工智能算法，更多RK官方例程请参考[rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo)。AIBOX QUA还支持大语言模型，大语言模型部署请参考[大模型部署](usage_llm_rockchip.md)这一章节
 
 ### NPU使用 [step]
-AIBOX QUA KIT 内置 NPU 模块, 处理性能最高可达6TOPS。使用该NPU需要下载[RKNN SDK](https://github.com/airockchip/rknn-toolkit2)，RKNN SDK 提供 C++/python 编程接口，能够帮助用户部署使用 RKNN-Toolkit2 导出的 RKNN 模型，加速 AI 应用的落地。RKNN 的整体开发步骤，流程主要分为3 个部分：模型转换、模型评估和板端部署运行。
+AIBOX QUA 内置 NPU 模块, 处理性能最高可达6TOPS。使用该NPU需要下载[RKNN SDK](https://github.com/airockchip/rknn-toolkit2)，RKNN SDK 提供 C++/python 编程接口，能够帮助用户部署使用 RKNN-Toolkit2 导出的 RKNN 模型，加速 AI 应用的落地。RKNN 的整体开发步骤，流程主要分为3 个部分：模型转换、模型评估和板端部署运行。
 <center>
 
 ![](../../../../aibox_img/npu_development_process.png)
@@ -219,7 +219,7 @@ AIBOX QUA KIT 内置 NPU 模块, 处理性能最高可达6TOPS。使用该NPU需
 * <font color=blue>**模型评估**</font>: 模型评估阶段帮助用户量化和分析模型性能，包括精度、连板推理性能和内存占用等关键指标。<br></br>
 *  <font color=blue>**板端部署运行**</font>: 加载 RKNN 模型到 RKNPU 平台，进行模型前处理、推理、后处理、释放等流程。<br></br>
 ### RKNN-Toolkit2工具 [step]
-RKNN-Toolkit2 是为用户提供在`PC`、Rockchip NPU 平台上进行模型转换、推理和性能评估的开发套件，用户通过该工具提供的 Python 接口可以便捷地完成各种操作。**注意**：RKNN-Toolkit2 开发套件运行在`PC x86_64`平台上，请勿安装在AIBOX QUA KIT板端。
+RKNN-Toolkit2 是为用户提供在`PC`、Rockchip NPU 平台上进行模型转换、推理和性能评估的开发套件，用户通过该工具提供的 Python 接口可以便捷地完成各种操作。**注意**：RKNN-Toolkit2 开发套件运行在`PC x86_64`平台上，请勿安装在AIBOX QUA板端。
 
 #### RKNN-Toolkit2安装
 RKNN SDK 提供两种RKNN-Toolkit2安装方式，通过Docker方式安装和通过pip方式安装，用户可自行选择任意一种方式进行安装。这里以pip方式为例，在`PC Ubuntu20.04(x64)`安装。因为系统中可能同时有多个版本的 Python 环境，建议使用 miniforge3 管理 Python 环境。

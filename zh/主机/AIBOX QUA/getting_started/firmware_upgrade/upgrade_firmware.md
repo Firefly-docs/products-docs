@@ -76,7 +76,7 @@
     ### Loader模式
     Type-C 数据线一端连接主机，另一端连接 AIBOX QUA 的 Type-C（OTG）接口。
 
-    Type-C 数据线接好后，在 HDMI 桌面的终端中运行以下命令：
+    Type-C 数据线接好后，在串口调试终端或 HDMI 桌面的终端中运行以下命令：
 
     ```shell
     reboot loader

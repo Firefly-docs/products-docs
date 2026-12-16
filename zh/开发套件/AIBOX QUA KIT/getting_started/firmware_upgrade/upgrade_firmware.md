@@ -2,11 +2,11 @@
 
 ## 前言
 
-本文介绍了如何将主机上的固件，通过Type-C 数据线烧录到 AIBOX QUA KIT 的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
+本文介绍了如何将主机上的固件，通过Type-C 数据线烧录到 AIBOX QUA 的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
 
 ## 准备工具 [step]
-* AIBOX QUA KIT
-* 固件（通过 SDK 编译获得，或从[资源下载](https://community.t-firefly.com/doc/download/439)页获取）
+* AIBOX QUA
+* 固件（通过 SDK 编译获得，或从[资源下载](https://community.t-firefly.com/doc/download/441)页获取）
 * 主机
 * 良好的Type-C 数据线
 
@@ -37,13 +37,13 @@
     下载 [Release_DriverAssistant.zip](https://community.t-firefly.com/doc/download/)，解压，然后运行里面的 DriverInstall.exe 。为了所有设备都使用更新的驱动，请先选择`驱动卸载`，然后再选择`驱动安装`。
     <center>
 
-    ![](../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_install_rk_usb.jpg)
+    ![](../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_install_rk_usb.jpg)
     </center>
 
     * 运行AndroidTool的RKDevTool.exe
 
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_androidtool_zh.png" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_androidtool_zh.png" width="800">
     </center>
   </CodeBlockTab>
 
@@ -74,7 +74,7 @@
   </CodeBlockTabsList>
   <CodeBlockTab value="loader">
     ### Loader模式
-    Type-C 数据线一端连接主机，另一端连接 AIBOX QUA KIT 的 Type-C（OTG）接口。
+    Type-C 数据线一端连接主机，另一端连接 AIBOX QUA 的 Type-C（OTG）接口。
 
     Type-C 数据线接好后，在串口调试终端或 HDMI 桌面的终端中运行以下命令：
 
@@ -89,13 +89,13 @@
 
     通过AndroidTool工具可以看到下方提示`Found One LOADER Device`
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_androidtool_zh.png" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_androidtool_zh.png" width="800">
     </center>
 
     如果有进行"进入Loader模式"的操作，仍旧没有看到烧写工具提示LOADER，此时可以看一下Windows主机是否有提示发现新硬件并配置驱动。打开设备管理器，会见到新设备 `Rockusb Device` 出现，如下图。如果没有，可返回上一步重新[安装驱动](upgrade_firmware.html#windows-cao-zuo-xi-tong)。
 
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_new_equipment.jpg" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_new_equipment.jpg" width="800">
     </center>
 
     **Linux操作系统**
@@ -122,7 +122,7 @@
     按住载板上的 BOOT 按键不放，然后给设备上电（或按 Reset 键），即可进入 MaskRom 模式。
 
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_maskrom_zh.png" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_maskrom_zh.png" width="800">
     </center>
   </CodeBlockTab>
 </CodeBlockTabs>
@@ -147,7 +147,7 @@
     4. <font color=#ff0000 >如果升级失败，可以尝试先按`EraseFlash `按钮来擦除 Flash，然后再升级。</font>
 
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_erase_flash_zh.png" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_erase_flash_zh.png" width="800">
     </center>
   </CodeBlockTab>
 

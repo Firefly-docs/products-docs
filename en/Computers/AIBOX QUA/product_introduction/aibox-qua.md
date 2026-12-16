@@ -1,4 +1,4 @@
-# Introduction
+# AIBOX QUA
 
 [Datasheet](https://download.t-firefly.com/Spec/Computers/AIBOX%20QUA_Specification_EN.pdf) | [Downloads](https://community.t-firefly.com/en/doc/download/441)
 

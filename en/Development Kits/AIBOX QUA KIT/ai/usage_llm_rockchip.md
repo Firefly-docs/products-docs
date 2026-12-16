@@ -1,6 +1,6 @@
 # Large Language Model
 ## RKLLM Introduction [step]
-The RKLLM SDK helps users quickly deploy large language models onto AIBOX QUA KIT.
+The RKLLM SDK helps users quickly deploy large language models onto AIBOX QUA.
 [SDK Download](https://github.com/airockchip/rknn-llm)
 
 ### 1.1 RKLLM-Toolkit Functions Introduction
@@ -9,7 +9,7 @@ The RKLLM-Toolkit is a development suite designed for users to perform quantizat
 * Quantization: Supports quantizing floating-point models to fixed-point models. Currently supported quantization types include w4a16 and w8a8.
 
 ### 1.2 RKLLM Runtime Functions Introduction
-The RKLLM Runtime is primarily responsible for loading RKLLM models converted using the RKLLM-Toolkit and performing inference on the Rockchip NPU by invoking the NPU driver on the AIBOX QUA KIT board. During the inference of RKLLM models, users can customize the inference parameters, define various text generation methods, and continuously receive inference results through predefined callback functions.
+The RKLLM Runtime is primarily responsible for loading RKLLM models converted using the RKLLM-Toolkit and performing inference on the Rockchip NPU by invoking the NPU driver on the AIBOX QUA board. During the inference of RKLLM models, users can customize the inference parameters, define various text generation methods, and continuously receive inference results through predefined callback functions.
 
 ## RKLLM-Toolkit Installation [step]
 The RKLLM-Toolkit is currently only available for Linux PC, with `Ubuntu 20.04(x64)` recommended. Since multiple versions of Python environments might be present on the system, it is advisable to use miniforge3 to manage Python environments.
@@ -93,7 +93,7 @@ INFO: Exporting the model, please wait ....
 [=================================================>] 597/597 (100%)
 INFO: Model has been saved to ./DeepSeek-R1-Distill-Qwen-1.5B_W8A8_RK3588.rkllm!
 ```
-#### 3.1.2 Deploy And Run The RKLLM Model On AIBOX QUA KIT.
+#### 3.1.2 Deploy And Run The RKLLM Model On AIBOX QUA.
 
 ##### 3.1.2.1 Kernel Requirements
 Before performing model inference with RKLLM Runtime, you must first verify that the NPU kernel on the board is version `v0.9.8` or higher.
@@ -113,7 +113,7 @@ chmod +x ./build-linux.sh
 # Compilation
 ./build-linux.sh
 ```
-##### 3.1.2.3 Running Inference On AIBOX QUA KIT
+##### 3.1.2.3 Running Inference On AIBOX QUA
 After compiling, generate the executable program `install/demo_Linux_aarch64/llm_demo`. Transfer the compiled `llm_demo` executable and the library file `rkllm-runtime/runtime/Linux/librkllm_api/aarch64/librkllmrt.so` and fixed frequency script `rknn-llm/scripts/fix_freq_rk3588.sh` to the board using `scp` command.
 ```
 firefly@firefly:~$ ./fix_freq_rk3588.sh

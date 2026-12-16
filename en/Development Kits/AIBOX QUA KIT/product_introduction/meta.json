@@ -1,6 +1,7 @@
 {
   "title": "Product Introduction",
   "pages": [
-    "started.md"
+    "aibox-qua.md",
+    "aibox-qua-kit.md"
   ]
 }

@@ -2,11 +2,11 @@
 
 ## Introduction
 
-This document describes how to flash firmware to the storage of AIBOX QUA KIT from a host computer via a Type-C Cable. During the upgrade, the appropriate upgrade method should be selected according to the host operating system and the firmware type.
+This document describes how to flash firmware to the storage of AIBOX QUA from a host computer via a Type-C Cable. During the upgrade, the appropriate upgrade method should be selected according to the host operating system and the firmware type.
 
 ## Tools [step]
-* AIBOX QUA KIT
-* Firmware (built from the SDK, or obtained from the [Downloads](https://community.t-firefly.com/en/doc/download/439) page)
+* AIBOX QUA
+* Firmware (built from the SDK, or obtained from the [Downloads](https://community.t-firefly.com/en/doc/download/441) page)
 * Host computer
 * A good Type-C Cable
 
@@ -37,13 +37,13 @@ Firmware can be built from the SDK, or downloaded from the Downloads page (unifi
     Download [Release_DriverAssistant.zip](https://community.t-firefly.com/en/doc/download/), unzip it, and run DriverInstall.exe inside. To ensure all devices use the updated driver, please select `Driver Uninstall` first, and then select `Driver Install`.
     <center>
 
-    ![](../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_install_rk_usb.jpg)
+    ![](../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_install_rk_usb.jpg)
     </center>
 
     * Run RKDevTool.exe of AndroidTool
 
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_androidtool_zh.png" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_androidtool_zh.png" width="800">
     </center>
   </CodeBlockTab>
 
@@ -74,7 +74,7 @@ Usually there are two modes for firmware upgrade: Loader mode and MaskRom mode. 
   </CodeBlockTabsList>
   <CodeBlockTab value="loader">
     ### Loader Mode
-    Connect one end of the Type-C cable to the host and the other end to the Type-C (OTG) interface of AIBOX QUA KIT.
+    Connect one end of the Type-C cable to the host and the other end to the Type-C (OTG) interface of AIBOX QUA.
 
     After connecting the Type-C Cable, run the following command in the serial terminal or the terminal of the HDMI desktop:
 
@@ -89,13 +89,13 @@ Usually there are two modes for firmware upgrade: Loader mode and MaskRom mode. 
 
     The AndroidTool will show `Found One LOADER Device` at the bottom.
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_androidtool_zh.png" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_androidtool_zh.png" width="800">
     </center>
 
     If the board still does not show LOADER in the flashing tool after the operation, check whether the Windows host prompts that new hardware is found and configures the driver. Open Device Manager and you will see a new device `Rockusb Device`, as shown below. If not, go back to the previous step and [install the driver](upgrade_firmware.html#windows-cao-zuo-xi-tong) again.
 
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_new_equipment.jpg" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_new_equipment.jpg" width="800">
     </center>
 
     **Linux**
@@ -122,7 +122,7 @@ Usually there are two modes for firmware upgrade: Loader mode and MaskRom mode. 
     Hold down the BOOT button on the carrier board and then power on the device (or press the Reset button) to enter MaskRom mode.
 
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_maskrom_zh.png" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_maskrom_zh.png" width="800">
     </center>
   </CodeBlockTab>
 </CodeBlockTabs>
@@ -147,7 +147,7 @@ Usually there are two modes for firmware upgrade: Loader mode and MaskRom mode. 
     4. <font color=#ff0000 >If the upgrade fails, try clicking the `EraseFlash` button to erase the flash first, and then upgrade.</font>
 
     <center>
-    <img alt="" src="../../../../../aibox_img/AIBOX-QUA-KIT/upgrade_firmware_erase_flash_zh.png" width="800">
+    <img alt="" src="../../../../../aibox_img/AIBOX-QUA/upgrade_firmware_erase_flash_zh.png" width="800">
     </center>
   </CodeBlockTab>
 

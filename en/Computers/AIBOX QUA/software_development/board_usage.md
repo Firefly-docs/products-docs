@@ -1,8 +1,72 @@
 # Hardware Function Usage
 
+<Callout title="Note" type="info">
+
+This page applies to both AIBOX QUA and AIBOX QUA KIT. Functions without a specific model note are shared by both; functions marked AIBOX QUA KIT are available only on the development kit.
+
+</Callout>
+
+## Debug UART [step]
+
+The debug UART of AIBOX QUA KIT is brought out on the 3P-2mm Debug header on the carrier board, and appears as `ttyFIQ0` in the system.
+
+### Hardware Connection
+
+Connect a USB-to-TTL cable to the Debug header. TX and RX must be crossed: the board RX goes to the cable TX, and the board TX goes to the cable RX; connect GND as well. Pin order follows the silkscreen on the carrier board.
+
+The Debug header is located as shown below:
+
+<center>
+<img alt="" src="../../../../aibox_img/AIBOX-QUA/AIBOX-QUA-KIT-interface-Debug.png" width="900">
+</center>
+
+### Serial Parameters
+
+* Baud rate: 1500000
+* Data bits: 8
+* Stop bits: 1
+* Parity: none
+* Flow control: none
+
+### Using the Serial Console
+
+#### On Windows
+
+MobaXterm (free edition) is recommended:
+
+1. Select `Serial` as the session type.
+2. Set `Serial port` to the COM port found in Device Manager.
+3. Set `Speed (bsp)` to `1500000`.
+4. Click `OK`.
+
+Press Enter to see the console, the default user is `firefly` and the password is `firefly`.
+
+#### On Ubuntu
+
+minicom, picocom and kermit all work; minicom is described below.
+
+```
+sudo apt-get install minicom
+```
+
+Check the serial device after connecting the cable:
+
+```
+$ ls /dev/ttyUSB*
+/dev/ttyUSB0
+```
+
+Run:
+
+```
+sudo minicom -s
+```
+
+Choose `Serial port setup`, set `Bps/Par/Bits` to `1500000 8N1`, set both flow controls to `No`, save and exit.
+
 ## HDMI [step]
 
-AIBOX QUA provides one HDMI 2.1 port with up to 8K@60Hz output for monitors and TVs. The system logs in as `firefly` (password `firefly`) by default.
+AIBOX QUA and AIBOX QUA KIT each provide one HDMI 2.1 port with up to 8K@60Hz output for monitors and TVs. The system logs in as `firefly` (password `firefly`) by default.
 
 ### Resolution
 
@@ -35,7 +99,7 @@ aplay -D plughw:0,0 test.wav
 
 ## Ethernet [step]
 
-AIBOX QUA provides two Ethernet ports:
+AIBOX QUA and AIBOX QUA KIT each provide two Ethernet ports:
 
 | Port | Controller | Speed | Interface | Note |
 | --- | --- | --- | --- | --- |
@@ -44,7 +108,7 @@ AIBOX QUA provides two Ethernet ports:
 
 ### IP Address
 
-After both ports are connected, check the IP address through a desktop terminal:
+After both ports are connected, check the IP address through the debug UART or a desktop terminal:
 
 ```
 ifconfig eth0
@@ -68,7 +132,7 @@ ethtool eth1 | grep -i speed
 
 ## Wi-Fi & Bluetooth [step]
 
-AIBOX QUA has an on-board Wi-Fi 6 and Bluetooth 5.2 module (dual band); Wi-Fi is connected over SDIO and Bluetooth over UART7. There are two ways to configure Wi-Fi.
+AIBOX QUA and AIBOX QUA KIT have an on-board Wi-Fi 6 and Bluetooth 5.2 module (dual band); Wi-Fi is connected over SDIO and Bluetooth over UART7. There are two ways to configure Wi-Fi.
 
 ### Desktop
 
@@ -197,7 +261,7 @@ bluetoothctl
 
 ## SD Card [step]
 
-AIBOX QUA provides one TF (Micro SD) card slot; the card is detected automatically.
+AIBOX QUA and AIBOX QUA KIT each provide one TF (Micro SD) card slot; the card is detected automatically.
 
 List the block devices:
 
@@ -229,7 +293,7 @@ sudo umount /mnt/sdcard
 
 ### Introduction
 
-AIBOX QUA uses a HYM8563 as the external RTC, connected over I2C and backed by a coin battery, so it keeps time across short power losses. It is exposed as `rtc0`.
+AIBOX QUA and AIBOX QUA KIT use a HYM8563 as the external RTC, connected over I2C and backed by a coin battery, so it keeps time across short power losses. It is exposed as `rtc0`.
 
 ### Interfaces
 
@@ -342,7 +406,7 @@ echo none | sudo tee /sys/class/leds/led1\:green/trigger
 
 ## Buzzer [step]
 
-The on-board buzzer of AIBOX QUA is driven by PWM13 and appears as `pwm-beeper`. The driver sounds through the virtual console bell path, so write a bell character to a console device (for example `/dev/tty1`) or send the KDMKTONE command.
+The on-board buzzer of AIBOX QUA and the carrier-board buzzer of AIBOX QUA KIT are both driven by PWM13 and appear as `pwm-beeper`. The driver sounds through the virtual console bell path, so write a bell character to a console device (for example `/dev/tty1`) or send the KDMKTONE command.
 
 Play the default beep:
 
@@ -358,16 +422,30 @@ sudo python3 -c 'import fcntl,os;fd=os.open("/dev/tty1",os.O_RDWR);fcntl.ioctl(f
 
 ## Fan [step]
 
+### AIBOX QUA
+
 AIBOX QUA has a built-in cooling fan controlled by the `pwm-fan` driver, which adjusts the speed automatically according to temperature after boot.
 
-The fan is exported through hwmon. First confirm the device name (`name` is `pwmfan`):
+### AIBOX QUA KIT
+
+The AIBOX QUA KIT carrier board provides three 4P-1.25 fan headers driven by PWM3, PWM11 and PWM0, each with an FG tachometer pin:
+
+| Header | PWM | Tachometer |
+| --- | --- | --- |
+| FAN1 | PWM3 | GPIO1_PC3 |
+| FAN2 | PWM11 | GPIO1_PC6 |
+| FAN3 | PWM0 | GPIO1_PA3 |
+
+### Fan Control
+
+The built-in fan of AIBOX QUA and each fan header of AIBOX QUA KIT are exported through hwmon. First confirm the device name (`name` is `pwmfan`):
 
 ```shell
 ls /sys/class/hwmon/
 grep -H . /sys/class/hwmon/hwmon*/name
 ```
 
-Then look at the matching directory (the number depends on enumeration order, for example `hwmon5`) to read and set the duty cycle:
+Each fan has its own hwmon directory; read and set the duty cycle there (the number depends on enumeration order, for example `hwmon5`):
 
 ```shell
 cat /sys/class/hwmon/hwmon5/pwm1
@@ -386,9 +464,51 @@ Check the current HOST chip temperature:
 cat /sys/class/thermal/thermal_zone0/temp
 ```
 
+
+## PCIe M.2 Slots [step]
+
+The AIBOX QUA KIT carrier board has four PCIe M.2 slots, which accept RK1828 accelerator cards or NVMe SSDs.
+
+### NVMe SSD
+
+After inserting an NVMe SSD the block device is `/dev/nvme0n1`:
+
+```
+ls /dev/nvme*
+```
+
+Partition and format it on first use:
+
+```
+sudo fdisk /dev/nvme0n1
+sudo mkfs.ext4 /dev/nvme0n1p1
+```
+
+Mount it:
+
+```
+sudo mkdir -p /mnt/nvme
+sudo mount /dev/nvme0n1p1 /mnt/nvme
+df -h
+```
+
+### Read/Write Speed Test
+
+```
+sudo fio --name=write --filename=/mnt/nvme/testfile --rw=write --bs=1M --size=1G --direct=1
+sudo fio --name=read --filename=/mnt/nvme/testfile --rw=read --bs=1M --size=1G --direct=1
+```
+
+### Link Status
+
+```
+lspci
+lspci -vv | grep -i "LnkSta"
+```
+
 ## Watchdog [step]
 
-AIBOX QUA uses the external PC9202 watchdog; the driver registers `/dev/wdt_core`.
+AIBOX QUA and AIBOX QUA KIT use the external PC9202 watchdog; the driver registers `/dev/wdt_core`.
 
 Check that the device exists:
 
@@ -414,7 +534,7 @@ Once enabled, the watchdog must be fed by writing to it again before the timeout
 
 ## Type-C Interface [step]
 
-The Type-C port of AIBOX QUA is a full-function port that supports USB 3.0 data transfer, DP audio/video output, ADB debugging and firmware flashing.
+The Type-C ports of AIBOX QUA and AIBOX QUA KIT are full-function ports that support USB 3.0 data transfer, DP audio/video output, ADB debugging and firmware flashing.
 
 ### USB 3.0 Data Transfer
 
@@ -483,7 +603,7 @@ The same Type-C port can be used for flashing: put the device into Loader or Mas
 
 ## USB 3.0 HOST Ports [step]
 
-AIBOX QUA provides two USB 3.0 HOST (Type-A) ports for USB drives, keyboards, mice and other peripherals.
+AIBOX QUA and AIBOX QUA KIT each provide two USB 3.0 HOST (Type-A) ports for USB drives, keyboards, mice and other peripherals.
 
 Check the device after plugging in a USB drive:
 
@@ -500,3 +620,46 @@ sudo fio --name=write --filename=/mnt/usb/testfile --rw=write --bs=1M --size=1G 
 sudo fio --name=read --filename=/mnt/usb/testfile --rw=read --bs=1M --size=1G --direct=1
 sudo umount /mnt/usb
 ```
+
+## Buttons [step]
+
+The AIBOX QUA KIT carrier board provides the following buttons, all registered as input devices in the system:
+
+| Button | Silkscreen | Function | Kernel device | Key code |
+| --- | --- | --- | --- | --- |
+| Power | Power | Power on / off | `rk805-pwrkey` | `KEY_POWER` (0x74) |
+| Reset | Reset | Hardware reset | — | — |
+| Recovery | Recovery | Enter recovery mode | `adc-keys` | `KEY_F12` (0x58) |
+| Boot | BOOT | Hold while powering on to enter MaskRom mode for flashing | `adc-keys-maskrom` | `KEY_F11` (0x57) |
+| User | User | User-defined function, readable from applications | `gpio-keys` (GPIO0_B2) | `KEY_PROG1` (0x94) |
+
+The Reset button is wired directly to the reset circuit. Pressing it resets the system and generates no input event, so it cannot be read with `evtest`/`od`; the board rebooting after pressing it is expected.
+
+### List the Button Devices
+
+```shell
+cat /sys/class/input/event*/device/name
+ls /dev/input/by-path/
+```
+
+### Test the Buttons
+
+Take the User button as an example. Read the events reported by `gpio-keys`; a press produces an `EV_KEY` event starting with `01 00 94 00`:
+
+```shell
+sudo cat /dev/input/by-path/platform-gpio-keys-event | od -An -tx1
+```
+
+The `evtest` tool works as well: select the matching event node and press the button as prompted:
+
+```shell
+sudo evtest
+```
+
+Applications can read the `EV_KEY` event (code 0x94) from `/dev/input/eventX` to implement a custom User button function.
+
+## Acceleration Card Power Connectors [step]
+
+The AIBOX QUA KIT carrier board provides a 12V (4P-1.25) power connector for each of the four RK1828 acceleration cards. They are powered together with the board and need no separate control.
+
+Power off the board before installing or replacing an acceleration card.
