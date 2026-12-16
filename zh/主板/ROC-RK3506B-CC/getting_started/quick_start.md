@@ -14,6 +14,7 @@ ROC-RK3506B-CC 接通电源后即开机，上电过程会看到开机 logo：
 
 <center><img alt="Firefly" src="../../../../common_img/quick_start/firefly_logo.png" width="1006"></center>
 
+
 ## 系统登录 [step]
 
 系统默认支持 Wayland 桌面环境以及一些 Qt 应用（如摄像头预览、文件管理器、多媒体播放器、WiFi 连接等）。

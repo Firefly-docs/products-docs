@@ -17,6 +17,7 @@ Core-3576JD4 boots up as soon as it is connected to power. During boot, the foll
 
 <center><img alt="Firefly" src="../../../../common_img/quick_start/firefly_logo.png" width="1006"></center>
 
+
 ## System Login [step]
 
 <CodeBlockTabs defaultValue="linux">

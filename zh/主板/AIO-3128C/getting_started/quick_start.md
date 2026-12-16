@@ -14,6 +14,7 @@
 
 <center><img alt="Firefly" src="../../../../common_img/quick_start/firefly_logo.png" width="1006"></center>
 
+
 ## 系统登录 [step]
 
 <CodeBlockTabs defaultValue="linux">

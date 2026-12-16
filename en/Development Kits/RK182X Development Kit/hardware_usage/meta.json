@@ -1,0 +1,13 @@
+{
+  "title": "Hardware Usage",
+  "pages": [
+    "usage_watchdog.md",
+    "usage_rtc.md",
+    "usage_wifi.md",
+    "usage_io.md",
+    "usage_led.md",
+    "usage_buzzer.md",
+    "usage_usb.md",
+    "usage_fan.md"
+  ]
+}

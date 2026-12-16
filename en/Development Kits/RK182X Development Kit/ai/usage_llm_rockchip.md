@@ -1,6 +1,6 @@
 # RK3588/RK3588S/RK3576 - Large Language Model
 > **Scope:** This guide applies to the RK3588/RK3588S/RK3576 main modules installed on the RK182X development kit. RK1820/RK1828-specific AI development is documented separately.
-## 1.RKLLM Introduction
+## 1.RKLLM Introduction [step]
 The RKLLM SDK helps users quickly deploy large language models onto the RK3588/RK3588S/RK3576 main modules.
 [SDK Download](https://github.com/airockchip/rknn-llm)
 
@@ -12,7 +12,7 @@ The RKLLM-Toolkit is a development suite designed for users to perform quantizat
 ### 1.2 RKLLM Runtime Functions Introduction
 The RKLLM Runtime is primarily responsible for loading RKLLM models converted using the RKLLM-Toolkit and performing inference on the Rockchip NPU of the RK3588/RK3588S/RK3576 main modules. During inference, users can customize the inference parameters, define different text generation methods, and continuously receive inference results through predefined callback functions.
 
-## 2.RKLLM-Toolkit Installation
+## 2.RKLLM-Toolkit Installation [step]
 The RKLLM-Toolkit is currently only available for Linux PC, with `Ubuntu 20.04(x64)` recommended. Since multiple versions of Python environments might be present on the system, it is advisable to use miniforge3 to manage Python environments.
 ```
 # Check if miniforge3 and conda are installed, and if they are, you can skip this section.
@@ -36,7 +36,7 @@ If the following command executes without errors, the installation was successfu
 python
 from rkllm.api import RKLLM
 ```
-## 3.Large Language Model Deployment Example
+## 3.Large Language Model Deployment Example [step]
 
 The large language models supported by RKLLM are as follows:
 
@@ -142,10 +142,10 @@ Greetings! I'm DeepSeek-R1, an artificial intelligence assistant created by Deep
 
 user: 
 ```
-## 4.Others
+## 4.Others [step]
 For more demo and api usage, refer to RKLLM SDK routines and documentation
 
-## 5.FAQs
+## 5.FAQs [step]
 
 **Q1: Failed to convert model?**
 

@@ -1,9 +1,19 @@
 # 简介
+
+[规格书](https://download.t-firefly.com/Spec/Suite/RK182X-Development-Kit_Specifications_CN.pdf) | [购买链接](https://item.taobao.com/item.htm?ft=t&id=995055395451) | [下载资料](https://community.t-firefly.com/doc/download/358)
+
 **RK182X开发套件** 采用主模组（RK3588/RK3588S/RK3576）与副模组 RK182X 双核异构架构，通过 PCIe 接口高速互联，实现高效协作：主模组统筹任务调度与数据预处理，RK182X 专注 AI 推理核心算力输出，具备模型并行与多任务协同能力。针对机器人导航、多模态感知等边缘设备典型场景，可实现算力资源合理分配，兼顾高效分工与低延迟响应，保障复杂任务稳定运行。
 
-详细参数请参考[规格书](https://download.t-firefly.com/Spec/Suite/RK182X-Development-Kit_Specifications_CN.pdf)。
+<center>
+
+<img alt="" src="../../../../gs1-n2_img/AIO-GS1N2-RK182X/main-zh.png" width="600">
+</center>
 
 ## 接口描述
+
+这里是双 260P 模组版，如果要看双 M.2 模组版，请前往 [AIBOX PRO KIT](../../AIBOX-PRO-KIT/product-introduction/started)。
+
+
 
 RK182X开发套件 接口丰富，主要包括：
 - 8 x 千兆以太网（48V ATX 座子供电时支持 PSE）

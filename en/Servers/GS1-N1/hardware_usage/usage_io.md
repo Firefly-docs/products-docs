@@ -1,5 +1,5 @@
-# IO 
-## Definition
+# IO Usage
+## Definition [step]
 ### Module - Core-3588SJD4-AI
 
 * Phoenix terminal pin definition
@@ -30,7 +30,7 @@
 | :--: | :--------: |
 | DOWN | /dev/ttyS3 |
 
-## RS485 RE-DE PIN USE
+## RS485 RE-DE PIN USE [step]
 
 For example, to operate `122`, you need:
 

@@ -1,7 +1,6 @@
 {
-  "title": "开发指南",
+  "title": "软件开发使用",
   "pages": [
-    "linux_dev.md",
-    "board_usage.md"
+    "linux_dev.md"
   ]
 }

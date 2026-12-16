@@ -1,10 +1,10 @@
 # Upgrade the firmware via SD card
 
-## Introduction
+## Introduction [step]
 
 This article mainly introduced how to upgrade the firmware on the host to the SD card, which needs to be selected according to the host operating system.
 
-## Preparatory Tools
+## Preparatory Tools [step]
 
 * RK182X Developer Kit
 * firmware
@@ -12,7 +12,7 @@ This article mainly introduced how to upgrade the firmware on the host to the SD
 * USB Card Reader 
 * MicroSD card
 * [**SD_Firmware_Tool**](https://community.t-firefly.com/en/doc/download/358)
-## Operation Steps
+## Operation Steps [step]
  
 * Insert microSD card into USB card reader and then into USB port of host computer 
 * Run SD_Firmware_Tool, check the "Upgrade Firmware" box and select the correct removable disk device

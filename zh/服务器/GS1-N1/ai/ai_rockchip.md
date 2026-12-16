@@ -1,6 +1,14 @@
 # ROCKCHIP 平台
 
-## 大语言模型
+<CodeBlockTabs defaultValue="llm">
+<CodeBlockTabsList>
+<CodeBlockTabsTrigger value="llm">大语言模型</CodeBlockTabsTrigger>
+<CodeBlockTabsTrigger value="npu">人工智能算法部署</CodeBlockTabsTrigger>
+</CodeBlockTabsList>
+<CodeBlockTab value="llm">
+
+## 大语言模型 [step]
+
 ### 1.RKLLM 介绍
 RKLLM SDK可以帮助用户快速将大语言模型部署到GS1-N1上。
 [SDK下载](https://github.com/airockchip/rknn-llm)
@@ -54,13 +62,13 @@ RKLLM已支持的大模型如下
 | MiniCPM-V           | [LINK](https://huggingface.co/openbmb/MiniCPM-V-2_6)                                                   |
 
 #### 3.1 大语言模型转换运行Demo
-下面以RKLLM SDK的`rkllm_api_demo`为例演示如何转换、量化、导出大语言模型，最后在板端部署运行。
+下面以RKLLM SDK的`DeepSeek-R1-Distill-Qwen-1.5B_Demo`为例演示如何转换、量化、导出大语言模型，最后在板端部署运行。
 ##### 3.1.1 在 PC 上转换模型
-以DeepSeek-R1-Distill-Qwen-1.5B 模型为例，依据表格链接，找到对应[模型仓库](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/tree/main)，克隆`完整仓库`内容。
+DeepSeek-R1-Distill-Qwen-1.5B 为例，依据表格链接，找到对应[模型仓库](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/tree/main)，克隆`完整仓库`内容。
 在前述RKLLM-Toolkit安装正确的前提下，进入 Conda 环境。然后执行`generate_data_quant.py`生成量化标定数据。
 ```
 # 注意设置正确的模型仓库路径
-cd rknn-llm/examples/rkllm_api_demo/export
+cd export
 python3 generate_data_quant.py -m ~/DeepSeek-R1-Distill-Qwen-1.5B
 ```
 如下按实际情况修改`export_rkllm.py`之后。执行`export_rkllm.py`。即可得到转换模型。
@@ -74,18 +82,20 @@ num_npu_core = 2
 ```
 
 ```
-lanzj@DL-Station:~/rknn-llm/examples/rkllm_api_demo/export$ python3 export_rkllm.py
-INFO: rkllm-toolkit version: 1.2.3
-Building model: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 371/371 [00:05<00:00, 69.25it/s]
-Generating train split: 21 examples [00:00, 2604.93 examples/s]
-Optimizing model: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 28/28 [00:26<00:00,  1.07it/s]
+(RKLLM-Toolkit-1.1.4) root@ea5d57ca8e66:/rkllm/rknn-llm/examples/DeepSeek-R1-Distill-Qwen-1.5B_Demo/export# python3 export_rkllm.py 
+INFO: rkllm-toolkit version: 1.1.4
+WARNING: Cuda device not available! switch to cpu device!
+The argument `trust_remote_code` is to be used with Auto classes. It has no effect here and is ignored.
+Downloading data files: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 15307.68it/s]
+Extracting data files: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:00<00:00, 2377.72it/s]
+Generating train split: 21 examples [00:00, 3327.05 examples/s]
+Optimizing model: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 28/28 [21:16<00:00, 45.59s/it]
+Building model: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 399/399 [00:07<00:00, 52.78it/s]
 WARNING: The bos token has two ids: 151646 and 151643, please ensure that the bos token ids in config.json and tokenizer_config.json are consistent!
-INFO: Setting token_id of bos to 151646
-INFO: Setting token_id of eos to 151643
-INFO: Setting add_bos_token to True
-INFO: Setting add_eos_token to False
-Converting model: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 339/339 [00:00<00:00, 4499585.62it/s]
-INFO: Setting max_context_limit to 4096
+INFO: The token_id of bos is set to 151646
+INFO: The token_id of eos is set to 151643
+INFO: The token_id of pad is set to 151643
+Converting model: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 339/339 [00:00<00:00, 2494507.12it/s]
 INFO: Exporting the model, please wait ....
 [=================================================>] 597/597 (100%)
 INFO: Model has been saved to ./DeepSeek-R1-Distill-Qwen-1.5B_W8A8_RK3588.rkllm!
@@ -100,47 +110,28 @@ RKNPU driver: v0.9.8
 若所查询的 NPU 内核版本低于 v0.9.8，请前往官方固件地址下载最新固件进行更新
 
 ###### 3.1.2.2 RKLLM Runtime 的编译要求
-在使用 RKLLM Runtime 的过程中，需要注意gcc交叉编译工具的版本。推荐下载交叉编译工具[gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu](https://pan.baidu.com/s/1HOB492BcduU4LFHJM2-Y3w?pwd=1234)。
-若是选择使用 Android 平台，需要进行 Android 可执行文件的编译，推荐使用 Android NDK 工具进行交叉编译，下载路径为：[Android_NDK 交叉编译工具下载地址](https://github.com/android/ndk/wiki/Unsupported-Downloads)，推荐使用 r21e 版本。
+在使用 RKLLM Runtime 的过程中，需要注意gcc交叉编译工具的版本。推荐下载交叉编译工具[gcc-arm-10.2-2020.11-x86_64-aarch64-none-linux-gnu](https://developer.arm.com/downloads/-/gnu-a/10-2-2020-11)
 ```
-cd rknn-llm/examples/rkllm_api_demo/
-# Linux 平台
+cd deploy
 # 修改 build-linux.sh，设置交叉编译器路径为本地工具所在路径
-GCC_COMPILER_PATH=~/gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu
+GCC_COMPILER_PATH=~/gcc-arm-10.2-2020.11-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu
+# 添加可执行权限
+chmod +x ./build-linux.sh
 # 编译
 ./build-linux.sh
-# Android 平台
-# 修改 build-linux.sh，设置交叉编译器路径为本地工具所在路径
-ANDROID_NDK_PATH=~/android-ndk-r21e
-# 编译
-./build-android.sh
 ```
 ###### 3.1.2.3 板端运行推理
-编译完成后生成目录:install/demo_Linux_aarch64，将所需文件推送到设备端，若板端不支持adb也可通过scp发送。
+编译完成后生成可执行程序`install/demo_Linux_aarch64/llm_demo`，将编译得到的`llm_demo`和库文件`rknn-llm/rkllm-runtime/Linux/librkllm_api/aarch64/librkllmrt.so`以及定频脚本`rknn-llm/scripts/fix_freq_rk3588.sh`一并通过`scp`推送到板端。
 
 ```
-# 推送目录到设备端
-adb push install/demo_Linux_aarch64 /data
-# 推送转换好的模型到设备端
-adb push rknn-llm/examples/rkllm_api_demo/export/DeepSeek-R1-Distill-Qwen-1.5B_W8A8_RK3588.rkllm /data/demo_Linux_aarch64
-# 推送定频脚本到设备端
-adb push rknn-llm/scripts/fix_freq_rk3588.sh /data/demo_Linux_aarch64
-```
-进入设备端运行
-```
-adb shell
-cd /data/demo_Linux_aarch64
-# 设置库路径
-export LD_LIBRARY_PATH=./lib
 # 执行定频脚本，以最高频率运行
-sh ./fix_freq_rk3588.sh
-# 设置log等级
-export RKLLM_LOG_LEVEL=1
-# 运行demo
-./llm_demo ./DeepSeek-R1-Distill-Qwen-1.5B_W8A8_RK3588.rkllm 2048 4096
-
-# Running result                                                          
+firefly@firefly:~$ ./fix_freq_rk3588.sh
+# 指定函数库路径，运行demo
+firefly@firefly:~$ export LD_LIBRARY_PATH=./lib
+firefly@firefly:~$ taskset f0 ./llm_demo ./DeepSeek-R1-Distill-Qwen-1.5B_W8A8_RK3588.rkllm 2048 4096
 rkllm init start
+I rkllm: rkllm-runtime version: 1.1.4, rknpu driver version: 0.9.8, platform: RK3588
+
 rkllm init success
 
 **********************可输入以下问题对应序号获取回答/或自定义输入********************
@@ -150,7 +141,28 @@ rkllm init success
 
 *************************************************************************
 
+
+user: 你是谁？
+robot: <think>
+
+</think>
+
+您好！我是由中国的深度求索（DeepSeek）公司开发的智能助手DeepSeek-R1。如您有任何任何问题，我会尽我所能为您提供帮助。
+
 user: 
+
+```
+###### 3.1.2.4 聊天模板
+LLM 的一个常见应用场景是聊天。在聊天上下文中，不再是连续的文本字符串构成的语句，聊天模型由一条或多条消息组成的对话组成，每条消息都有一个“用户“或“助手”等角色，还包括消息文本。然而不同的模型对聊天的输入格式要求也不同。聊天模板用于将问答的对话内容转换为模型的输入prompt。倘若使用空的聊天模板或者使用默认的聊天模板，与模型在训练期间看到的消息格式不匹配，可能会导致性能下降。
+
+例如查看ChatGLM3的[聊天模板](https://github.com/THUDM/ChatGLM3/tree/main)
+```
+<|system|>
+You are ChatGLM3, a large language model trained by Zhipu.AI. Follow the user's instructions carefully. Respond using markdown.
+<|user|>
+Hello
+<|assistant|>
+Hello, I'm ChatGLM3. What can I assist you today?
 ```
 ### 4.其他
 更多demo和api使用请参考RKLLM SDK例程和文档。
@@ -160,7 +172,11 @@ user:
 **Q1：转换模型失败？**
 
 A1：检查 PC 可用运行内存，参数量越大的模型转换或者运行时所需的内存越大，可以尝试增大 swapfile 或者使用大内存的 PC。
-## 人工智能算法部署
+</CodeBlockTab>
+<CodeBlockTab value="npu">
+
+## 人工智能算法部署 [step]
+
 GS1-N1支持一系列主流人工智能算法的部署，支持但不限于以下算法类別：
 
 | sample                                                                                                | 算法类别	       |
@@ -189,7 +205,7 @@ GS1-N1支持一系列主流人工智能算法的部署，支持但不限于以�
 | [yolov8_seg](https://github.com/airockchip/rknn_model_zoo/tree/main/examples/yolov8_seg)              | 实例分割        |
 | [yolox](https://github.com/airockchip/rknn_model_zoo/tree/main/examples/yolox)                        | 目标检测        |
 
-除了以上人工智能算法，更多RK官方例程请参考[rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo)。GS1-N1还支持大语言模型，大语言模型部署请参考[大模型部署](usage_llm_rockchip.md)这一章节
+除了以上人工智能算法，更多RK官方例程请参考[rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo)。GS1-N1还支持大语言模型，大语言模型部署请参考上方「大语言模型」选项卡
 
 ### 1.1 NPU使用
 GS1-N1 内置 NPU 模块, 处理性能最高可达6TOPS。使用该NPU需要下载[RKNN SDK](https://github.com/airockchip/rknn-toolkit2)，RKNN SDK 提供 C++/python 编程接口，能够帮助用户部署使用 RKNN-Toolkit2 导出的 RKNN 模型，加速 AI 应用的落地。RKNN 的整体开发步骤，流程主要分为3 个部分：模型转换、模型评估和板端部署运行。
@@ -309,3 +325,6 @@ A1：请参考《Rockchip_RKNPU_User_Guide_RKNN_SDK*》文档的精度排查章�
 A2：尝试更新 RKNN-Toolkit2 / RKNPU2 至最新版本或者采用 repeat 算子来替代 expand 算子。
 
 **更多转换问题或者报错原因可以参考《Rockchip_RKNPU_User_Guide_RKNN_SDK\*》文档常见问题章节**。
+
+</CodeBlockTab>
+</CodeBlockTabs>

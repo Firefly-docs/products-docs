@@ -1,7 +1,30 @@
-
 # 简介
-GS1-N2 高性能双核心板模组设计, 采用双核心异构，一个负责视频录像、一个负责 AI 处理，支持 AI 模型实时推理，两核心模组独立工作，多任务并行 。 
 
+[规格书](https://download.t-firefly.com/Spec/Servers/GS1-N2_Specification_CN.pdf?v=1752137359) | [购买链接](https://item.taobao.com/item.htm?id=901814728086) | [下载资料](https://community.t-firefly.com/doc/download/304)
+
+GS1-N2 高性能双核心板模组设计, 采用双核心异构，一个负责视频录像、一个负责 AI 处理，支持 AI 模型实时推理，两核心模组独立工作，多任务并行 。
+
+<center>
+
+<img alt="" src="../../../../gs1-n2_img/GS1-N2/interface-enclosure-zh.png" width="900">
+</center>
+
+## 接口描述
+<center>
+
+<img alt="" src="../../../../gs1-n2_img/GS1-N2/interface-mainboard-zh.png" width="900">
+</center>
+
+|主模组|仅安装主模组时|
+|----|----|
+|RK3588(Core-3588JD4)|1. SATA0、PCIe0、PCIe WiFi(M.2) ：三选一<br>2. PCIe1(PCIe 3.0)、连接副核心板：二选一<br>3. SATA2 可用（主模组 Core-3588JD4 专用，为其它模组时 SATA2 不可用）<br>4. 其他 PCIe / SATA 均不可用|
+|RK3576(Core-3576JD4)|1. SATA0、PCIe0、PCIe WiFi(M.2) ：三选一<br>2. SATA1、PCIe1：二选一<br>3. 其他 PCIe / SATA 均不可用|
+|SOPHGO(Core-1688JD4)|1. SATA0、PCIe0、PCIe WiFi(M.2)：三选一<br>2. PCIe1：可用<br>3. 其他 PCIe / SATA 均不可用|
+|NVIDIA(Jetson Orin Nano)<br>NVIDIA(Jetson Orin NX)|1. PCIe0、PCIe WiFi(M.2) ：二选一<br>2. PCIe1：可用<br>3. TF卡、管理网口：不可用<br>4. 其他 PCIe / SATA 均不可用|
+
+|副模组|仅安装副模组时|
+|----|----|
+|1. 可选主模组里任意一款<br>2. 副模组可为空|1. RES_PCIe 均可用<br>2. 副模组为以下模组时，PCIe2才可用：<br>&ensp;&ensp;Core-3588JD4、Jetson Orin Nano、Jetson Orin NX|
 ## 主模组
 
 |可选模组 |内存 |存储 |AI性能 |
@@ -23,3 +46,14 @@ GS1-N2 高性能双核心板模组设计, 采用双核心异构，一个负责�
 ## 副模组
 * 可选主模组里任意一款
 * 副模组可为空
+
+## 资源与技术支持
+
+* [技术交流论坛](https://forum.t-firefly.com/)：超过10万企业客户和用户沟通交流平台
+
+### 联系方式
+
+* 邮箱：sales@t-firefly.com
+* 手机：(+86) 186 8811 7175
+* 座机：0760-89881218
+* 地址：广东省中山市东区中山四路 57 号宏宇大厦 2101 室

@@ -1,5 +1,5 @@
-# IO 
-## 定义
+# IO 使用
+## 定义 [step]
 ### 模组 Core-3588SJD4-AI
 
 * 凤凰端子引脚定义
@@ -30,7 +30,7 @@
 | :--: | :--------: |
 |  下  | /dev/ttyS3 |
 
-## RS485 RE-DE PIN 使用
+## RS485 RE-DE PIN 使用 [step]
 
 比如要操作GPIO编号是 `122`
 1. 导出该 GPIO, 以 root 用户运行:

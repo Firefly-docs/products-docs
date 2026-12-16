@@ -5,6 +5,8 @@
     "usage_rtc.md",
     "usage_wifi.md",
     "usage_io.md",
-    "usage_others.md"
+    "usage_led.md",
+    "usage_buzzer.md",
+    "usage_power.md"
   ]
 }

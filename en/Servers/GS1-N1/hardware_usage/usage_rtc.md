@@ -1,9 +1,9 @@
-# RTC
+# RTC Usage
 
-## Introduction
+## Introduction [step]
 
 GS1-N1 has an external RTC powered by a capacitor on the external motherboard, which ensures the RTC continues to run for a short period after power loss. In the kernel, it is represented as `rtc0`.
-## Interface Usage
+## Interface Usage [step]
 
 Linux provides three user-space interfaces for interacting with the RTC. The paths are:
 

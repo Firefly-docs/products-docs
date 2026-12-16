@@ -1,6 +1,6 @@
 # Linux Development
 
-## Download the SDK
+## Download the SDK [step]
 
 Depending on the main module, contact `sales@t-firefly.com` to obtain the **RK3588 Kernel 6.1 SDK** or **RK3576 Kernel 6.1 SDK**, then read the `README` included with the SDK.
 
@@ -24,7 +24,7 @@ The development kit supports Debian 12 and Ubuntu firmware for the following mai
 * Core-3588SJD4 AI
 * Core-3576JD4
 
-## Export the Main Module Rootfs
+## Export the Main Module Rootfs [step]
 
 For rootfs export, see [Export device rootfs](/docs/tools/development-tool/Rootfs-Export-Tool/ff-export-rootfs).
 

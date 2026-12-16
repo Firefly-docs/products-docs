@@ -17,6 +17,7 @@ ROC-RK3399-PC-PLUS 接通电源后即开机，上电过程会看到开机 logo�
 
 <center><img alt="Firefly" src="../../../../common_img/quick_start/firefly_logo.png" width="1006"></center>
 
+
 ## 系统登录 [step]
 
 <CodeBlockTabs defaultValue="linux">

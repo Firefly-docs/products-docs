@@ -1,6 +1,14 @@
-# ROCKCHIP 
+# ROCKCHIP
 
-## Large Language Model
+<CodeBlockTabs defaultValue="llm">
+<CodeBlockTabsList>
+<CodeBlockTabsTrigger value="llm">Large Language Models</CodeBlockTabsTrigger>
+<CodeBlockTabsTrigger value="npu">AI Algorithm Deployment</CodeBlockTabsTrigger>
+</CodeBlockTabsList>
+<CodeBlockTab value="llm">
+
+## Large Language Models [step]
+
 ### 1.RKLLM Introduction
 The RKLLM SDK helps users quickly deploy large language models onto GS1-N2.
 [SDK Download](https://github.com/airockchip/rknn-llm)
@@ -152,7 +160,11 @@ For more demo and api usage, refer to RKLLM SDK routines and documentation
 
 A1: Check the available RAM on your PC.Models with larger parameter sizes require more memory for conversion or execution. You might consider increasing the swapfile size or using a PC with more memory.
 
-## Artificial Intelligence Algorithm Deployment
+</CodeBlockTab>
+<CodeBlockTab value="npu">
+
+## AI Algorithm Deployment [step]
+
 GS1-N2 supports the deployment of a range of mainstream artificial intelligence algorithms, including but not limited to the following categories of algorithms:
 
 | sample                                                                                                | category	                 |
@@ -181,7 +193,7 @@ GS1-N2 supports the deployment of a range of mainstream artificial intelligence 
 | [yolov8_seg](https://github.com/airockchip/rknn_model_zoo/tree/main/examples/yolov8_seg)              | Instance segmentation          |
 | [yolox](https://github.com/airockchip/rknn_model_zoo/tree/main/examples/yolox)                        | Object Detection               |
 
-In addition to the above artificial intelligence algorithms,see [rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo) for more examples.GS1-N2 also supports large language models. For information on deploying large language models, please refer to the [Large Language Model](usage_llm_rockchip.md) section.
+In addition to the above artificial intelligence algorithms,see [rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo) for more examples.GS1-N2 also supports large language models. For information on deploying large language models, please refer to the "Large Language Models" tab above.
 
 ### 1.1 NPU Usage
 GS1-N2 comes with a built-in NPU module,offering processing performance of up to 6 TOPS.To use this NPU,you need to download the [RKNN SDK](https://github.com/airockchip/rknn-toolkit2).The RKNN SDK provides C++/Python programming interfaces, which help users deploy RKNN models exported by RKNN-Toolkit2,accelerating the deployment of AI applications. The overall development steps for RKNN are divided into three main parts: model conversion, model evaluation, board-side deployment and execution.
@@ -306,3 +318,6 @@ A1：Please refer to the accuracy troubleshooting section in the document《Rock
 A2：Try to update RKNN-Toolkit2/RKNPU2 to the latest version or modify the model and use ‘Repeat’ instead of ‘Expand’.
 
 **For more conversion issues or error causes, please refer to the Trouble Shooting section in the document《Rockchip_RKNPU_User_Guide_RKNN_SDK\*》**
+
+</CodeBlockTab>
+</CodeBlockTabs>

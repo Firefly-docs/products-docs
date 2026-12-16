@@ -1,4 +1,4 @@
-# WIFI
+# WIFI Usage
 
 GS1-N2 supports wireless WIFI, and the default name of the network card in the system is `wlanx` or `wlPxp1s0` (depending on different wifi modules). Taking wlan0 as an example:
 
@@ -12,7 +12,7 @@ wlan0: flags=4099<UP,BROADCAST,MULTICAST> mtu 1500
          TX errors 0 dropped 0 overruns 0 carrier 0 collisions 0
 ```
 
-## WIFI connection
+## WIFI connection [step]
 
 (1) Enable WIFI:
 
@@ -52,7 +52,7 @@ Note that if you want to disable WIFI status:
 nmcli radio wifi off
 ```
 
-## WIFI hotspot
+## WIFI hotspot [step]
 
 Use the `nmcli` command to create a wireless AP hotspot:
 

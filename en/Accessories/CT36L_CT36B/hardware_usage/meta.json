@@ -1,0 +1,8 @@
+{
+  "title": "Hardware Usage",
+  "pages": [
+    "usb_to_ttl.md",
+    "android_adb_use.md",
+    "usage_uart.md"
+  ]
+}

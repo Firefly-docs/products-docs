@@ -1,9 +1,19 @@
 # Introduction
+
+[Specification](https://download.t-firefly.com/Spec/Suite/RK182X-Development-Kit_Specifications_EN.pdf) | [Purchase](https://www.t-firefly.com/products/rk182x-3d-ram-stacking-development-kit) | [Downloads](https://community.t-firefly.com/en/doc/download/358)
+
 **RK182X Development Kit** adopts a dual-heterogeneous architecture consisting of a main module (RK3588/RK3588S/RK3576) and a companion module RK182X, interconnected at high speed through the PCIe interface for efficient collaboration: the main module handles task scheduling and data preprocessing, while RK182X focuses on delivering AI inference compute, supporting model parallelism and multi-task collaboration. In typical edge scenarios such as robot navigation and multi-modal perception, it enables rational allocation of compute resources, balancing efficient division of labor with low-latency response and ensuring stable operation of complex tasks.
 
-For detailed parameters, please refer to the [specification](https://download.t-firefly.com/Spec/Suite/RK182X-Development-Kit_Specifications_EN.pdf).
+<center>
+
+<img alt="" src="../../../../gs1-n2_img/AIO-GS1N2-RK182X/main-en.png" width="600">
+</center>
 
 ## Interfaces
+
+This is the dual 260P module version. For the dual M.2 module version, please refer to [AIBOX PRO KIT](../../AIBOX-PRO-KIT/product-introduction/started).
+
+
 
 RK182X Development Kit provides rich interfaces, including:
 - 8 x Gigabit Ethernet (PSE supported when powered from the 48V ATX connector)

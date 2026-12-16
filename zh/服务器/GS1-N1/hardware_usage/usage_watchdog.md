@@ -1,6 +1,14 @@
-# 看门狗
-## 模组 Core-3588SJD4-AI
-### 核心模组上的看门狗
+# Watchdog 使用
+
+## 简介 [step]
+
+GS1-N1 支持硬件看门狗：
+- Core-3588SJD4-AI / Core-3576JD4：核心模组看门狗设备为 `/dev/wdt_core`，底板看门狗设备为 `/dev/wdt_base`。
+- Jetson Orin Nano / Jetson Orin NX：底板看门狗设备为 `/dev/wdt_crl`。
+
+## 使用 [step]
+### 模组 Core-3588SJD4-AI
+#### 核心模组上的看门狗
 看门狗的设备名称是`/dev/wdt_core`，使用方法如下:
 ```shell
 # 写入不同字段来开启看门狗并设置时间
@@ -11,7 +19,7 @@
 echo e >/dev/wdt_core //开启
 echo 2 >/dev/wdt_core //设置超时时间为10秒
 ```
-### 主板上的看门狗
+#### 主板上的看门狗
 看门狗的设备名称是`/dev/wdt_base`，使用方法如下:
 ```shell
 # 写入不同字段来开启看门狗并设置时间
@@ -22,8 +30,8 @@ echo 2 >/dev/wdt_core //设置超时时间为10秒
 echo e >/dev/wdt_base //开启
 echo 2 >/dev/wdt_base //设置超时时间为10秒
 ```
-## 模组 Core-3576JD4
-### 核心模组上的看门狗
+### 模组 Core-3576JD4
+#### 核心模组上的看门狗
 看门狗的设备名称是`/dev/wdt_core`，使用方法如下:
 ```shell
 # 写入不同字段来开启看门狗并设置时间
@@ -34,7 +42,7 @@ echo 2 >/dev/wdt_base //设置超时时间为10秒
 echo e >/dev/wdt_core //开启
 echo 2 >/dev/wdt_core //设置超时时间为10秒
 ```
-### 主板上的看门狗
+#### 主板上的看门狗
 看门狗的设备名称是`/dev/wdt_base`，使用方法如下:
 ```shell
 # 写入不同字段来开启看门狗并设置时间
@@ -46,7 +54,7 @@ echo e >/dev/wdt_base //开启
 echo 2 >/dev/wdt_base //设置超时时间为10秒
 ```
 
-## 模组 Jetson Orin Nano/Jetson Orin NX
+### 模组 Jetson Orin Nano/Jetson Orin NX
 看门狗的设备名称是`/dev/wdt_crl`，使用方法如下:
 ```shell
 # 写入不同字段来开启看门狗并设置时间

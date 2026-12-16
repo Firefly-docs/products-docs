@@ -1,6 +1,6 @@
 # Linux 开发
 
-## 获取 SDK
+## 获取 SDK [step]
 
 根据主核心模组，联系销售（`sales@t-firefly.com`）获取 **RK3588 Kernel 6.1 SDK** 或 **RK3576 Kernel 6.1 SDK**，并阅读 SDK 中的 `README` 文档。
 
@@ -24,7 +24,7 @@
 * Core-3588SJD4 AI
 * Core-3576JD4
 
-## 导出主核心模组 rootfs
+## 导出主核心模组 rootfs [step]
 
 rootfs 导出方法请参考[导出设备系统](/docs/tools/development-tool/Rootfs-Export-Tool/ff-export-rootfs)。
 

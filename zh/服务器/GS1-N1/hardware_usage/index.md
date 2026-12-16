@@ -1,7 +1,8 @@
 # 硬件功能使用
 
-- [看门狗](usage_watchdog.md)
-- [RTC](usage_rtc.md)
-- [WIFI](usage_wifi.md)
-- [IO](usage_io.md)
-- [其他](usage_others.md)
+- [Watchdog 使用](usage_watchdog.md)
+- [RTC 使用](usage_rtc.md)
+- [WIFI 使用](usage_wifi.md)
+- [IO 使用](usage_io.md)
+- [LED 使用](usage_led.md)
+- [蜂鸣器使用](usage_buzzer.md)

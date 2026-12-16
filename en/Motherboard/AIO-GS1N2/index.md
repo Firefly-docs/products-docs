@@ -6,5 +6,3 @@
 - [Hardware Usage](hardware_usage/index.md)
 # AI
 - [AI](ai/index.md)
-# FAQ
-- [FAQ](faqs.md)

@@ -14,6 +14,7 @@ iCore-3562JQ 接通电源后即开机，上电过程会看到开机 logo：
 
 <center><img alt="Firefly" src="../../../../common_img/quick_start/firefly_logo.png" width="1006"></center>
 
+
 ## 系统登录 [step]
 
 系统桌面环境采用 LXQT 或 XFCE4，Firefly 定制主题，简洁美观。

@@ -6,5 +6,3 @@
 - [硬件功能使用](hardware_usage/index.md)
 # AI
 - [AI](ai/index.md)
-# 常见问题解答
-- [常见问题解答](faqs.md)

@@ -1,6 +1,14 @@
-# Watchdog
-## Main Module - Core-3588JD4
-### Main Module
+# Watchdog Usage
+
+## Introduction [step]
+
+GS1-N2 supports hardware watchdogs:
+- Core-3588JD4 / Core-3576JD4: the main module watchdog device is `/dev/wdt_core`, and the main board watchdog device is `/dev/wdt_base`.
+- Jetson Orin Nano / Jetson Orin NX: the watchdog device is `/dev/wdt_crl`.
+
+## Usage [step]
+### Main Module - Core-3588JD4
+#### Main Module
 The device names for the external watchdogs is `/dev/wdt_core`. For example, using `/dev/wdt_core`, the procedure is as follows:
 ```shell
 # Write to different fields to enable the watchdog and set the time.
@@ -12,7 +20,7 @@ echo e >/dev/wdt_core //Enable
 echo 2 >/dev/wdt_core //Set the timeout to 10.24 seconds.
 ```
 
-### Main Board
+#### Main Board
 The device names for the external watchdogs is `/dev/wdt_base`. For example, using `/dev/wdt_base`, the procedure is as follows:
 ```shell
 # Write to different fields to enable the watchdog and set the time.
@@ -24,8 +32,8 @@ echo e >/dev/wdt_base //Enable
 echo 2 >/dev/wdt_base //Set the timeout to 10.24 seconds.
 ```
 
-## Main Module - Core-3576JD4
-### Main Module
+### Main Module - Core-3576JD4
+#### Main Module
 The device names for the external watchdogs is `/dev/wdt_core`. For example, using `/dev/wdt_core`, the procedure is as follows:
 ```shell
 # Write to different fields to enable the watchdog and set the time.
@@ -37,7 +45,7 @@ echo e >/dev/wdt_core //Enable
 echo 2 >/dev/wdt_core //Set the timeout to 10.24 seconds.
 ```
 
-### Main Board
+#### Main Board
 The device names for the external watchdogs is `/dev/wdt_base`. For example, using `/dev/wdt_base`, the procedure is as follows:
 ```shell
 # Write to different fields to enable the watchdog and set the time.
@@ -49,8 +57,8 @@ echo e >/dev/wdt_base //Enable
 echo 2 >/dev/wdt_base //Set the timeout to 10.24 seconds.
 ```
 
-## Main Module - Jetson Orin Nano / Jetson Orin NX
-### Main Board
+### Main Module - Jetson Orin Nano / Jetson Orin NX
+#### Main Board
 The device names for the external watchdog is `/dev/wdt_crl`, the procedure is as follows:
 
 ```shell

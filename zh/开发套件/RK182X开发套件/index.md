@@ -2,9 +2,9 @@
 - [产品简介](product_introduction/index.md)
 # 上手指南
 - [上手指南](getting_started/index.md)
-# 开发指南
-- [开发指南](software_development/index.md)
+# 软件开发使用
+- [软件开发使用](software_development/index.md)
+# 硬件功能使用
+- [硬件功能使用](hardware_usage/index.md)
 # AI
 - [AI](ai/index.md)
-# 常见问题解答
-- [常见问题解答](faqs.md)

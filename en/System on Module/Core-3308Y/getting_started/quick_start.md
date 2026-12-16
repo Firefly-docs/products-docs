@@ -11,6 +11,7 @@ Core-3308Y boots up as soon as it is connected to power. During boot, the follow
 
 <center><img alt="Firefly" src="../../../../common_img/quick_start/firefly_logo.png" width="1006"></center>
 
+
 ## System Login [step]
 
 The desktop environment uses LXDE, Lubuntu + Firefly custom theme, simple and beautiful.

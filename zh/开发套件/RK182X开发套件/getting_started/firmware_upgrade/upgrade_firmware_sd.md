@@ -3,7 +3,7 @@
 
 使用 MicroSD 卡升级固件时，建议使用 32G 及以下容量的卡。需要在电脑上通过制卡工具将统一固件写入 MicroSD 卡，目前此操作只支持在 Windows 操作系统上完成。
 
-## 准备工具
+## 准备工具 [step]
 
 * RK182X开发套件
 * 电脑
@@ -11,7 +11,7 @@
 * USB 读卡器
 * [**SD_Firmware_Tool**](https://community.t-firefly.com/doc/download/358)
 
-## 操作步骤
+## 操作步骤 [step]
 1. 下载需要升级到主板上的统一固件。
 2. 打开 SD_Firmware_Tool，勾选“固件升级”，点击“选择固件”并选择正确的固件文件。
 3. 将 MicroSD 卡插入 USB 读卡器，再插入电脑 USB 接口，在设备列表中选择正确的 USB 设备。

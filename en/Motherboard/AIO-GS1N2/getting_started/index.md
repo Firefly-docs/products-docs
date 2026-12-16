@@ -1,4 +1,4 @@
 # Getting Started
 
-- [Login](login.md)
-- [Firmware Upgrade](upgrade_rockchip.md)
+- [Quick Start](quick_start.md)
+- [Firmware Upgrade](firmware_upgrade/index.md)

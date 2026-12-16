@@ -14,6 +14,7 @@ iCore-3562JQ boots up as soon as it is connected to power. During boot, the foll
 
 <center><img alt="Firefly" src="../../../../common_img/quick_start/firefly_logo.png" width="1006"></center>
 
+
 ## System Login [step]
 
 The desktop environment uses LXQT or XFCE4, Firefly custom theme, simple and beautiful.

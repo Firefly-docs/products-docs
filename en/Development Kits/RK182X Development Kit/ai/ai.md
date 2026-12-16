@@ -7,7 +7,7 @@
 </CodeBlockTabsList>
 <CodeBlockTab value="llm">
 
-## RK3588/RK3588S/RK3576 - Large Language Model
+## RK3588/RK3588S/RK3576 - Large Language Model [step]
 > **Scope:** This guide applies to the RK3588/RK3588S/RK3576 main modules installed on the RK182X development kit. RK1820/RK1828-specific AI development is documented separately.
 ### 1.RKLLM Introduction
 The RKLLM SDK helps users quickly deploy large language models onto the RK3588/RK3588S/RK3576 main modules.
@@ -162,7 +162,7 @@ A1: Check the available RAM on your PC.Models with larger parameter sizes requir
 </CodeBlockTab>
 <CodeBlockTab value="npu">
 
-## RK3588/RK3588S/RK3576 - Artificial Intelligence Algorithm Deployment
+## RK3588/RK3588S/RK3576 - Artificial Intelligence Algorithm Deployment [step]
 > **Scope:** This guide applies to the RK3588/RK3588S/RK3576 main modules installed on the RK182X development kit. It does not describe running these workloads on the RK1820/RK1828 accelerator module.
 RK182X Developer Kit supports the deployment of a range of mainstream artificial intelligence algorithms, including but not limited to the following categories of algorithms:
 

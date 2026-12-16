@@ -1,5 +1,5 @@
-# IO 
-## Definition
+# IO Usage
+## Definition [step]
 ### Main Module - Core-3588JD4
 
 | Name | GPIO Number | IO Type|
@@ -30,7 +30,7 @@
 | IO4 | 486 | INPUT  |
 | IO5 | 441 | OUTPUT(relay) |
 
-## Use
+## Use [step]
 For example, to operate `486`, you need:
 
 1. Export the GPIO, run as root user:
