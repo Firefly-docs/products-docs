@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3128C_%E4%B8%80%E4%BD%93%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=75) | [下载资料](https://community.t-firefly.com/doc/download/37)
+[规格书](https://download.t-firefly.com/Spec/Mainboards/AIO-3128C_Specification_CN.pdf) | [购买链接](https://www.firefly.store/products/aio-3128c-quad-core-high-performance-board) | [下载资料](https://community.t-firefly.com/doc/download/37)
 
 AIO-3128C 采用基于 Cortex-A7 架构的瑞芯微 RK3128 四核处理器，集成 Mali-400MP2 图形处理器，支持 OpenGL ES 1.1/2.0，可实现 1080P H.265 硬件解码和 1080P H.264 视频编码。主板引出全面的开发接口，可快速应用于各类行业产品。
 

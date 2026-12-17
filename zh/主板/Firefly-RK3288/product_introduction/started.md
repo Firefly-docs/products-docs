@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/Firefly-RK3288_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=1) | [下载资料](https://community.t-firefly.com/doc/download/4)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/Firefly-RK3288_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.firefly.store/products) | [下载资料](https://community.t-firefly.com/doc/download/4)
 
 Firefly-RK3288 采用瑞芯微 RK3288 四核 Cortex-A17 处理器，主频最高 1.8GHz，集成四核 Mali-T764 GPU，板载 2GB/4GB DDR3 内存、16GB/32GB eMMC 存储（依出货配置）与 AP6335 WiFi/蓝牙模块，支持 Android、Linux 等操作系统，适合嵌入式产品评估与应用开发。
 

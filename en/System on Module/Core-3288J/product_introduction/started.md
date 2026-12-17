@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288J_Specification.pdf) | [Purchase](https://www.firefly.store/products/aio-3288j-quad-core-cortex-a17-all-in-one-board) | [Downloads](https://community.t-firefly.com/en/doc/download/16)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288J_Specification.pdf) | [Purchase](https://www.firefly.store/products/core-3288j-quad-core-a17-high-performance-core-board) | [Downloads](https://community.t-firefly.com/en/doc/download/16)
 
 The AIO-3288J adopts the Rockchip RK3288 quad-core Cortex-A17 processor with a frequency up to 1.8GHz and integrates a quad-core Mali-T764 GPU. The board exposes all functions of the chip, uses a 4mil gold-plating process, and supports 7x24 stable operation. It provides HDMI input/output, MIPI-DSI, LVDS/RGB and eDP display interfaces, MIPI-CSI and DVP camera interfaces, and rich serial port resources, suitable for embedded system integration and application development.
 

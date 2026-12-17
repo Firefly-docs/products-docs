@@ -1,5 +1,5 @@
 # 简介
-[规格书](https://t-firefly.oss-cn-hangzhou.aliyuncs.com/product/RK3328/Docs/CORE-RK3328-JD4/Core-3328-JD4-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.t-firefly.com.cn/product/coreboard/core_3328_jd4.html) | [下载资料](https://community.t-firefly.com/doc/download/68)
+[规格书](https://t-firefly.oss-cn-hangzhou.aliyuncs.com/product/RK3328/Docs/CORE-RK3328-JD4/Core-3328-JD4-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.t-firefly.com/products/core-3328-jd4-quad-core-64-bit-core-board) | [下载资料](https://community.t-firefly.com/doc/download/68)
 
 
 Core-3328-JD4 是 Firefly 基于 Rockchip RK3328 推出的四核 64 位核心板，搭载四核 Cortex-A53 处理器与 Mali-450 MP2 GPU，可运行 Android、Ubuntu、Linux+Qt 等操作系统。核心板需搭配底板使用，便于用户将其集成到自有硬件设计中，缩短产品开发周期。

@@ -1,5 +1,5 @@
 # Introduction
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/Firefly-RK3399_Specification.pdf) | [Purchase](https://www.firefly.store/products) | [Downloads](https://community.t-firefly.com/en/doc/download/3)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/Firefly-RK3399_Specification.pdf) | [Purchase](https://www.firefly.store/products/firefly-rk3399) | [Downloads](https://community.t-firefly.com/en/doc/download/3)
 
 
 Firefly-RK3399 is an open-source platform based on the Rockchip RK3399 hexa-core 64-bit processor, featuring rich interfaces for development and evaluation.

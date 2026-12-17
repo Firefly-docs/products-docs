@@ -1,5 +1,5 @@
 # 简介
-[规格书](http://download.t-firefly.com/product/Board/RK3399/Document/Hardware/ROC-RK3399-PC-PLUS/Specification/ROC-RK3399-PC%20Plus%20-%20%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com//goods.php?id=133) | [下载资料](https://community.t-firefly.com/doc/download/85)
+[规格书](http://download.t-firefly.com/product/Board/RK3399/Document/Hardware/ROC-RK3399-PC-PLUS/Specification/ROC-RK3399-PC%20Plus%20-%20%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.firefly.store/products/roc-rk3399-pc-pro-six-core-64-bit-high-performance-main-board) | [下载资料](https://community.t-firefly.com/doc/download/85)
 
 
 ROC-RK3399-PC-PLUS 是一款迷你 PC 主板，体积只有小型手机的大小。

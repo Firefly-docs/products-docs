@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3128J_%E5%9B%9B%E6%A0%B8%E9%AB%98%E6%80%A7%E8%83%BD%E6%A0%B8%E5%BF%83%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=27) | [下载资料](https://community.t-firefly.com/doc/download/32)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3128J_%E5%9B%9B%E6%A0%B8%E9%AB%98%E6%80%A7%E8%83%BD%E6%A0%B8%E5%BF%83%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.firefly.store/products/core-3128j-quad-core-a7-high-performance-core-board-fireprime) | [下载资料](https://community.t-firefly.com/doc/download/32)
 
 Firefly-RK3128 采用 Core-3128J 核心板，基于瑞芯微 RK3128 四核 Cortex-A7 1.3GHz 处理器，集成 Mali-400MP2 GPU，支持 Android 和 Linux 系统，板载千兆以太网、2.4GHz WiFi 和蓝牙 4.0，适用于工业控制、商显和多媒体应用。
 

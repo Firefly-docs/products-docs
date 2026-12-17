@@ -31,7 +31,7 @@ If you need to view the detailed memory allocation settings, or if the default m
 
 ### 1. Install the Memory Allocation Tool
 
-Obtain the memory allocation tool package from [Download Center](https://community.t-firefly.com/doc/download/266) and transfer it to the AIBOX-1688. Run the following command to decompress the package:
+Obtain the memory allocation tool package from [Download Center](https://community.t-firefly.com/en/doc/download/266) and transfer it to the AIBOX-1688. Run the following command to decompress the package:
 
 ```bash
 tar -xvf memory_edit_v2.9.tar.xz

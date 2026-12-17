@@ -1,5 +1,5 @@
 # 简介
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3328-CC_%E5%9B%9B%E6%A0%B864%E4%BD%8D%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.t-firefly.com.cn/product/rocrk3328cc.html) | [下载资料](https://community.t-firefly.com/doc/download/34)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3328-CC_%E5%9B%9B%E6%A0%B864%E4%BD%8D%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | <span style="color:#999999;">购买链接</span> | [下载资料](https://community.t-firefly.com/doc/download/34)
 
 
 ROC-RK3328-CC，是 Firefly 荣誉出品的第一块信用卡大小、性能强、功耗小的开源主板。它搭载 RK3328 四核 64 位 Cortex-A53 处理器，主频高达 1.5GHz，集成 Mali-450 MP2 四核 GPU；支持 4K VP9 和 4K 10位 H.265/H.264 视频解码，可达 60fps；板载 HDMI 2.0（最高 4K@60Hz 显示）、USB 3.0、千兆网口、高速 eMMC 扩展接口和 MicroSD (TF) 卡槽等丰富接口。凭借低功耗，这款令人难以置信的超小型主板能够安静流畅地运行 Android 7.1 或 Ubuntu 16.04 系统。

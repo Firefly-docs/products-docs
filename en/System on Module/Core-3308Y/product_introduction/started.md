@@ -39,7 +39,7 @@ The default baud rate of the debugging serial port is 1500000. Be sure to pay at
 * Ethernet: eth0 and eth1 network cards exist
 * Headphone holder: Hardware version V1.0 is not connected to HP_MIC
 
-For the problems encountered during the use of the development board, you can post in the [ open source community ](https://bbs.t-firefly.com/forum.php?mod=forumdisplay&fid=100).
+For the problems encountered during the use of the development board, you can post in the open source community.
  <a id="firmware-format"></a>
 
 ## Resources and Support

@@ -1,9 +1,9 @@
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3588SJD4%20-%20Specification.pdf) | [Purchase](https://www.firefly.store/products/core-3588sjd4-8-core-8k-ai-core-board) | [Downloads](https://community.t-firefly.com/en/doc/download/172)
+[Specification](https://download.t-firefly.com/Spec/CoreBorads/Core-3588SJD4_Specification_EN.pdf) | [Purchase](https://www.firefly.store/products/core-3588sjd4-8-core-8k-ai-core-board) | [Downloads](https://community.t-firefly.com/en/doc/download/172)
 
 # Introduction
 
 Based on Rockchip new generation of flagship AIOT chip -- RK3588S, the
-[Core-3588SJD4](https://item.taobao.com/item.htm?id=676534397877) features an 8nm LP process and an 8-core (Cortex-A76x4+
+Core-3588SJD4 features an 8nm LP process and an 8-core (Cortex-A76x4+
 Cortex-A55x4) 64-bit CPU with up to 2.4 GHz.
 
 Integrated ARM Mali-G610MP4 quad-core GPU, built-in AI accelerator NPU,
@@ -20,7 +20,7 @@ intelligent NVR and other fields.
 <img alt="" src="../../../../rk3588_img/Core-3588SJD4/Core-3588SJD4-front.jpg" width="480">
 </center>
 
-The [AIO-3588SJD4](https://item.taobao.com/item.htm?id=676534397877) development board consists of the core board **Core-3588SJD4** + **MB-JD4-
+The AIO-3588SJD4 development board consists of the core board **Core-3588SJD4** + **MB-JD4-
 RK3588S**. AIO-3588SJD4 
 has rich interfaces such as RGMII, SATA2.0, CAN, USB3.0, I2C,
 SPI, UART, GPIO, MIPI-DSI, and MIPI-CSI, provide multiple power supply

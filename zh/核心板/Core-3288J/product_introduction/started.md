@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288J_%E4%B8%80%E4%BD%93%E6%9D%BF%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=67) | [下载资料](https://community.t-firefly.com/doc/download/16)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288J_%E4%B8%80%E4%BD%93%E6%9D%BF%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.firefly.store/products/core-3288j-quad-core-a17-high-performance-core-board) | [下载资料](https://community.t-firefly.com/doc/download/16)
 
 AIO-3288J 采用瑞芯微 RK3288 四核 Cortex-A17 处理器，主频最高 1.8GHz，集成四核 Mali-T764 GPU。板卡引出了芯片的全部功能接口，采用 4mil 沉金工艺，支持 7x24 小时稳定运行；板载 HDMI 输入/输出、MIPI-DSI、LVDS/RGB、eDP 等多种显示接口，以及 MIPI-CSI、DVP 摄像头接口和丰富的串口资源，适合嵌入式系统集成与应用开发。
 

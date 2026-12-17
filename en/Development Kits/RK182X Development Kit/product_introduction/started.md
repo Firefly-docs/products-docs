@@ -11,7 +11,7 @@
 
 ## Interfaces
 
-This is the dual 260P module version. For the dual M.2 module version, please refer to [AIBOX PRO KIT](../../AIBOX-PRO-KIT/product-introduction/started).
+This is the dual 260P module version. For the dual M.2 module version, please refer to AIBOX PRO KIT.
 
 
 

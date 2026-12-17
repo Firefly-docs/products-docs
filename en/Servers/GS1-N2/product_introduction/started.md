@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](https://download.t-firefly.com/Spec/Servers/GS1-N2_Specification_EN.pdf?v=1752132217) | [Purchase](https://item.taobao.com/item.htm?id=901814728086) | [Downloads](https://community.t-firefly.com/en/doc/download/304)
+[Specification](https://download.t-firefly.com/Spec/Servers/GS1-N2_Specification_EN.pdf?v=1752132217) | [Purchase](https://www.firefly.store/products/gs1-n2-ai-network-video-recorder) | [Downloads](https://community.t-firefly.com/en/doc/download/304)
 
 GS1-N2 High-performance dual-core board module design, It adopts dual-core heterogeneous architecture. One core is responsible for video
 recording, and the other is for AI processing. It supports real-time inference of AI models.

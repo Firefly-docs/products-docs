@@ -14,7 +14,7 @@
 </center>
       
 
-[AIO-3588SJD4](https://item.taobao.com/item.htm?id=676534397877) 开发板由核心板 Core-3588SJD4 + 底板 MB-RK3588S-JD4 组成,。AIO-3588SJD4 拥有 RGMII、SATA2.0、CAN、USB3.0、I2C、SPI、UART、GPIO、MIPI-DSI 以及 MIPI-CSI 等丰富接口。可直接应用到各种智能产品中，加速产品落地，详细内容可参考下方接口描述。
+AIO-3588SJD4 开发板由核心板 Core-3588SJD4 + 底板 MB-RK3588S-JD4 组成,。AIO-3588SJD4 拥有 RGMII、SATA2.0、CAN、USB3.0、I2C、SPI、UART、GPIO、MIPI-DSI 以及 MIPI-CSI 等丰富接口。可直接应用到各种智能产品中，加速产品落地，详细内容可参考下方接口描述。
   
 <center>
 

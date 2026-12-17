@@ -126,7 +126,7 @@ unzip device-tree-compiler ncurses-dev p7zip-full
 ```
 
 ### rootfs [step]
-* 下载根文件系统：[Debian 根文件系统(64位) Kernel6.1](https://community.t-firefly.com/doc/download/414)，请使用网盘中 kernel-6.1 目录下的文件系统。
+* 下载根文件系统：[Debian 根文件系统(64位) Kernel6.1](https://community.t-firefly.com/doc/download/417)，请使用网盘中 kernel-6.1 目录下的文件系统。
 * 解压 rootfs 并链接 rootfs
 
 ```
@@ -179,7 +179,7 @@ unzip device-tree-compiler ncurses-dev p7zip-full
 ```
 
 ### rootfs [step]
-* 下载根文件系统：[Ubuntu 根文件系统(64位) Kernel6.1](https://community.t-firefly.com/doc/download/414)，请使用网盘中 kernel-6.1 目录下的文件系统。
+* 下载根文件系统：[Ubuntu 根文件系统(64位) Kernel6.1](https://community.t-firefly.com/doc/download/417)，请使用网盘中 kernel-6.1 目录下的文件系统。
 * 解压 rootfs 并链接 rootfs
 
 ```

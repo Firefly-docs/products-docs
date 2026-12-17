@@ -1,5 +1,5 @@
 # Introduction
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3399Pro-JD4-Product%20Specifications.pdf?) | [Purchase](https://www.firefly.store/products/aio-3399pro-jd4-dual-core-cortex-a72-quad-core-cortex-a53-big-industrial-main-board) | [Downloads](https://community.t-firefly.com/en/doc/download/65)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3399Pro-JD4-Product%20Specifications.pdf?) | [Purchase](https://www.firefly.store/products/core-3399pro-jd4-core-board) | [Downloads](https://community.t-firefly.com/en/doc/download/65)
 
 
 AIO-3399Pro-JD4 is powered by the Rockchip RK3399Pro processor with an integrated NPU, and consists of the Core-3399Pro-JD4 system-on-module and a carrier board.

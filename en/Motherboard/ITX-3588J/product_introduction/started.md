@@ -3,7 +3,7 @@
 # Introduction
 
 Based on Rockchip new generation of flagship AIOT chip -- RK3588, the
-[Core-3588J](https://item.taobao.com/item.htm?id=670519903322) features an 8nm LP process and an 8-core (Cortex-A76x4+
+Core-3588J features an 8nm LP process and an 8-core (Cortex-A76x4+
 Cortex-A55x4) 64-bit CPU with up to 2.4 GHz.
 
 Integrated ARM Mali-G610MP4 quad-core GPU, built-in AI accelerator NPU,
@@ -19,7 +19,7 @@ intelligent NVR and other fields.
 <img alt="" src="../../../../rk3588_img/Core-3588J/Core-3588J-front.png" width="480">
 </center>
 
-The [ITX-3588J](https://item.taobao.com/item.htm?id=670519903322) development board consists of the core board **Core-3588J** + **MB-JM3-
+The ITX-3588J development board consists of the core board **Core-3588J** + **MB-JM3-
 RK3588ITX**. ITX-3588J
 has rich interfaces such as RGMII, SATA3.0, CAN, PCIE3.0, USB3.0, I2C,
 SPI, UART, GPIO, MIPI-DSI, and MIPI-CSI, provide multiple power supply
@@ -103,7 +103,7 @@ The details are shown below：
 <img alt="" src="../../../../rk3588_img/Core-3588J/interface_back_en.png" width="900">
 </center>
 
-[ITX-3588J  old version interface definition](../interface_definition_old.md)
+ITX-3588J  old version interface definition
 
 
 ## Resources and Support

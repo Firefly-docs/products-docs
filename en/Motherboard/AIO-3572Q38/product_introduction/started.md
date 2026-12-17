@@ -1,3 +1,4 @@
+<span style="color:#999999;">Specification</span> | <span style="color:#999999;">Purchase</span> | <span style="color:#999999;">Downloads</span>
 
 # Introduction
 

@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification]() | [Purchase]() | [Downloads](https://community.t-firefly.com/en/doc/download/440)
+<span style="color:#999999;">Specification</span> | <span style="color:#999999;">Purchase</span> | [Downloads](https://community.t-firefly.com/en/doc/download/440)
 
 **AIBOX DUO** adopts a heterogeneous "host + dual AI coprocessor" architecture. The host is based on the CORE-3588L core module with the Rockchip octa-core 64-bit RK3588 processor, built on an advanced process technology for high performance and low power consumption. It has a built-in ARM Mali-G610 MP4 quad-core GPU and an integrated 6 TOPS NPU supporting mainstream deep learning frameworks. Two onboard RK1828 AI coprocessors serve as dedicated AI computing acceleration units focused on high-performance neural network inference, supporting local deployment of large models such as Qwen3.5-9B and google/gemma-4-12B-it, with concurrent execution of AI tasks such as multi-channel video recognition and target detection/tracking. Large models run entirely locally without relying on cloud computing, keeping data on the device — one box is all it takes for personalized local AI deployment.
 

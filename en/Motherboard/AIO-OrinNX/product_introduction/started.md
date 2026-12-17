@@ -1,6 +1,6 @@
 # Introduction
 
-[Specifications](https://download.t-firefly.com/Spec/Mainboards/AIO-OrinNano_AIO-OrinNX_Specifications_EN.pdf) | [Purchase Link](https://www.firefly.store/products) | [Downloads](https://community.t-firefly.com/en/doc/download/321)
+[Specifications](https://download.t-firefly.com/Spec/Mainboards/AIO-OrinNano_AIO-OrinNX_Specifications_EN.pdf) | [Purchase Link](https://www.firefly.store/products/aio-orinnx-nvidia-jetson-orin-nx-motherboard) | [Downloads](https://community.t-firefly.com/en/doc/download/321)
 
 AIO-Orin NX is equipped with the official NVIDIA Jetson Orin NX core board module, featuring 16GB of memory and a computing power of up to 157 TOPS. It can run all modern AI models, including Transformer and ROS robot models. It enables larger and more complex deep neural networks, utilizing TENSORFLOW, OPENCV, JETPACK, KERASMXNET, PY-TORCH, etc., to achieve functionalities such as object recognition, target detection and tracking, speech recognition, and other visual development, meeting the demands of higher AI application scenarios.
 

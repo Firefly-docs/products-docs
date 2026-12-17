@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](（同中文版）) | [Purchase](https://www.t-firefly.com/products/station-m2-ce-fcc-rohs) | [Downloads](https://community.t-firefly.com/en/doc/download/215)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%B0%8F%E5%9E%8B%E4%B8%BB%E6%9C%BA/Station%20M2_AI%20mini%20PC_Specification.pdf) | [Purchase](https://www.t-firefly.com/products/station-m2-ce-fcc-rohs) | [Downloads](https://community.t-firefly.com/en/doc/download/215)
 
 Station M2 Geek Mini PC is based on ROC-RK3566-PC with an ultra-slim, compact and portable design. It supports 8 GB of RAM and an M.2 slot for large-capacity SSD expansion, supports multiple operating systems, and comes with a mobile app for remote control, so you can enjoy the Mini PC wherever you are. It is equipped with an ARM Cortex-A55 architecture quad-core 64-bit high-performance processor with a frequency up to 1.8GHz, an ARM G52 2EE GPU, and an RKNN NPU AI accelerator (integrated in the SoC).
 

@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3566-PC-%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF-%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com//goods.php?id=149) | [下载资料](https://community.t-firefly.com/doc/download/106)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3566-PC-%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF-%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.firefly.store/products/roc-rk3566-pc-quad-core-64-bit-mini-computer-1) | [下载资料](https://community.t-firefly.com/doc/download/106)
 
 ROC-RK3566-PC 是一款迷你 PC 主板，体积只有小型手机的大小，主控采用 Rockchip RK3566 四核处理器，集成双核心架构 GPU 以及高效能 NPU，支持 8G 大内存，板载 M.2，支持 2.4/5G WIFI，4G 无线网络通讯，可应用于智能 NVR、云终端、物联网网关、工业控制等场景
 

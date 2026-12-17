@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3588JD4_AI%20Large-model%20Core%20board_Product%20Introduction.pdf) | [Downloads](https://community.t-firefly.com/en/doc/download/290)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3588JD4_AI%20Large-model%20Core%20board_Product%20Introduction.pdf) | [Purchase](https://www.firefly.store/products/aio-3588-jd4-6tops-ai-motherboard-large-model-8k-decoding-edge-computing-ruixin-micro-rk3588) | [Downloads](https://community.t-firefly.com/en/doc/download/290)
 
 Based on Rockchip new generation of flagship AIOT chip -- RK3588, the
 Core-3588JD4 features an 8nm LP process and an 8-core (Cortex-A76x4+

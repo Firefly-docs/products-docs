@@ -156,7 +156,7 @@ If you need to view the detailed memory allocation settings, or the default memo
 
 ### Install the Memory Allocation Tool
 
-Obtain the memory allocation tool package from the [Download Center](https://community.t-firefly.com/doc/download/266) and transfer it to the AIBOX-186, then execute the following command to unpack it:
+Obtain the memory allocation tool package from the [Download Center](https://community.t-firefly.com/en/doc/download/266) and transfer it to the AIBOX-186, then execute the following command to unpack it:
 
 ```bash
 tar -xvf memory_edit_v2.9.tar.xz

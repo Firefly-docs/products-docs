@@ -1,7 +1,6 @@
 # 简介
 
-
-[规格书](https://download.t-firefly.com/Spec/Computers/EC-A3288C_Specification_CN.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=81) | [下载资料](https://community.t-firefly.com/doc/download/58)
+[规格书](https://download.t-firefly.com/Spec/Computers/EC-A3288C_Specification_CN.pdf) | [购买链接](https://www.t-firefly.com/products/ec-a3288c-quad-core-mini-embedded-computer) | [下载资料](https://community.t-firefly.com/doc/download/58)
 
 EC-A3288C 采用 RK3288 四核 Cortex-A17 处理器，主频高达 1.8GHz，集成四核 Mali-T764 GPU，最大支持 4K 硬解，能实现 4Kx2K 的 H.264 和 H.265 视频硬解码，支持双屏同显/双屏异显；丰富的扩展接口满足客户的不同的实际需求，同时美观大气的铝合金外壳让产品更加的完美和简洁，一体化的整体设计极大地缩短客户开发时间周期，是低门槛高成效的开发产品利器，可广泛应用于游戏设备、广告机、自动售货机、机器人等场景。
 

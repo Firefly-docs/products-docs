@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](（同中文版）) | [Purchase](https://www.t-firefly.com/products/station-p2-ce-fcc-rohs) | [Downloads](https://community.t-firefly.com/en/doc/download/217)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/Station/Station%20P2%20Specification.pdf) | [Purchase](https://www.t-firefly.com/products/station-p2-ce-fcc-rohs) | [Downloads](https://community.t-firefly.com/en/doc/download/217)
 
 Station P2 Embedded Computer, based on the high-performance open-source ROC-RK3568-PC platform, supports 4K hardware decoding and provides rich interfaces for easy connection to various devices. It is equipped with an ARM Cortex-A55 architecture quad-core 64-bit high-performance processor with a frequency up to 2.0GHz, an ARM G52 2EE GPU, and an RKNN NPU AI accelerator (integrated in the SoC).
 

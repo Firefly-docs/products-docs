@@ -1,5 +1,5 @@
 # 简介
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3328-PC_%E5%9B%9B%E6%A0%B864%E4%BD%8DMini%20PC_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=85) | [下载资料](https://community.t-firefly.com/doc/download/71)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3328-PC_%E5%9B%9B%E6%A0%B864%E4%BD%8DMini%20PC_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.firefly.store/products/roc-rk3328-pc-quad-core-64-bit-mini-pc) | [下载资料](https://community.t-firefly.com/doc/download/71)
 
 
 ROC-RK3328-PC 是一款四核 64 位入门级 Mini PC，采用 Rockchip RK3328 四核 Cortex-A53 64 位处理器，主频高达 1.5GHz，集成 Mali-450 MP2 四核 GPU；内置 VPU 视频引擎，支持 4K VP9 和 4K 10bit H.265/H.264 视频解码，可达 60fps。主板尺寸仅 90mm × 60mm，采用 6 层板设计，板载 HDMI 2.0、USB 3.0、千兆以太网等丰富接口，可运行 Android、Ubuntu、Linux+QT 系统，适合迷你 PC 及各类嵌入式应用。

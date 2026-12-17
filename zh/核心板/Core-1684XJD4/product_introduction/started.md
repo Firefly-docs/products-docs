@@ -1,4 +1,4 @@
-[规格书](https://download.t-firefly.com/Spec/CoreBorads/Core-1684XJD4_Specification_EN.pdf) | [购买链接](https://item.taobao.com/item.htm?spm=a1z10.3-c-s.w4002-25052033196.21.7b2426b9sfzIHr&id=733385254679) | [下载资料](https://community.t-firefly.com/doc/download/204)
+[规格书](https://download.t-firefly.com/Spec/CoreBorads/Core-1684XJD4_Specification_CN.pdf) | [购买链接](https://item.taobao.com/item.htm?spm=a1z10.3-c-s.w4002-25052033196.21.7b2426b9sfzIHr&id=733385254679) | [下载资料](https://community.t-firefly.com/doc/download/204)
 
 # 简介
 

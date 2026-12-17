@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/iCore-3562JQ_Specification.pdf) | [Purchase](https://www.firefly.store/products/icore-3562jq-cost-effective-industrial-core-board) | [Downloads](https://community.t-firefly.com/en/doc/download/247)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/iCore-3562JQ_Specification.pdf) | [Purchase](https://www.t-firefly.com/products/icore-3562jq-cost-effective-industrial-core-board) | [Downloads](https://community.t-firefly.com/en/doc/download/247)
 
 iCore-3562JQ is powered by the Rockchip RK3562J, a high-performance, low-power quad-core 64-bit Cortex-A53 application processor designed specifically for consumer electronics. It features a frequency of up to 1.2 GHz and comes equipped with an integrated 3D GPU, offering compatibility with Open GL ES 1.1/2.0/3.2, Open CL 2.0, and Vulkan 1.1. This chip also provides a 13M ISP for advanced image signal processing and supports HDR functionality. The RK3562J is built for wide-temperature resilience, reliably operating from -40°C to 85°C, making it ideal for a variety of industrial applications.
 

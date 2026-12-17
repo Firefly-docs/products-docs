@@ -1,5 +1,5 @@
 # 简介
-[规格书](https://download.t-firefly.com/Spec/Tablets/IPC-M10R800-A3399C%20V2_Specification_CN.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=84) | [下载资料](https://community.t-firefly.com/doc/download/200)
+[规格书](https://download.t-firefly.com/Spec/Tablets/IPC-M10R800-A3399C%20V2_Specification_CN.pdf) | [购买链接](https://www.t-firefly.com/products/ipc-m10r800-a3399c-v2-six-core-industry-panel-computer) | [下载资料](https://community.t-firefly.com/doc/download/200)
 
 ## 产品简介
 

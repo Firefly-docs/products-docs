@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288C_Specifications.pdf) | [Purchase](https://www.firefly.store/products) | [Downloads](https://community.t-firefly.com/en/doc/download/51)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288C_Specifications.pdf) | [Purchase](https://www.t-firefly.com/products/core-1808-jd4-system-on-module) | [Downloads](https://community.t-firefly.com/en/doc/download/51)
 
 The RK1808 is a Rockchip processor dedicated to AI vision applications, with a built-in NPU (computing performance up to 3.0TOPS). The CORE-1808-JD4 core board is based on the RK1808 and, together with the MB-JD4-3399&3399PRO baseboard, forms the AIO-1808-JD4 all-in-one board. It supports Buildroot, Ubuntu and other Linux systems, and is suitable for evaluation and application development of AI vision embedded products.
 

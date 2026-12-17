@@ -1,5 +1,5 @@
 # 简介
-[规格书](https://download.t-firefly.com/Spec/Computers/EC-A3399C_Specification_CN.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=87) | [下载资料](https://community.t-firefly.com/doc/download/63)
+[规格书](https://download.t-firefly.com/Spec/Computers/EC-A3399C_Specification_CN.pdf) | [购买链接](https://www.t-firefly.com/products/ec-a3399cai-six-core-ai-embedded-computer) | [下载资料](https://community.t-firefly.com/doc/download/63)
 
 
 

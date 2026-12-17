@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](http://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/AIO-3128C_Product%20Specifications%20V1.0.pdf) | [Purchase](https://www.firefly.store/products/aio-3128c-quad-core-high-performance-board) | [Downloads](https://community.t-firefly.com/en/doc/download/37)
+[Specification](https://download.t-firefly.com/Spec/Mainboards/AIO-3128C_Specification_EN.pdf) | [Purchase](https://www.firefly.store/products/aio-3128c-quad-core-high-performance-board) | [Downloads](https://community.t-firefly.com/en/doc/download/37)
 
 AIO-3128C adopts the Rockchip RK3128 quad-core Cortex-A7 processor and integrates a Mali-400MP2 GPU with OpenGL ES 1.1/2.0 support. It provides 1080P H.265 hardware decoding and 1080P H.264 video encoding, together with comprehensive development interfaces for industry applications.
 

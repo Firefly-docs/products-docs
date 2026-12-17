@@ -1,4 +1,4 @@
-[Specification](https://download.t-firefly.com/Spec/CoreBorads/ICORE-1126BQ38_ICORE-1126BJQ38_Specification_EN.pdf) | [Purchase](https://www.firefly.store) | [Downloads](https://community.t-firefly.com/en/doc/download/367)
+[Specification](https://download.t-firefly.com/Spec/CoreBorads/ICORE-1126BQ38_ICORE-1126BJQ38_Specification_EN.pdf) | [Purchase](https://www.firefly.store/products/icore-1126bq38-38mm-mini-system-on-module) | [Downloads](https://community.t-firefly.com/en/doc/download/367)
 
 # Introduction
 
@@ -42,7 +42,7 @@ CAM-1126BQ38 Back:
 
 The AIO-1126BQ38 development board consists of the ICORE-1126BQ38 core board + BTB adapter board + MB-Q-RK3576 baseboard.
 
-Click to jump to the AIO-1126BQ38 development board wiki tutorial:[AIO-1126BQ38 Wiki](../../../Motherboard/AIO-1126BQ38/product_introduction/started.md)
+Click to jump to the AIO-1126BQ38 development board wiki tutorial: AIO-1126BQ38 Wiki
 
 AIO-1126BQ38 Front:
 

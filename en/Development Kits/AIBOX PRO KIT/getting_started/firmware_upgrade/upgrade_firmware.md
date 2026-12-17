@@ -7,13 +7,13 @@ This article describes how to upgrade the firmware file on the host to the flash
 ## Preparatory Tools [step]
 
 * AIBOX PRO KIT
-* [Firmware](https://community.t-firefly.com/en/doc/download/414)
+* [Firmware](https://community.t-firefly.com/en/doc/download/417)
 * host computer
 * Type-C Cable
 
 ## Prepare Firmware [step]
 
-The firmware can be obtained by compiling the SDK, or you can download the public firmware (unified firmware) from the [Resource download](https://community.t-firefly.com/en/doc/download/414). There are two types of firmware files:
+The firmware can be obtained by compiling the SDK, or you can download the public firmware (unified firmware) from the [Resource download](https://community.t-firefly.com/en/doc/download/417). There are two types of firmware files:
 
 * A single unified firmware
 
@@ -37,7 +37,7 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
 
     * Install RK USB driver
 
-    Download [Release_DriverAssistant.zip](https://community.t-firefly.com/en/doc/download/414), extract, and then run the DriverInstall.exe inside . 
+    Download [Release_DriverAssistant.zip](https://community.t-firefly.com/en/doc/download/417), extract, and then run the DriverInstall.exe inside . 
     In order for all devices to use the updated driver, first select Driver uninstall(驱动卸载) and then select Driver install(驱动安装).
 
     <center>
@@ -59,7 +59,7 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
         └── RKDevTool_Release_v2.84.zip
     ```
 
-    You can also download [AndroidTool](https://community.t-firefly.com/en/doc/download/414) separately, unzip it, and run `RKDevTool.exe` in the `RKDevTool_Release_v2.xx` directory (note that if you are running Windows 7/8, you need to right-click and select Run as administrator), as shown below:
+    You can also download [AndroidTool](https://community.t-firefly.com/en/doc/download/417) separately, unzip it, and run `RKDevTool.exe` in the `RKDevTool_Release_v2.xx` directory (note that if you are running Windows 7/8, you need to right-click and select Run as administrator), as shown below:
 
     <center>
      <img alt="" src="../../../../../aibox_img/AIBOX-PRO-KIT/upgrade_firmware_androidtool_zh.png" width="800">
@@ -71,9 +71,9 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
 
     There is no need to install device driver under Linux.
 
-    * [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/414)
+    * [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/417)
 
-    Download [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/414), And install it into the system as follows for easy invocation:
+    Download [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/417), And install it into the system as follows for easy invocation:
 
     ```
     unzip Linux_Upgrade_Tool_xxxx.zip

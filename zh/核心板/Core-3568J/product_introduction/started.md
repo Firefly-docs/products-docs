@@ -1,15 +1,15 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3568J-%E5%9B%9B%E6%A0%B8%E9%AB%98%E6%80%A7%E8%83%BDAI%E6%A0%B8%E5%BF%83%E6%9D%BF-%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf?v=1620639527) | [购买链接](https://store.t-firefly.com/goods.php?id=145) | [下载资料](https://community.t-firefly.com/doc/download/103)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3568J-%E5%9B%9B%E6%A0%B8%E9%AB%98%E6%80%A7%E8%83%BDAI%E6%A0%B8%E5%BF%83%E6%9D%BF-%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf?v=1620639527) | [购买链接](https://www.firefly.store/products/core-3568j-ai-core-board-with-rockchip-64-bit-processor-rk3568) | [下载资料](https://community.t-firefly.com/doc/download/103)
 
-[Core-3568J](https://store.t-firefly.com/goods.php?id=145)采用 RK3568 四核 64 位 Cortex-A55 处理器，22 nm 先进工艺，主频最高 2.0GHz，集成双核心架构 GPU 以及高效能 NPU；最大支持 8G 大内存；支持 WiFi6，5G/4G 等高速无线网络通讯；拥有丰富的接口扩展，支持多种视频输入输出接口，可适用于智能 NVR、云终端、物联网网关、工业控制等场景
+Core-3568J采用 RK3568 四核 64 位 Cortex-A55 处理器，22 nm 先进工艺，主频最高 2.0GHz，集成双核心架构 GPU 以及高效能 NPU；最大支持 8G 大内存；支持 WiFi6，5G/4G 等高速无线网络通讯；拥有丰富的接口扩展，支持多种视频输入输出接口，可适用于智能 NVR、云终端、物联网网关、工业控制等场景
 
 <center>
 
 <img alt="" src="../../../../rk356x_img/Core-3568J/Core-3568J.jpg" width="480">
 </center>
 
-[AIO-3568J](https://store.t-firefly.com/goods.php?id=146)开发板由核心板 Core-3568J + 底板 MB-JM3-RK3568 组成，AIO-3568J 拥有 RGMII、PCIE3.0、USB3.0、I2C、SPI、UART、GPIO、MIPI-DSI 等丰富接口，可直接应用到各种智能产品中，加速产品落地
+AIO-3568J开发板由核心板 Core-3568J + 底板 MB-JM3-RK3568 组成，AIO-3568J 拥有 RGMII、PCIE3.0、USB3.0、I2C、SPI、UART、GPIO、MIPI-DSI 等丰富接口，可直接应用到各种智能产品中，加速产品落地
 
 <center>
 

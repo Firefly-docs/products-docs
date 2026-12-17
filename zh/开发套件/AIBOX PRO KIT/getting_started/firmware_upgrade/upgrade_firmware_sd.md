@@ -9,7 +9,7 @@
 * 电脑
 * SD卡
 * USB读卡器
-* [**SD_Firmware_Tool**](https://community.t-firefly.com/doc/download/414)
+* [**SD_Firmware_Tool**](https://community.t-firefly.com/doc/download/417)
 
 ## 操作步骤 [step]
 * 下载需要升级到主板上的统一固件。

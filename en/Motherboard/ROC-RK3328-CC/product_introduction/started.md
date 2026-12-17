@@ -1,5 +1,5 @@
 # Introduction
-[Specification (Chinese)](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3328-CC_%E5%9B%9B%E6%A0%B864%E4%BD%8D%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [Purchase](https://www.t-firefly.com.cn/product/rocrk3328cc.html) | [Downloads](https://community.t-firefly.com/en/doc/download/34)
+[Specification (Chinese)](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3328-CC_%E5%9B%9B%E6%A0%B864%E4%BD%8D%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | <span style="color:#999999;">Purchase</span> | [Downloads](https://community.t-firefly.com/en/doc/download/34)
 
 
 ROC-RK3328-CC, the first credit card sized and affordable open source main board honored by Firefly, features a quad-core 64-bit ARM Cortex-A53 processor with frequency up to 1.5GHz, an ARM Mali-450 MP2 quad-core GPU, DDR4 RAM (1GB/2GB/4GB), and a rich set of interfaces including HDMI 2.0 (up to 4K@60Hz display), USB 3.0, 10/100/1000Mb Ethernet, a high-speed eMMC extension interface and a MicroSD (TF) card slot. Thanks to its low power consumption, this incredible ultra small board runs Android 7.1 or Ubuntu 16.04 smoothly and quietly.

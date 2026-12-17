@@ -1,5 +1,5 @@
 # 简介
-[规格书](http://download.t-firefly.com/product/RK3399/Docs/Tutorial/AIO-3399C-%E4%B8%80%E4%BD%93%E6%9D%BF%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=84) | [下载资料](https://community.t-firefly.com/doc/download/54)
+[规格书](http://download.t-firefly.com/product/RK3399/Docs/Tutorial/AIO-3399C-%E4%B8%80%E4%BD%93%E6%9D%BF%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.firefly.store/products/aio-3399c-ai-six-core-ai-open-source-main-board) | [下载资料](https://community.t-firefly.com/doc/download/54)
 
 
 AIO-3399C 采用六核 64 位 Rockchip 处理器，支持 4K 视频解码和多显示输出，并提供丰富的扩展接口。

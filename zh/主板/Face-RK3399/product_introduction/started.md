@@ -1,5 +1,5 @@
 # 简介
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E5%A5%97%E4%BB%B6/Face-RK3399-%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB%E4%B8%BB%E6%9D%BF-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=44) | [下载资料](https://community.t-firefly.com/doc/download/72)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E5%A5%97%E4%BB%B6/Face-RK3399-%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB%E4%B8%BB%E6%9D%BF-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://item.taobao.com/item.htm?abbucket=0&id=598937781071) | [下载资料](https://community.t-firefly.com/doc/download/72)
 
 
 Face-RK3399 是一款人脸识别 AI 主板，面向门禁、考勤等人脸识别应用场景。
@@ -33,7 +33,7 @@ Face-RK3399 V1版本 的标准套装包含以下配件：
      *   串口转 USB 适配器.
 *    发货清单可参考以下链接和咨询商城客服   
 
-[商城链接](https://store.t-firefly.com/goods.php?id=116)
+商城链接
 
 
 ### 尾线接法
@@ -49,7 +49,7 @@ Face-RK3399 配备一条20pin集成转接线，跟板子的连接线序如下图
 
 Face-RK3399 V2版本发货的详细配套套件和可选购配件可参考以下链接和咨询商城客服
 
-[商城链接](https://store.t-firefly.com/goods.php?id=116)
+商城链接
 
  <a id="firmware-format"></a>
 ## 固件类型

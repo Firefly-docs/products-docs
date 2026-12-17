@@ -1,5 +1,5 @@
 # Introduction
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3399J_Six-Core%2064-Bit%20industrial%20main%20board_Specification.pdf) | [Purchase](https://www.firefly.store/products/aio-3399j-six-core-64-bit-all-in-one-industrial-main-board) | [Downloads](https://community.t-firefly.com/en/doc/download/31)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3399J_Six-Core%2064-Bit%20industrial%20main%20board_Specification.pdf) | [Purchase](https://www.firefly.store/products/core-3399j-six-core-64-bit-high-performance-core-board) | [Downloads](https://community.t-firefly.com/en/doc/download/31)
 
 
 AIO-3399J is based on the Rockchip RK3399 hexa-core 64-bit processor for industrial applications.

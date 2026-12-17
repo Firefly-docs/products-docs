@@ -1,5 +1,5 @@
 # 简介
-[规格书](https://download.t-firefly.com/Spec/Tablets/Face%20X2_Specification_CN.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=44) | [下载资料](https://community.t-firefly.com/doc/download/80)
+[规格书](https://download.t-firefly.com/Spec/Tablets/Face%20X2_Specification_CN.pdf) | [购买链接](https://www.t-firefly.com/products/face-x2-face-recognition-all-in-one-pc) | [下载资料](https://community.t-firefly.com/doc/download/80)
 
 ## 产品简介
 Face X2 是由 Firefly 自主研发的一款基于人脸识别的智能门禁终端，它提供了先进的

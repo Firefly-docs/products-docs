@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288C-%E4%B8%80%E4%BD%93%E6%9D%BF%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=81) | [下载资料](https://community.t-firefly.com/doc/download/51)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288C-%E4%B8%80%E4%BD%93%E6%9D%BF%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.t-firefly.com/products/core-1808-jd4-system-on-module) | [下载资料](https://community.t-firefly.com/doc/download/51)
 
 RK1808 是瑞芯微面向 AI 视觉应用开发的专用处理器，内置 NPU（运算性能高达 3.0TOPS）。CORE-1808-JD4 核心板基于 RK1808 设计，配合 MB-JD4-3399&3399PRO 底板构成 AIO-1808-JD4 一体板，支持 Buildroot、Ubuntu 等 Linux 系统，适合 AI 视觉类嵌入式产品的评估与应用开发。
 

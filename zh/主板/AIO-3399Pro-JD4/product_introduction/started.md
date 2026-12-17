@@ -1,5 +1,5 @@
 # 简介
-[规格书](http://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3399Pro-JD4-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf?v=1557396055) | [购买链接](http://store.t-firefly.com/goods.php?id=102) | [下载资料](https://community.t-firefly.com/doc/download/65)
+[规格书](http://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3399Pro-JD4-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf?v=1557396055) | [购买链接](https://www.firefly.store/products/aio-3399pro-jd4-dual-core-cortex-a72-quad-core-cortex-a53-big-industrial-main-board) | [下载资料](https://community.t-firefly.com/doc/download/65)
 
 
 AIO-3399Pro-JD4 采用 Rockchip RK3399Pro 处理器并集成 NPU，由 Core-3399Pro-JD4 核心板与配套载板组合而成。

@@ -32,7 +32,7 @@ In addition, you may need the following accessories during use:
       - Dual male USB data cable
       - Serial port to USB adapter
 
-*   [Consulting mall customer service getting to know detailed shopping list.](https://www.firefly.store/goods.php?id=105)
+*   Consulting mall customer service getting to know detailed shopping list.
 
 
 ## Integrated transfer cable connection 
@@ -47,7 +47,7 @@ Face-RK3399 is equipped with a 20pin integrated transfer cable, and the connecti
 
 ## V2 hardware version
 
-[Consulting mall customer service getting to know detailed shopping list.](https://www.firefly.store/goods.php?id=105)
+Consulting mall customer service getting to know detailed shopping list.
 
 
  <a id="firmware-format"></a>

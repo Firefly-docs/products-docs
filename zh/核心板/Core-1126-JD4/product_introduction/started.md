@@ -4,7 +4,7 @@
 
 Core-1126-JD4 采用瑞芯微 RV1126 系列处理器，四核 ARM Cortex-A7，内置 AI 神经网络加速 NPU 算力高达 2.0Tops，支持 4K H.265/H.264 多路编解码，内置1400万 ISP 2.0，具备多级降噪、3帧HDR等技术，支持 3 个摄像头同时输入，满足安防产品和 AIoT 的行业需求，广泛应用于：人脸识别、IPC智能网络摄像头、闸机门禁、智能安防、智慧金融/工地、智慧出行等行业。
 
-核心板通过金手指引出 SoC 大部分接口，可配套官方底板 MB-JD4-RV11091126 组成 [AIO-1126JD4](https://item.taobao.com/item.htm?id=670519903322) 开发板使用，拥有 RGMII、USB2.0、I2C、UART、GPIO、MIPI-DSI 以及 MIPI-CSI 等丰富接口，可直接应用到各种智能产品中，加速产品落地。
+核心板通过金手指引出 SoC 大部分接口，可配套官方底板 MB-JD4-RV11091126 组成 AIO-1126JD4 开发板使用，拥有 RGMII、USB2.0、I2C、UART、GPIO、MIPI-DSI 以及 MIPI-CSI 等丰富接口，可直接应用到各种智能产品中，加速产品落地。
 
 <center>
 

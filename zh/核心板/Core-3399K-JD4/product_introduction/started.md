@@ -1,5 +1,5 @@
 # 简介
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3399-JD4_%E6%A0%B8%E5%BF%83%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf?v=1556608849) | [购买链接](http://store.t-firefly.com/goods.php?id=101) | [下载资料](https://community.t-firefly.com/doc/download/66)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3399-JD4_%E6%A0%B8%E5%BF%83%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf?v=1556608849) | [购买链接](https://www.firefly.store/products/core-3399-jd4-ai-core-board) | [下载资料](https://community.t-firefly.com/doc/download/66)
 
 ## 产品概述
 

@@ -1,3 +1,4 @@
+<span style="color:#999999;">规格书</span> | <span style="color:#999999;">购买链接</span> | <span style="color:#999999;">下载资料</span>
 
 # 简介
 

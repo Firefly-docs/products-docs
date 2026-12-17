@@ -14,7 +14,7 @@
 </center>
 
 
-[ITX-3588J](https://item.taobao.com/item.htm?id=670519903322) 开发板由核心板 Core-3588J + 底板 MB-JM3-RK3588ITX 组成。ITX-3588J 拥有 RGMII、SATA3.0、CAN、PCIE3.0、USB3.0、I2C、SPI、UART、GPIO、MIPI-DSI 以及 MIPI-CSI 等丰富接口，提供多种的供电方式。可直接应用到各种智能产品中，加速产品落地，详细内容可参考下方接口描述。
+ITX-3588J 开发板由核心板 Core-3588J + 底板 MB-JM3-RK3588ITX 组成。ITX-3588J 拥有 RGMII、SATA3.0、CAN、PCIE3.0、USB3.0、I2C、SPI、UART、GPIO、MIPI-DSI 以及 MIPI-CSI 等丰富接口，提供多种的供电方式。可直接应用到各种智能产品中，加速产品落地，详细内容可参考下方接口描述。
 
 <center>
 
@@ -90,7 +90,7 @@
 <img alt="" src="../../../../rk3588_img/Core-3588J/interface_back.png" width="900">
 </center>
 
-[ITX-3588J  旧版本接口定义](../interface_definition_old.md)
+ITX-3588J  旧版本接口定义
 
 
 ## 资源与技术支持

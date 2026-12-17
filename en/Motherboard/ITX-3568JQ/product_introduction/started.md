@@ -1,15 +1,15 @@
 # Introduction
 
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/iCore-3568Q%20Specification.pdf) | [Downloads](https://community.t-firefly.com/en/doc/download/163)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/iCore-3568Q%20Specification.pdf) | [Purchase](https://www.firefly.store/products/itx-3568jq-quad-core-itx-mainboard) | [Downloads](https://community.t-firefly.com/en/doc/download/163)
 
-[iCore-3568JQ]() Onboard RK3568J quad-core 64-bit industrial grade processor, supporting 8GB large memory; Support WiFi6, 5G/4G and other high-speed wireless network communication; BTB interface is adopted, with stronger transmission capacity; Industrial-grade stability, stable operation at -40°C to 85°C for a long time; Provide motherboard reference design materials, users can customize independently
+iCore-3568JQ Onboard RK3568J quad-core 64-bit industrial grade processor, supporting 8GB large memory; Support WiFi6, 5G/4G and other high-speed wireless network communication; BTB interface is adopted, with stronger transmission capacity; Industrial-grade stability, stable operation at -40°C to 85°C for a long time; Provide motherboard reference design materials, users can customize independently
 
 <center>
 
 <img alt="" src="../../../../rk356x_img/iCore-3568JQ/iCore-3568JQ.jpg" width="480">
 </center>
 
-[ITX-3568Q]() is composed of core board iCore-3568JQ and baseboard, standard ITX motherboard size, standard interface specification, can be adapted to general ITX computer case. Provide rich expansion interface, so that users can have more imagination space when creating
+ITX-3568Q is composed of core board iCore-3568JQ and baseboard, standard ITX motherboard size, standard interface specification, can be adapted to general ITX computer case. Provide rich expansion interface, so that users can have more imagination space when creating
 
 <center>
 

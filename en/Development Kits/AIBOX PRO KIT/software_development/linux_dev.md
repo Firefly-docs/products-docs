@@ -124,7 +124,7 @@ unzip device-tree-compiler ncurses-dev p7zip-full
 ```
 
 ### rootfs [step]
-* Download root filesystem: [Debian Rootfs(64-bit) Kernel6.1](https://community.t-firefly.com/en/doc/download/414), please use the filesystem from the `kernel-6.1` directory.
+* Download root filesystem: [Debian Rootfs(64-bit) Kernel6.1](https://community.t-firefly.com/en/doc/download/417), please use the filesystem from the `kernel-6.1` directory.
 * Extract rootfs and link it
 
 ```
@@ -177,7 +177,7 @@ unzip device-tree-compiler ncurses-dev p7zip-full
 ```
 
 ### rootfs [step]
-* Download root filesystem: [Ubuntu Rootfs(64-bit) Kernel6.1](https://community.t-firefly.com/en/doc/download/414), please use the filesystem from the `kernel-6.1` directory.
+* Download root filesystem: [Ubuntu Rootfs(64-bit) Kernel6.1](https://community.t-firefly.com/en/doc/download/417), please use the filesystem from the `kernel-6.1` directory.
 * Extract rootfs and link it
 
 ```

@@ -44,7 +44,7 @@ The details are shown below：
 <img alt="" src="../../../../rk3588_img/ROC-RK3588S-PC/interface_all_en.jpg" width="900">
 </center>
 
-If your device is an earlier hardware version, its interface definition may differ from the above. For details, please refer to the If your device is an earlier hardware version, its interface definition may differ from the above. For details, please refer to the [ROC-RK3588S-PC old version interface definition](../interface_definition_old.md)..
+If your device is an earlier hardware version, its interface definition may differ from the above. For details, please refer to the If your device is an earlier hardware version, its interface definition may differ from the above. For details, please refer to the ROC-RK3588S-PC old version interface definition..
 
 
 ## Resources and Support

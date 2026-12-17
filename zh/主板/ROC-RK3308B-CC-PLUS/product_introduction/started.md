@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/product/Board/RK3308/Document/Hardware/ROC-RK3308B-CC-PLUS/Specification/CN/ROC-RK3308B-CC%20Plus-%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=86) | [下载资料](https://community.t-firefly.com/doc/download/97)
+[规格书](https://download.t-firefly.com/product/Board/RK3308/Document/Hardware/ROC-RK3308B-CC-PLUS/Specification/CN/ROC-RK3308B-CC%20Plus-%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.firefly.store/products/roc-rk3308b-cc-plus-iot-quad-core-64-bit-main-board) | [下载资料](https://community.t-firefly.com/doc/download/97)
 
 ROC-RK3308B-CC-PLUS 采用瑞芯微 RK3308B 专用 IoT 处理器，基于 ARM 四核 64 位 Cortex-A35 内核，主频 1.3GHz，集成高性能 Codec 和 Hardware VAD，直接支持最大 8 通道模拟 MIC 阵列+回采。
 

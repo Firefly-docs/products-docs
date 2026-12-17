@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/Spec/Computers/iHC-3308GW_Specification_CN.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=147) | [下载资料](https://community.t-firefly.com/doc/download/102)
+[规格书](https://download.t-firefly.com/Spec/Computers/iHC-3308GW_Specification_CN.pdf) | [购买链接](https://www.t-firefly.com/products/ihc-3308gw-industrial-4g-smart-gateway) | [下载资料](https://community.t-firefly.com/doc/download/102)
 
 
 IHC-3308GW 是专为工业环境打造的 4G 智能网关，采用 IoT 专用的四核 64 位处理器 RK3308B；全面支持 4G LTE、NB-IoT、LoRa 通信；拥有双百兆以太网口以及 RS485、CAN、RS232 等控制接口，并支持国家商用密码安全算法；广泛适用于工业 4G 路由、IoT 物联网、自动化系统等工业领域。

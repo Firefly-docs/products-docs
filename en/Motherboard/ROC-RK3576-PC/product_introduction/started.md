@@ -45,7 +45,7 @@ The details are shown below：
 ![](../../../../rk3576_img/ROC-RK3576-PC/interface_all2.jpg)
 </center>
 
-If your device is an earlier hardware version, its interface definition may differ from the above. For details, please refer to the [ROC-RK3576-PC old version interface definition](../interface_definition_old.md).
+If your device is an earlier hardware version, its interface definition may differ from the above. For details, please refer to the ROC-RK3576-PC old version interface definition.
 
 
 ## Resources and Support

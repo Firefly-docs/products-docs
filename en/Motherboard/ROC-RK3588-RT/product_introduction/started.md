@@ -1,4 +1,4 @@
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3588-RT_%E5%85%AB%E6%A0%B88K%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%9A%E7%BD%91%E5%8F%A3%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF%20_%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D.pdf?v=1699409185) | [Purchase](https://www.firefly.store/products/roc-rk3588-rt-roc-rk3588j-rt-octa-core-8k-ai-mini-sbc-with-ethernet-ports-powered-by-rockchip-rk3588) | [Downloads](https://community.t-firefly.com/en/doc/download/233)
+[Specification](https://cdn.shopify.com/s/files/1/0592/4965/5892/files/ROC-RK3588-RT_ROC-RK3588J-RT_Specification_EN.pdf?v=1749544685) | [Purchase](https://www.firefly.store/products/roc-rk3588-rt-roc-rk3588j-rt-octa-core-8k-ai-mini-sbc-with-ethernet-ports-powered-by-rockchip-rk3588) | [Downloads](https://community.t-firefly.com/en/doc/download/233)
 
 # Introduction
 

@@ -40,7 +40,7 @@
 <img alt="" src="../../../../rk3588_img/ROC-RK3588S-PC/interface_all.jpg" width="900">
 </center>
 
-若您手上的设备为旧版本硬件，其接口定义可能与上文有所差异，详情请查阅 [ROC-RK3588S-PC 旧版本接口定义](../interface_definition_old.md)。
+若您手上的设备为旧版本硬件，其接口定义可能与上文有所差异，详情请查阅 ROC-RK3588S-PC 旧版本接口定义。
 
 
 ## 资源与技术支持

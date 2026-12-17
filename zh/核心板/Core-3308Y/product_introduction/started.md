@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3308Y-%E9%82%AE%E7%A5%A8%E5%AD%94%E6%A0%B8%E5%BF%83%E6%9D%BF-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=86) | [下载资料](https://community.t-firefly.com/doc/download/97)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3308Y-%E9%82%AE%E7%A5%A8%E5%AD%94%E6%A0%B8%E5%BF%83%E6%9D%BF-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://www.firefly.store/products/core-3308by-iot-quad-core-64-bit-core-board) | [下载资料](https://community.t-firefly.com/doc/download/97)
 
 ## 产品规格
 <center>
@@ -37,7 +37,7 @@ ROC-RK3308B-CC-PLUS支持 **双以太网** 以及 2.4G WiFi 的使用，使用�
 * 以太网：存在eth0和eth1网卡 
 * 耳机座子：硬件版本V1.0没有接入HP_MIC    
 
-开发板在使用过程中遇到的问题，可以到开源社区[发贴](http://dev.t-firefly.com/forum-499-1.html)。
+开发板在使用过程中遇到的问题，可以到开源社区发贴。
  <a id="firmware-format"></a>
 
 ## 资源与技术支持

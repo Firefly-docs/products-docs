@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E5%A5%97%E4%BB%B6/AI%E6%99%BA%E8%83%BD%E6%91%84%E5%83%8F%E6%9C%BA%EF%BC%88POE%EF%BC%89CT36L.pdf?v=1703062973) | [Purchase](https://www.firefly.store/products/ct36b-ai-smart-camera) | [Downloads](https://community.t-firefly.com/en/doc/download/238)
+[Specification (Chinese)](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E5%A5%97%E4%BB%B6/AI%E6%99%BA%E8%83%BD%E6%91%84%E5%83%8F%E6%9C%BA%EF%BC%88POE%EF%BC%89CT36L.pdf?v=1703062973) | [Purchase](https://www.firefly.store/products/ct36b-ai-smart-camera) | [Downloads](https://community.t-firefly.com/en/doc/download/238)
 
 The smart camera developed using the **RV1106G2** chip is based on ARM Cortex-A7, clocked at 1.2GHz, equipped with 0.5Tops NPU computing power, and supports mainstream deep learning frameworks. High-performance 5-megapixel ISP supports HDR, WDR multi-level noise reduction and other image enhancement and correction algorithms. Equipped with sc3336 3-megapixel HD camera, supporting 100M Ethernet and POE power supply.
 

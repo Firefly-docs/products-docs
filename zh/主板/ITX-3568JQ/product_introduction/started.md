@@ -1,15 +1,15 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/iCore-3568Q%E5%9B%9B%E6%A0%B8%E5%B7%A5%E4%B8%9A%E6%A0%B8%E5%BF%83%E6%9D%BF%20-%20%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [下载资料](https://community.t-firefly.com/doc/download/163)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/iCore-3568Q%E5%9B%9B%E6%A0%B8%E5%B7%A5%E4%B8%9A%E6%A0%B8%E5%BF%83%E6%9D%BF%20-%20%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | <span style="color:#999999;">购买链接</span> | [下载资料](https://community.t-firefly.com/doc/download/163)
 
-[iCore-3568JQ]()板载 RK3568J 四核 64 位工业级处理器，支持 8GB 大内存；支持 WiFi6，5G/4G 等高速无线网络通讯；采用了 BTB 接口，传输能力更强；拥有工业级的稳定性，在 -40°C 至 85°C 工作温度下可长时间稳定运行；提供底板参考设计资料，用户可自主深度化定制
+iCore-3568JQ板载 RK3568J 四核 64 位工业级处理器，支持 8GB 大内存；支持 WiFi6，5G/4G 等高速无线网络通讯；采用了 BTB 接口，传输能力更强；拥有工业级的稳定性，在 -40°C 至 85°C 工作温度下可长时间稳定运行；提供底板参考设计资料，用户可自主深度化定制
 
 <center>
 
 <img alt="" src="../../../../rk356x_img/iCore-3568JQ/iCore-3568JQ.jpg" width="480">
 </center>
 
-[ITX-3568Q]()开发板由核心板 iCore-3568JQ 加底板组成，标准 ITX 主板尺寸，标准的接口规范，可适配通用的 ITX 电脑机箱。提供丰富的拓展接口，让用户在创造时能有更大的想象空间
+ITX-3568Q开发板由核心板 iCore-3568JQ 加底板组成，标准 ITX 主板尺寸，标准的接口规范，可适配通用的 ITX 电脑机箱。提供丰富的拓展接口，让用户在创造时能有更大的想象空间
 
 <center>
 

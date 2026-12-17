@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/Spec/Suite/Intelligent-IoT-Development-Kit_Specification_CN.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=125) | [下载资料](https://community.t-firefly.com/doc/download/59)
+[规格书](https://download.t-firefly.com/Spec/Suite/Intelligent-IoT-Development-Kit_Specification_CN.pdf) | [购买链接](https://www.firefly.store/products) | [下载资料](https://community.t-firefly.com/doc/download/59)
 
 
 ## 简介
@@ -17,18 +17,18 @@
 * [Qt开发](../../../../zh/核心板/Core-3308Y/qt_development.md)
 * [ROC-RK3308B-CC Qt固件下载](https://community.t-firefly.com/doc/download/97)
 * [ROC-RK3308B-CC-PLUS Qt固件下载](https://community.t-firefly.com/doc/download/97)
-* [智能IoT套件购买链接](https://store.t-firefly.com/goods.php?id=125)
+* 智能IoT套件购买链接
 
 ### 语音开发
 微型IoT主板搭配语音模组进行语音系统和服务开发，关于智能语音识别开发，客户如需深入的业务定制合作，可与我司或者对应的语音公司进行商务沟通
 * [语音模组连接](../../../../zh/核心板/Core-3308Y/module_speech.md)
 * [录放音使用](../../../../zh/核心板/Core-3308Y/faq.md)
-* [语音模组购买链接](https://store.t-firefly.com/goods.php?id=132)
+* 语音模组购买链接
 
 ### 智能网关开发
 微型IoT主板搭配4G模组EC20进行智能网关开发，IoT主板USB接口连接带有USB转接板的EC20模块后可通过命令获取网络，而网络又可通过以太网口共享给连接设备
 * [EC20模组连接](../../../../zh/核心板/Core-3308Y/module_wireless.md)
-* [EC20模组购买链接](https://store.t-firefly.com/goods.php?id=49)
+* EC20模组购买链接
 
 ## 资源
 * [SDK下载](https://community.t-firefly.com/doc/download/97)

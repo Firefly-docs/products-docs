@@ -1,9 +1,9 @@
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3588SG_Octa%20Core%208K%20AI%20Core%20Board_Specification.pdf?v=1704419444) | [Downloads](https://community.t-firefly.com/en/doc/download/201)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3588SG_Octa%20Core%208K%20AI%20Core%20Board_Specification.pdf?v=1704419444) | [Purchase](https://www.firefly.store/products/core-3588sg-8k-ai-core-board) | [Downloads](https://community.t-firefly.com/en/doc/download/201)
 
 # Introduction
 
 Based on Rockchip new generation of flagship AIOT chip -- RK3588S, the
-[Core-3588SJD4](https://item.taobao.com/item.htm?id=676534397877) features an 8nm LP process and an 8-core (Cortex-A76x4+
+Core-3588SJD4 features an 8nm LP process and an 8-core (Cortex-A76x4+
 Cortex-A55x4) 64-bit CPU with up to 2.4 GHz.
 
 Integrated ARM Mali-G610MP4 quad-core GPU, built-in AI accelerator NPU,

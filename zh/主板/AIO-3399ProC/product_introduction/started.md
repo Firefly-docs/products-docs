@@ -1,5 +1,5 @@
 # 简介
-[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3399ProC-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf?v=1574499919) | [购买链接](http://store.t-firefly.com/goods.php?id=120) | [下载资料](https://community.t-firefly.com/doc/download/76)
+[规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3399ProC-%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf?v=1574499919) | [购买链接](https://www.firefly.store/products/aio-3399proc-six-core-high-performance-ai-main-board) | [下载资料](https://community.t-firefly.com/doc/download/76)
 
 
 AIO-3399ProC 基于 Rockchip RK3399Pro 处理器，内置 NPU，并提供丰富的 AI 接口，适合人工智能应用开发。

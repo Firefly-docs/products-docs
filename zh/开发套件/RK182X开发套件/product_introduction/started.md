@@ -11,7 +11,7 @@
 
 ## 接口描述
 
-这里是双 260P 模组版，如果要看双 M.2 模组版，请前往 [AIBOX PRO KIT](../../AIBOX-PRO-KIT/product-introduction/started)。
+这里是双 260P 模组版，如果要看双 M.2 模组版，请前往 AIBOX PRO KIT。
 
 
 

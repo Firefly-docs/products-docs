@@ -1,6 +1,6 @@
 # 简介
 
-[规格书](https://download.t-firefly.com/Spec/Computers/EC-R3308CC_Specification_CN.pdf) | [购买链接](https://store.t-firefly.com/goods.php?id=147) | [下载资料](https://community.t-firefly.com/doc/download/87)
+[规格书](https://download.t-firefly.com/Spec/Computers/EC-R3308CC_Specification_CN.pdf) | [购买链接](https://www.t-firefly.com/products/ec-r3308cc-industrial-pc) | [下载资料](https://community.t-firefly.com/doc/download/87)
 
 
 EC-R3308CC 采用 Rockchip 专用 IoT 处理器 RK3308B，基于 ARM 四核 64 位 Cortex-A35 内核，主频 1.3GHz，可快速应用于 IoT 智能物联网、工业控制、智能机器人等领域。美观大气的铝合金外壳让产品更加的完美和简洁，一体化的整体设计极大地缩短客户开发时间周期，是低门槛高成效的开发产品利器。
@@ -13,7 +13,7 @@ EC-R3308CC 采用 Rockchip 专用 IoT 处理器 RK3308B，基于 ARM 四核 64 �
 
 **EC-R3308CC** 提供了丰富的接口，主要包括：
 
-整机对外接口清单待补充，具体以实际产品为准；调试串口的使用请参阅[《硬件功能使用》](../hardware_usage/hardware_usage.md)。
+整机对外接口清单待补充，具体以实际产品为准；调试串口的使用请参阅《硬件功能使用》。
 
 整机接口如下图：
 

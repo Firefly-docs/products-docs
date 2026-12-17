@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](（同中文版）) | [Purchase](https://www.t-firefly.com/products/station-m3-mini-pc) | [Downloads](https://community.t-firefly.com/en/doc/download/214)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%B0%8F%E5%9E%8B%E4%B8%BB%E6%9C%BA/Station%20M3_Mini%20AI%20PC_Specification.pdf?v=1703579445) | [Purchase](https://www.t-firefly.com/products/station-m3-mini-pc) | [Downloads](https://community.t-firefly.com/en/doc/download/214)
 
 
 Based on Rockchip new generation of flagship AIOT chip -- RK3588S, the Station-M3 features an 8nm LP process and an 8-core (Cortex-A76x4+Cortex-A55x4) 64-bit CPU with up to 2.4 GHz.Integrated ARM Mali-G610MP4 quad-core GPU, built-in AI accelerator NPU,can provide 6Tops computing power, support the mains, support up to 32 GB of memory, support 8K video codec and multiple formats of video input and output, support multiple operating systems can be applied to ARM PC, edge computing,cloud server, intelligent NVR and other fields.

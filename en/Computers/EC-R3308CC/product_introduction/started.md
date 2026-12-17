@@ -13,7 +13,7 @@ The EC-R3308CC adopts the Rockchip dedicated IoT processor RK3308B, based on the
 
 **EC-R3308CC** provides rich interfaces, mainly including:
 
-The list of external interfaces of the complete machine is to be supplemented, subject to the actual product. For the usage of the debug serial port, please refer to [Hardware Function Usage](../hardware_usage/hardware_usage.md).
+The list of external interfaces of the complete machine is to be supplemented, subject to the actual product. For the usage of the debug serial port, please refer to Hardware Function Usage.
 
 The host interfaces are shown below:
 

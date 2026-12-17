@@ -1,4 +1,4 @@
-[Specification](https://download.t-firefly.com/Spec/Mainboards/Firefly%20R3572A_Specification_EN.pdf)
+[Specification](https://download.t-firefly.com/Spec/Mainboards/Firefly%20R3572A_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/firefly-r3572a) | [Downloads](https://community.t-firefly.com/en/doc/download/427)
 
 # Introduction
 

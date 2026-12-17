@@ -1,4 +1,4 @@
-[规格书](https://download.t-firefly.com/Spec/Mainboards/Firefly%20R3572A_Specification_CN.pdf)
+[规格书](https://download.t-firefly.com/Spec/Mainboards/Firefly%20R3572A_Specification_CN.pdf) | [购买链接](https://item.taobao.com/item.htm?abbucket=0&id=1098665466015) | [下载资料](https://community.t-firefly.com/doc/download/427)
 
 # 简介
 

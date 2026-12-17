@@ -5,7 +5,7 @@
 The core boards of the **3588Q** include **iCore-3588Q**, **iCore-3588MQ** and **iCore-3588JQ**. The **MB-Q-RK3588** can support these three different core boards.
 
 Based on Rockchip new generation of flagship AIOT chip -- RK3588, the
-[iCore-3588Q](https://www.firefly.store/products/icore-3588q-8k-ai-core-board) features an 8nm LP process and an 8-core (Cortex-A76x4+
+iCore-3588Q features an 8nm LP process and an 8-core (Cortex-A76x4+
 Cortex-A55x4) 64-bit CPU with up to 2.4 GHz.
 
 Integrated ARM Mali-G610 MP4 quad-core GPU, built-in AI accelerator NPU,
@@ -22,7 +22,7 @@ intelligent NVR and other fields.
 <img alt="" src="../../../../rk3588_img/iCore-3588Q/iCore-3588Q-front.png" width="480">
 </center>
 
-The [AIO-3588Q](https://www.firefly.store/products/aio-3588q-8k-ai-mainboard) development board consists of the core board **iCore-3588Q** + **MB-Q-RK3588**. AIO-3588Q
+The AIO-3588Q development board consists of the core board **iCore-3588Q** + **MB-Q-RK3588**. AIO-3588Q
 has rich interfaces such as RGMII, SATA3.0, CAN, PCIE3.0, USB3.0, I2C,
 SPI, UART, GPIO, MIPI-DSI, and MIPI-CSI, provide multiple power supply
 modes. It can be directly applied to various intelligent products to

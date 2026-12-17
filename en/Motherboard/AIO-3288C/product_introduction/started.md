@@ -1,6 +1,6 @@
 # Introduction
 
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288C_Specifications.pdf) | [Purchase](https://www.firefly.store/products) | [Downloads](https://community.t-firefly.com/en/doc/download/51)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/AIO-3288C_Specifications.pdf) | [Purchase](https://www.t-firefly.com/products/aio-3288c-quad-core-high-performance-board) | [Downloads](https://community.t-firefly.com/en/doc/download/51)
 
 The AIO-3288C adopts the Rockchip RK3288 quad-core Cortex-A17 processor with a frequency up to 1.8GHz and integrates a quad-core Mali-T764 GPU. The board integrates CPU, memory, storage and power management, and provides dual LVDS, eDP, HDMI and VGA display interfaces with dual-screen same/different display. The onboard Mini-PCIE connector and SIM socket allow 3G/4G cellular modules, and onboard RS232 and RS485 serial ports are provided with an industrial host enclosure, suitable for integrated all-in-one applications.
 
