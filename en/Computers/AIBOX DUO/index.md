@@ -6,3 +6,5 @@
 - [Development Guide](software_development/index.md)
 # AI
 - [AI](ai/index.md)
+# Accessories & Modules
+- [Compute Modules](module_compute.md)

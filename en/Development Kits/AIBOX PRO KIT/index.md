@@ -8,3 +8,4 @@
 - [AI](ai/index.md)
 # Accessories & Modules
 - [Communication Module](module_wireless.md)
+- [Compute Modules](module_compute.md)

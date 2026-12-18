@@ -6,4 +6,4 @@
 - [显示屏模组](display.md)
 - [蜂窝模组](cellular.md)
 - [无线模组](wifi.md)
-- [电源适配器](power_adapter.md)
+- [算力模组](compute_module.md)

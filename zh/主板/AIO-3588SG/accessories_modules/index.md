@@ -6,3 +6,4 @@
 - [显示屏模组](display.md)
 - [蜂窝模组](cellular.md)
 - [无线模组](wifi.md)
+- [算力模组](compute_module.md)

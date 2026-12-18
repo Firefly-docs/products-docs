@@ -6,3 +6,5 @@
 - [开发指南](software_development/index.md)
 # AI
 - [AI](ai/index.md)
+# 配件与模组
+- [算力模组](module_compute.md)

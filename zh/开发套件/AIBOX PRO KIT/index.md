@@ -8,3 +8,4 @@
 - [AI](ai/index.md)
 # 配件与模组
 - [通信模组](module_wireless.md)
+- [算力模组](module_compute.md)

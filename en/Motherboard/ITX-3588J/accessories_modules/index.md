@@ -6,4 +6,4 @@ The following lists the accessories and modules supported by this product by cat
 - [Display Modules](display.md)
 - [Cellular Modules](cellular.md)
 - [Wireless Modules](wifi.md)
-- [Power Adapter](power_adapter.md)
+- [Compute Modules](compute_module.md)
