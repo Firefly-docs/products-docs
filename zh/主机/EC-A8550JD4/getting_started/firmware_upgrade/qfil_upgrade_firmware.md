@@ -4,7 +4,7 @@
 
 ### 前言
 
-本文介绍了如何将固件，通过 Type-A 转 C USB 数据线 烧录到 EC-A8550JD4 开发板的存储器中。
+本文介绍了如何将固件，通过 Type-A 转 C USB 数据线 烧录到 AIO-8550JD4 开发板的存储器中。
 
 ### 准备工具
 * AIO-8550JD4 开发板
@@ -12,7 +12,7 @@
 * 良好的 Type-A 转 C USB 数据线
 
 ### 准备固件
-固件可以通过编译 SDK 获得，也可以通过[资源下载](https://community.t-firefly.com/doc/download/374)处下载公版固件（完整固件）。
+固件可以通过编译 SDK 获得，也可以通过[资源下载](https://community.t-firefly.com/doc/download/371)处下载公版固件（完整固件）。
 
 * 完整固件
 
@@ -46,9 +46,21 @@
 
 ### 硬件方式
 
-EC-A8550JD4 整机进入 EDL 模式的硬件操作方式待补充。
+1. 首先确认设备完全断开电源。
+2. 确保拨码开关处于 "1" 的位置。
+3. 使用 Type-A 转 C USB 数据线 连接设备的 TypeC 口和电脑。
+4. 按下下载按钮，保持住。
+5. 插入电源。
+6. 2 秒后松开下载按钮。
 
-在设备可正常运行的情况下，推荐使用软件方式：使用 Type-A 转 C USB 数据线 连接好设备的烧录口和电脑，然后在设备终端或调试串口上运行 `sudo systemctl reboot edl` 进入 EDL 升级模式。
+<center>
+
+<img alt="" src="../../../../../qcom_img/AIO-8550JD4/typec_dip_switch_zh.jpg" width="700">
+</center>
+<center>
+
+<img alt="" src="../../../../../qcom_img/AIO-8550JD4/edl_key.jpg" width="700">
+</center>
 
 ### 软件方式
 
@@ -60,7 +72,7 @@ sudo systemctl reboot edl
 
 <center>
 
-<img alt="" src="../../../../../qcom_img/EC-A8550JD4/download_port.jpg" width="700">
+<img alt="" src="../../../../../qcom_img/AIO-8550JD4/download_port.jpg" width="700">
 </center>
 
 ### 确认是否成功

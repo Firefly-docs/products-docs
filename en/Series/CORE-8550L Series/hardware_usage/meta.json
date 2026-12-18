@@ -1,0 +1,9 @@
+{
+  "title": "Hardware Usage",
+  "pages": [
+    "debug.md",
+    "usage_uart.md",
+    "usage_can.md",
+    "usage_4g.md"
+  ]
+}

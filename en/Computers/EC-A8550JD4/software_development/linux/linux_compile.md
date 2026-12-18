@@ -1,10 +1,10 @@
 # Linux Application Compile
 
-This tutorial introduces how to compile programs for EC-A8550JD4.
+This tutorial introduces how to compile programs for AIO-8550JD4.
 
 ## Local Compile [step]
 
-EC-A8550JD4 runs Ubuntu system, so you can use apt to install tools on device for software development:
+AIO-8550JD4 runs Ubuntu system, so you can use apt to install tools on device for software development:
 ```bash
 sudo apt update
 sudo apt install build-essential

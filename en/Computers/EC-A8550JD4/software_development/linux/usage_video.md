@@ -1,6 +1,6 @@
 # Video Development
 
-EC-A8550JD4 default video framework is Gstreamer.
+AIO-8550JD4 default video framework is Gstreamer.
 
 ## Available Gst Plugins [step]
 

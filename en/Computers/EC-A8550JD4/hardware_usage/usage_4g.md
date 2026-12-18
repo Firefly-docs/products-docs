@@ -1,10 +1,10 @@
 # SIM Card
 
-The SIM card slot of the EC-A8550JD4 is used together with a 4G module to provide mobile network connectivity, and the 4G module is installed through the Mini PCIe interface. **The 4G module is optional**, and the SIM card function is available only after the module has been installed inside the chassis. The SIM card insertion direction is shown in the figure below. Please power off the device before inserting or removing the SIM card.
+The SIM card slot of the AIO-8550JD4 is used together with a 4G module to provide mobile network connectivity, and the 4G module is installed through the Mini PCIe interface. **The 4G module is optional**, and the SIM card function is available only after the module has been installed inside the chassis. The SIM card insertion direction is shown in the figure below. Please power off the device before inserting or removing the SIM card.
 
 <center>
 
-<img alt="" src="../../../../qcom_img/EC-A8550JD4/sim_insert_direction.png" width="400">
+<img alt="" src="../../../../qcom_img/AIO-8550JD4/sim_insert_direction.png" width="400">
 </center>
 
 ## Network verification [step]

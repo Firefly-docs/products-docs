@@ -1,11 +1,11 @@
 # 音频开发
 
-Firefly-Q6490A 使用了一颗 ES8390 作为声卡。输出通道和输入通道都各有两路。
+AIO-6490JD4 使用了一颗 ES8390 作为声卡。输出通道和输入通道都各有两路。
 
-* INPUT1 <- 耳机口录音
-* INPUT2 <- 拓展排针，用于外接 line in
-* OUTPUT1 -> 拓展排针，用于外接 line out
-* OUTPUT2 -> 耳机口播放
+* INPUT1 <- 拓展排针，用于外接 line in
+* INPUT2 <- 耳机口录音
+* OUTPUT1 -> 耳机口播放
+* OUTPUT2 -> 拓展排针，用于外接 line out
 
 系统使用的声音服务为 ALSA + Pipewire
 
@@ -24,8 +24,8 @@ pw-play test.mp3
 ## 录音 [step]
 ```bash
 # 切换输入通道为通道 1
-amixer -q -D hw:QCM6490IDP set "PGAL Select" "Line 1P"
-amixer -q -D hw:QCM6490IDP set "PGAR Select" "Line 1N"
+amixer -q -D hw:QCM6490IDP set "PGAL Select" "Line 2P"
+amixer -q -D hw:QCM6490IDP set "PGAR Select" "Line 2N"
 
 # 设置录音增益，取值范围是 0~255
 amixer -q -D hw:QCM6490IDP set ADCL 200

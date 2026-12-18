@@ -29,7 +29,7 @@ Firefly 提供 4G/5G 蜂窝通信模组，满足移动网络接入需求：4G �
 <tr><th>板型</th><th>EC200T</th><th><a href="../../../accessories/EC20/started">EC20</a></th><th>EC25</th><th><a href="../../../accessories/EG25/started">EG25</a></th><th><a href="../../../accessories/RM500Q-GL-5G/started">RM500Q-GL</a></th><th>RM500U</th><th>RM520N-GL</th><th>RG200U-CN</th></tr>
 </thead>
 <tbody>
-<tr><td>AIO-6490JD4</td><td>√</td><td>√</td><td>√</td><td>√</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ AIO-6490JD4</strong></td><td><strong>√</strong></td><td><strong>√</strong></td><td><strong>√</strong></td><td><strong>√</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td><td><strong>—</strong></td></tr>
 </tbody>
 </table>
 

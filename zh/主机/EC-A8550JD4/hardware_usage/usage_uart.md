@@ -1,10 +1,10 @@
 # UART 使用
 
-EC-A8550JD4 提供 1 个 RS232 接口和 1 个 RS485 接口，接口采用凤凰端子座，接口位置如下图所示：
+AIO-8550JD4 提供 1 个 RS232 接口和 1 个 RS485 接口，接口采用凤凰端子座，接口位置如下图所示：
 
 <center>
 
-<img alt="" src="../../../../qcom_img/EC-A8550JD4/usage_uart_interface.jpg" width="900">
+<img alt="" src="../../../../qcom_img/AIO-8550JD4/usage_uart_interface.jpg" width="900">
 </center>
 
 各硬件接口对应的软件节点（节点名以实际系统为准）：

@@ -4,13 +4,13 @@ Debug serial port is very useful during debugging and troubleshooting, especiall
 
 ## Connection [step]
 
-EC-A8550JD4 provides two types of debug console.
+AIO-8550JD4 provides two types of debug console.
 
 1. 3pin ttl slot
 
    <center>
 
-   <img alt="" src="../../../../qcom_img/EC-A8550JD4/debug_console.jpg" width="800">
+   <img alt="" src="../../../../qcom_img/AIO-8550JD4/debug_console.jpg" width="800">
    </center>
 
    It needs additional usb-to-ttl module, please refer to [Serial Module](usb_to_ttl.md)
@@ -19,14 +19,14 @@ EC-A8550JD4 provides two types of debug console.
 
    <center>
 
-   <img alt="" src="../../../../qcom_img/EC-A8550JD4/download_port.jpg" width="700">
+   <img alt="" src="../../../../qcom_img/AIO-8550JD4/download_port.jpg" width="700">
    </center>
 
    This Type-C port also used as Download port, so you need to set the following dip switch to "ON" to enable Debug function.
 
    <center>
 
-   <img alt="" src="../../../../qcom_img/EC-A8550JD4/typec_dip_switch_en.jpg" width="700">
+   <img alt="" src="../../../../qcom_img/AIO-8550JD4/typec_dip_switch_en.jpg" width="700">
    </center>
 
    Then use USB cable connect the device with PC.

@@ -1,5 +1,5 @@
 # RTC 使用
-Firefly-Q6490A 搭载有 RTC (Real Time Clock) 芯片。
+AIO-6490JD4 搭载有 RTC (Real Time Clock) 芯片。
 
 RTC 芯片是应用最为广泛的消费类电子产品之一，它为电子系统提供精确的时间基准，RTC 芯片大多采用精度较高的晶体振荡器作为时钟源。
 

@@ -25,7 +25,7 @@ Firefly 提供以下无线扩展模组，满足 WiFi/蓝牙扩展需求。下表
 <tr><th>板型</th><th><a href="../../../accessories/WXT14R2201/started">WXT14R2201</a></th></tr>
 </thead>
 <tbody>
-<tr><td>AIO-6490JD4</td><td>√</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ AIO-6490JD4</strong></td><td><strong>√</strong></td></tr>
 </tbody>
 </table>
 

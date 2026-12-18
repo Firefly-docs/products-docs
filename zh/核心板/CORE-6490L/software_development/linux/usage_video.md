@@ -1,6 +1,6 @@
 # 视频开发
 
-Firefly-Q6490A 默认的视频框架为 Gstreamer.
+AIO-6490JD4 默认的视频框架为 Gstreamer.
 
 ## 可用 gst 组件 [step]
 

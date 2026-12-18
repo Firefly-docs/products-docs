@@ -7,7 +7,7 @@ Debug 串口在调试和排查问题时非常有用，特别是在图形界面�
 * 3pin ttl 插槽
 
 <center>
-<img alt="" src="../../../../qcom_img/Firefly-Q6490A/debug_console.jpg" width="700">
+<img alt="" src="../../../../qcom_img/AIO-6490JD4/debug_console.jpg" width="700">
 </center>
 
 需要额外的 usb 转串口模块。

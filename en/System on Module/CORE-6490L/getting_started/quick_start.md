@@ -2,16 +2,16 @@
 
 ## Power On [step]
 
-The image below shows the power connector of Firefly-Q6490A. Connect the power adapter to this connector (use the power adapter bundled with the product):
+The image below shows the power connector of AIO-6490JD4. Connect the power adapter to this connector (use the power adapter bundled with the product):
 
-<center><img alt="Firefly-Q6490A power connector" src="../../../../common_img/quick_start/dc_12v_bare_board.png" width="202"></center>
+<center><img alt="AIO-6490JD4 power connector" src="../../../../common_img/quick_start/dc_12v_bare_board.png" width="202"></center>
 
 <Callout title="Cannot power on?" type="warn">If the device has an auto_pwr DIP switch, it must be set to the ON side to power on. If the device fails to power on, check this switch first. The switch position in the image below is correct:</Callout>
 
 <center><img alt="Correct auto_pwr DIP switch position" src="../../../../common_img/quick_start/auto_pwr.png" width="1018"></center>
 
 
-Firefly-Q6490A boots up as soon as it is connected to power. During boot, the following logo is displayed:
+AIO-6490JD4 boots up as soon as it is connected to power. During boot, the following logo is displayed:
 
 <Callout title="Note" type="info">NVIDIA-based products show the NVIDIA logo; some platforms may have no boot logo — refer to your actual device.</Callout>
 

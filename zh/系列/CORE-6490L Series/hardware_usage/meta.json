@@ -1,0 +1,9 @@
+{
+  "title": "硬件功能使用",
+  "pages": [
+    "debug.md",
+    "usage_camera.md",
+    "usage_watchdog.md",
+    "usage_rtc.md"
+  ]
+}

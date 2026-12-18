@@ -1,10 +1,10 @@
 # UART Usage
 
-The EC-A8550JD4 provides 1 RS232 interface and 1 RS485 interface, both on Phoenix terminal connectors. The interface locations are shown in the figure below:
+The AIO-8550JD4 provides 1 RS232 interface and 1 RS485 interface, both on Phoenix terminal connectors. The interface locations are shown in the figure below:
 
 <center>
 
-<img alt="" src="../../../../qcom_img/EC-A8550JD4/usage_uart_interface.jpg" width="900">
+<img alt="" src="../../../../qcom_img/AIO-8550JD4/usage_uart_interface.jpg" width="900">
 </center>
 
 The software nodes corresponding to each hardware interface (the node names are subject to the actual system):

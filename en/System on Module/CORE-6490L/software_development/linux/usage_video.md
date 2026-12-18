@@ -1,6 +1,6 @@
 # Video Development
 
-The default video framework of Firefly-Q6490A is Gstreamer.
+The default video framework of AIO-6490JD4 is Gstreamer.
 
 ## Available gst plugins [step]
 

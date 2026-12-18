@@ -6,7 +6,7 @@ Watchdog is actually a timer that will start counting once the board is powered 
 
 If watchdog is not fed in time or there is any timeouts,  system or application being trapped in a cycle or being stuck occur. At this time, watchdog will send a signal to reset the SOC in order to pull the system or application out of the current situation.
 
-Firefly-Q6490A development board includes a watchdog. This section will show you how to manage it.
+AIO-6490JD4 development board includes a watchdog. This section will show you how to manage it.
 
 ## Usage [step]
 

@@ -1,10 +1,10 @@
 # CAN Usage
 
-The EC-A8550JD4 provides 1 CAN interface. The interface locations are shown in the figure below. When wiring, connect CAN_H to CAN_H and CAN_L to CAN_L.
+The AIO-8550JD4 provides 1 CAN interface. The interface locations are shown in the figure below. When wiring, connect CAN_H to CAN_H and CAN_L to CAN_L.
 
 <center>
 
-<img alt="" src="../../../../qcom_img/EC-A8550JD4/usage_can_interface.jpg" width="900">
+<img alt="" src="../../../../qcom_img/AIO-8550JD4/usage_can_interface.jpg" width="900">
 </center>
 
 The CAN device is recognized as `can0` in the system (the device node is subject to the actual system). The communication test commands are as follows:

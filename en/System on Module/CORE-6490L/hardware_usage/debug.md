@@ -7,7 +7,7 @@ Debug serial port is very useful during debugging and troubleshooting, especiall
 * 3pin TTL socket
 
 <center>
-<img alt="" src="../../../../qcom_img/Firefly-Q6490A/debug_console.jpg" width="700">
+<img alt="" src="../../../../qcom_img/AIO-6490JD4/debug_console.jpg" width="700">
 </center>
 
 It needs an additional USB to TTL serial module.

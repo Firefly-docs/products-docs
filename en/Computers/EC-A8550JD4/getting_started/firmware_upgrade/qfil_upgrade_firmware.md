@@ -13,7 +13,7 @@ This tutorial introduces how to download firmware to device through Type-A to Ty
 
 ### Get Firmware
 
-You can build firmware from SDK, or download from [Resources Download](https://community.t-firefly.com/en/doc/download/374) (complete firmware).
+You can build firmware from SDK, or download from [Resources Download](https://community.t-firefly.com/en/doc/download/371) (complete firmware).
 
 * Complete firmware
 
@@ -47,9 +47,21 @@ You can build firmware from SDK, or download from [Resources Download](https://c
 
 ### Hardware Way
 
-The hardware operation method for the EC-A8550JD4 to enter EDL mode is to be supplemented.
+1. The device should disconnect all power supply.
+2. Make sure the dip switch is set to "1"
+3. Use Type-A to Tyep-C USB cable to connected device's download port with PC.
+4. Press download button and hold.
+5. Insert the DC power supply.
+6. After 2 sec, release the download button.
 
-While the device is running normally, it is recommended to use the software way: connect the download port of the device with the PC through the Type-A to Tyep-C USB cable, then run `sudo systemctl reboot edl` on the device terminal or debug console to enter EDL mode.
+<center>
+
+<img alt="" src="../../../../../qcom_img/AIO-8550JD4/typec_dip_switch_en.jpg" width="700">
+</center>
+<center>
+
+<img alt="" src="../../../../../qcom_img/AIO-8550JD4/edl_key.jpg" width="700">
+</center>
 
 ### Software Way
 
@@ -61,7 +73,7 @@ sudo systemctl reboot edl
 
 <center>
 
-<img alt="" src="../../../../../qcom_img/EC-A8550JD4/download_port.jpg" width="700">
+<img alt="" src="../../../../../qcom_img/AIO-8550JD4/download_port.jpg" width="700">
 </center>
 
 ### Check EDL

@@ -1,11 +1,11 @@
 # Audio Development
 
-Firefly-Q6490A uses an ES8390 as the sound card. Both the output channels and the input channels have two routes.
+AIO-6490JD4 uses an ES8390 as the sound card. Both the output channels and the input channels have two routes.
 
-* INPUT1 <- Headphone jack recording
-* INPUT2 <- Expansion Pin Header, for external line in
-* OUTPUT1 -> Expansion Pin Header, for external line out
-* OUTPUT2 -> Headphone jack playback
+* INPUT1 <- Expansion Pin Header, for external line in
+* INPUT2 <- Headphone jack recording
+* OUTPUT1 -> Headphone jack playback
+* OUTPUT2 -> Expansion Pin Header, for external line out
 
 The sound service used by the system is ALSA + Pipewire
 

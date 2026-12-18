@@ -4,13 +4,13 @@ Debug 串口在调试和排查问题时非常有用，特别是在图形界面�
 
 ## 连接 [step]
 
-EC-A8550JD4 的调试串口提供两种接口
+AIO-8550JD4 的调试串口提供两种接口
 
 1. 3pin ttl 插槽
 
    <center>
 
-   <img alt="" src="../../../../qcom_img/EC-A8550JD4/debug_console.jpg" width="800">
+   <img alt="" src="../../../../qcom_img/AIO-8550JD4/debug_console.jpg" width="800">
    </center>
 
    需要额外的 usb 转串口模块，详情请查看 [串口模块](usb_to_ttl.md)
@@ -19,14 +19,14 @@ EC-A8550JD4 的调试串口提供两种接口
 
    <center>
 
-   <img alt="" src="../../../../qcom_img/EC-A8550JD4/download_port.jpg" width="700">
+   <img alt="" src="../../../../qcom_img/AIO-8550JD4/download_port.jpg" width="700">
    </center>
 
    由于这个 Typec-C 接口同时还作为下载口，所以需要先将如下拨码开关切换到 ON 才能开启 debug 串口功能。
 
    <center>
 
-   <img alt="" src="../../../../qcom_img/EC-A8550JD4/typec_dip_switch_zh.jpg" width="700">
+   <img alt="" src="../../../../qcom_img/AIO-8550JD4/typec_dip_switch_zh.jpg" width="700">
    </center>
 
    然后使用 USB 线连接设备上的 Console 口和电脑：

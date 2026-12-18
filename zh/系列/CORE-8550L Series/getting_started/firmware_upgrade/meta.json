@@ -1,0 +1,8 @@
+{
+  "title": "固件升级",
+  "pages": [
+    "qfil_upgrade_firmware.md",
+    "partition_upgrade.md",
+    "upgrade_faq.md"
+  ]
+}

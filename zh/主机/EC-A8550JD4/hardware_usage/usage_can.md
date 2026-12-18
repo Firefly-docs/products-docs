@@ -1,10 +1,10 @@
 # CAN 使用
 
-EC-A8550JD4 提供 1 路 CAN 接口，接口位置如下图所示。接线时 CAN_H 接 CAN_H，CAN_L 接 CAN_L。
+AIO-8550JD4 提供 1 路 CAN 接口，接口位置如下图所示。接线时 CAN_H 接 CAN_H，CAN_L 接 CAN_L。
 
 <center>
 
-<img alt="" src="../../../../qcom_img/EC-A8550JD4/usage_can_interface.jpg" width="900">
+<img alt="" src="../../../../qcom_img/AIO-8550JD4/usage_can_interface.jpg" width="900">
 </center>
 
 CAN 设备在系统中识别为 `can0`（设备节点以实际系统为准），通信测试命令如下：

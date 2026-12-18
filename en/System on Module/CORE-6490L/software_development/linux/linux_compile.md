@@ -1,10 +1,10 @@
 # Linux Application Compile
 
-This tutorial introduces how to compile programs for Firefly-Q6490A.
+This tutorial introduces how to compile programs for AIO-6490JD4.
 
 ## Local Compile [step]
 
-Firefly-Q6490A runs Ubuntu system, so you can use apt to install tools on device for software development:
+AIO-6490JD4 runs Ubuntu system, so you can use apt to install tools on device for software development:
 ```bash
 sudo apt update
 sudo apt install build-essential

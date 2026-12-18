@@ -4,15 +4,15 @@
 
 ### 前言
 
-本文介绍了如何将固件，通过 Type-A 转 C USB 数据线 烧录到 Firefly-Q6490A 开发板的存储器中。
+本文介绍了如何将固件，通过 Type-A 转 C USB 数据线 烧录到 AIO-6490JD4 开发板的存储器中。
 
 ### 准备工具
-* Firefly-Q6490A 开发板
+* AIO-6490JD4 开发板
 * 处理器架构为 X86_64 的 windows 电脑
 * 良好的 Type-A 转 C USB 数据线
 
 ### 准备固件
-固件可以通过编译 SDK 获得，也可以通过[资源下载](https://community.t-firefly.com/doc/download/426)处下载公版固件（完整固件）。
+固件可以通过编译 SDK 获得，也可以通过[资源下载](https://community.t-firefly.com/doc/download/432)处下载公版固件（完整固件）。
 
 * 完整固件
 
@@ -25,20 +25,20 @@
 ### 安装烧写工具
 * 安装 USB 驱动
 
-  前往 [USB 驱动](https://community.t-firefly.com/doc/download/426) 下载驱动。  
+  前往 [USB 驱动](https://community.t-firefly.com/doc/download/432) 下载驱动。  
   有两份驱动，先安装高通 usb 驱动： Qualcomm USB Driver，双击 exe 文件运行，接受用户协议一直点 next 即可，最后点 finish 安装完成。  
   再安装 Google USB 驱动，解压 usb_driver_r13-windows，右键里面的 android_winusb.inf，点击安装，一直点确认即可。
 
 * 安装 QTSP
 
-  前往 [QTSP 工具](https://community.t-firefly.com/doc/download/426) 下载工具。  
+  前往 [QTSP 工具](https://community.t-firefly.com/doc/download/432) 下载工具。  
   解压后，双击 QPST.2.7.496.1.exe 开始安装。接受用户协议一直点 next 即可，最后点 install 安装，点 finish 安装完成。  
   安装完成后，我们要用到的工具位于 C:\Program Files (x86)\Qualcomm\QPST\bin\QFIL.exe  
   双击 QFIL.exe 打开工具。
 
 * 安装 Android SDK Platform-Tools
 
-  前往 [Platform Tools](https://community.t-firefly.com/doc/download/426) 下载工具。  
+  前往 [Platform Tools](https://community.t-firefly.com/doc/download/432) 下载工具。  
   下载后解压即可，内含 adb.exe 和 fastboot.exe
 
 
@@ -47,15 +47,20 @@
 ### 硬件方式
 
 1. 首先确认设备完全断开电源。
-2. 使用 Type-A 转 C USB 数据线 连接设备的 Download 口和电脑。
-3. 使用针或其他细小物品伸入耳机孔，按住里面的烧录按钮。
-4. 接入电源。
-5. 2 秒后松开烧录按钮。
+2. 确保拨码开关处于 "1" 的位置。
+3. 使用 Type-A 转 C USB 数据线 连接设备的 TypeC 口和电脑。
+4. 按下下载按钮，保持住。
+5. 插入电源。
+6. 2 秒后松开下载按钮。
 
 <center>
-<img alt="" src="../../../../../qcom_img/Firefly-Q6490A/edl_key.jpg" width="700">
-</center>
 
+<img alt="" src="../../../../../qcom_img/AIO-6490JD4/typec_dip_switch_zh.jpg" width="700">
+</center>
+<center>
+
+<img alt="" src="../../../../../qcom_img/AIO-6490JD4/edl_key.jpg" width="700">
+</center>
 
 ### 软件方式
 
@@ -67,7 +72,7 @@ sudo systemctl reboot edl
 
 <center>
 
-<img alt="" src="../../../../../qcom_img/Firefly-Q6490A/download_port.jpg" width="700">
+<img alt="" src="../../../../../qcom_img/AIO-6490JD4/download_port.jpg" width="700">
 </center>
 
 ### 确认是否成功

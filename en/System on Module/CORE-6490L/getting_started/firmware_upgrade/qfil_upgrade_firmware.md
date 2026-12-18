@@ -7,13 +7,13 @@
 This tutorial introduces how to download firmware to device through Type-A to C USB cable.
 
 ### Prepare
-* Firefly-Q6490A
+* AIO-6490JD4
 * Windows PC with x86_64 arch cpu.
 * Type-A to C USB cable
 
 ### Get Firmware
 
-You can build firmware from SDK, or download from [Resources Download](https://community.t-firefly.com/en/doc/download/426) (complete firmware).
+You can build firmware from SDK, or download from [Resources Download](https://community.t-firefly.com/en/doc/download/432) (complete firmware).
 
 * Complete firmware
 
@@ -26,20 +26,20 @@ You can build firmware from SDK, or download from [Resources Download](https://c
 ### Install Tools
 * Install USB drivers
 
-  Please download from [USB Driver](https://community.t-firefly.com/en/doc/download/426).  
+  Please download from [USB Driver](https://community.t-firefly.com/en/doc/download/432).  
   There are two drivers. First install Qualcomm USB Driver, double click the exe file to run, accept the EULA and always click "next", finally click "finish".  
   Then install Google USB driver, extract `usb_driver_r13-windows.zip`, right click the `android_winusb.inf` and click "install", always click "confirm".
 
 * Install QTSP
 
-  Please download form [QTSP Tool](https://community.t-firefly.com/en/doc/download/426).  
+  Please download form [QTSP Tool](https://community.t-firefly.com/en/doc/download/432).  
   Extract, then double click `QPST.2.7.496.1.exe`, accept the EULA and always click "next", then click "install", finally click "finish".  
   After installation, the tool we need is C:\Program Files (x86)\Qualcomm\QPST\bin\QFIL.exe  
   Double click QFIL.exe to open it.
 
 * Install Android SDK Platform-Tools
 
-  Download from [Platform Tools](https://community.t-firefly.com/en/doc/download/426).  
+  Download from [Platform Tools](https://community.t-firefly.com/en/doc/download/432).  
   Extract it after download, you will find adb.exe and fastboot.exe
 
 
@@ -47,14 +47,20 @@ You can build firmware from SDK, or download from [Resources Download](https://c
 
 ### Hardware Way
 
-1. First, make sure the device is completely disconnected from the power supply.
-2. Use Type-A to C USB cable to connect the Download port of the device to the PC.
-3. Use a needle or other thin object to insert into the headphone jack, press and hold the download button inside.
-4. Connect the power supply.
-5. Release the download button after 2 seconds.
+1. The device should disconnect all power supply.
+2. Make sure the dip switch is set to "1"
+3. Use Type-A to C USB cable to connected device's download port with PC.
+4. Press download button and hold.
+5. Insert the DC power supply.
+6. After 2 sec, release the download button.
 
 <center>
-<img alt="" src="../../../../../qcom_img/Firefly-Q6490A/edl_key.jpg" width="700">
+
+<img alt="" src="../../../../../qcom_img/AIO-6490JD4/typec_dip_switch_en.jpg" width="700">
+</center>
+<center>
+
+<img alt="" src="../../../../../qcom_img/AIO-6490JD4/edl_key.jpg" width="700">
 </center>
 
 ### Software Way
@@ -67,7 +73,7 @@ sudo systemctl reboot edl
 
 <center>
 
-<img alt="" src="../../../../../qcom_img/Firefly-Q6490A/download_port.jpg" width="700">
+<img alt="" src="../../../../../qcom_img/AIO-6490JD4/download_port.jpg" width="700">
 </center>
 
 ### Check EDL

@@ -25,7 +25,7 @@ In the tables below, the bold row marked with ★ is the row of the current mode
 <tr><th>Board</th><th><a href="../../../accessories/WXT14R2201/started">WXT14R2201</a></th></tr>
 </thead>
 <tbody>
-<tr><td>AIO-6490JD4</td><td>√</td></tr>
+<tr style="background-color:#ffe0cc"><td><strong>★ AIO-6490JD4</strong></td><td><strong>√</strong></td></tr>
 </tbody>
 </table>
 

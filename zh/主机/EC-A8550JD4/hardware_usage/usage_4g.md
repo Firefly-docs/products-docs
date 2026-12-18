@@ -1,10 +1,10 @@
 # SIM 卡
 
-EC-A8550JD4 的 SIM 卡槽用于配合 4G 模块实现移动网络连接，4G 模块通过 Mini PCIe 接口安装。**4G 模块为选配**，需要在整机内部安装 4G 模块后，SIM 卡功能才能正常使用。SIM 卡插入方向如下图所示，插拔前请先断电。
+AIO-8550JD4 的 SIM 卡槽用于配合 4G 模块实现移动网络连接，4G 模块通过 Mini PCIe 接口安装。**4G 模块为选配**，需要在整机内部安装 4G 模块后，SIM 卡功能才能正常使用。SIM 卡插入方向如下图所示，插拔前请先断电。
 
 <center>
 
-<img alt="" src="../../../../qcom_img/EC-A8550JD4/sim_insert_direction.png" width="400">
+<img alt="" src="../../../../qcom_img/AIO-8550JD4/sim_insert_direction.png" width="400">
 </center>
 
 ## 上网验证 [step]

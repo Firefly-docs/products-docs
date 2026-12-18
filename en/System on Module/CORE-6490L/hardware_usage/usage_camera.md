@@ -1,6 +1,6 @@
 # Camera Usage
 
-Firefly-Q6490A supports 2 IMX577 cameras
+AIO-6490JD4 supports 3 IMX577 cameras
 
 ## Preview
 ```bash
@@ -14,6 +14,11 @@ gst-launch-1.0 -e qtiqmmfsrc camera=0 ! \
 
 # Open camera 1
 gst-launch-1.0 -e qtiqmmfsrc camera=1 ! \
+        video/x-raw,format=NV12,width=1280,height=720,framerate=30/1 ! \
+        videoconvert ! waylandsink sync=true &
+
+# Open camera 2
+gst-launch-1.0 -e qtiqmmfsrc camera=2 ! \
         video/x-raw,format=NV12,width=1280,height=720,framerate=30/1 ! \
         videoconvert ! waylandsink sync=true &
 ```

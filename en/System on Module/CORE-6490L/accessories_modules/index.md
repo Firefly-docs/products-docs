@@ -1,6 +1,6 @@
 # Accessories & Modules
 
-The following lists the accessories and modules supported by Firefly-Q6490A. See each category page for compatibility details.
+The following lists the accessories and modules supported by AIO-6490JD4. See each category page for compatibility details.
 
 - [Camera Modules](camera.md)
 - [Display Modules](display.md)

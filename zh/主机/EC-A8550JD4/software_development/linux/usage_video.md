@@ -1,6 +1,6 @@
 # 视频开发
 
-EC-A8550JD4 默认的视频框架为 Gstreamer.
+AIO-8550JD4 默认的视频框架为 Gstreamer.
 
 ## 可用 gst 组件 [step]
 

@@ -1,6 +1,6 @@
 # Audio Development
 
-EC-A8550JD4 has 1 I2S signal for HDMI audio playback and 1 I2S signal for codec audio. (headphone)
+AIO-8550JD4 has 1 I2S signal for HDMI audio playback and 1 I2S signal for codec audio. (headphone)
 
 ## Low-level Playback [step]
 
