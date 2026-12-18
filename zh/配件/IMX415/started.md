@@ -56,12 +56,23 @@ CAM-8MS1M(IMX415) 是一款 MIPI 摄像头模组，采用 8M 动态传感器，�
 
 ## 硬件连接
 
-Firefly的开发板有两种MIPI CSI接口，分别是30pin和24pin接口，连接时需注意区分方向，且只能连接对应Pin口数的CSI接口，`CAM-8MS1M(IMX415)`支持30pin接口，以下是***统一接口示意图***：
+CAM-8MS1M（IMX415）模组端为 30pin，开发板端的 MIPI CSI 接口随板型而异。插拔排线前，请先切断开发板电源。
 
 ### 30pin MIPI CSI接口连接
 <center>
 
 <img alt="" src="../../../modules_img/IMX415/interface_30pin.jpg" width="900">
+</center>
+
+### 40pin 转 30pin MIPI CSI 接口连接
+
+如果开发板使用 40pin MIPI CSI 接口，请选用与该板及 IMX415 模组匹配的 40pin 转 30pin 排线。将 30pin 端接到模组，40pin 端接到开发板的 MIPI CSI 接口。插入前，对照两端连接器确认排线触点朝向；不要只凭针数或排线颜色判断。
+
+<center>
+
+<img alt="左侧为 IMX415 模组及其 30pin 接口，右侧为开发板的 40pin MIPI CSI 接口；圆圈内为对应接口与排线端部。" src="../../../modules_img/IMX415/imx415-40pin-to-30pin.png" width="900">
+<br>
+图 2：40pin 转 30pin MIPI CSI 接口连接（左：模组端；右：开发板端）
 </center>
 
 <font color="red">注意：不要接到带有`MIPI DSI`字样的接口，这可能会导致烧坏模组或者开发板。</font>

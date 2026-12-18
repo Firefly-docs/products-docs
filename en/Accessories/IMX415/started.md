@@ -46,12 +46,23 @@ CAM-8MS1M(IMX415) is a 1/2.8” industrial-grade HD WDR sensor, suitable for var
 
 ## Hardware connection
 
-The Firefly development board has two MIPI CSI interfaces, one is a 30pin interface and the other is a 24pin interface. When connecting, please pay attention to the direction and connect only to the corresponding pin number interface. The `CAM-8MS1M(IMX415)` supports the 30pin interface. ***Here is a unified interface diagram***:
+The CAM-8MS1M (IMX415) module has a 30-pin connector. The MIPI CSI connector on the development board varies by model. Disconnect power from the board before inserting or removing the cable.
 
 ### 30pin MIPI CSI Interface Connection
 <center>
 
 <img alt="" src="../../../modules_img/IMX415/interface_30pin.jpg" width="900">
+</center>
+
+### 40-pin to 30-pin MIPI CSI connection
+
+For a board with a 40-pin MIPI CSI connector, use a 40-pin to 30-pin cable specified for both the board and the IMX415 module. Connect the 30-pin end to the module and the 40-pin end to the board’s MIPI CSI connector. Check which way the contacts face at each connector before inserting the cable. Pin count and cable color alone do not establish compatibility or orientation.
+
+<center>
+
+<img alt="IMX415 module and 30-pin connector on the left; 40-pin board MIPI CSI connector on the right. The circles show each socket and its cable end." src="../../../modules_img/IMX415/imx415-40pin-to-30pin.png" width="900">
+<br>
+Figure 2. 40-pin to 30-pin MIPI CSI connection (left: module; right: development board)
 </center>
 
 <font color="red">Note: Do not connect to an interface with the words `MIPI DSI` as this may cause damage to the module or development board.</font>
