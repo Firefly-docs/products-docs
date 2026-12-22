@@ -6,9 +6,17 @@
 
 
 
+**单模块**
+
 | 正面 | 反面 |
 | :---: | :---: |
-| ![](../../../modules_img/HOUMO-LQ50/houmo-lq50-1.png) | ![](../../../modules_img/HOUMO-LQ50/houmo-lq50-2.png) |
+| <img alt="" src="../../../modules_img/HOUMO-LQ50/houmo-lq50-1.png" width="170"> | <img alt="" src="../../../modules_img/HOUMO-LQ50/houmo-lq50-2.png" width="210"> |
+
+**双模块（Duo）**
+
+| 正面 | 反面 |
+| :---: | :---: |
+| <img alt="" src="../../../modules_img/HOUMO-LQ50/houmo-lq50-duo-1.png" width="330"> | <img alt="" src="../../../modules_img/HOUMO-LQ50/houmo-lq50-duo-2.png" width="330"> |
 
 ### 详细参数
 
