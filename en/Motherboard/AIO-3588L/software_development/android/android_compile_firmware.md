@@ -275,7 +275,7 @@ Google Driver [Android12.0 Bundle](https://community.t-firefly.com/en/doc/downlo
 
 ### OTA server setup
 
-	Refer to [OTA Documentation](https://community.t-firefly.com/en/doc/download/161) to setup the sever.
+	Refer to [OTA Documentation](https://community.t-firefly.com/en/doc/download/224) to setup the sever.
 
 </CodeBlockTab>
 </CodeBlockTabs>
@@ -586,7 +586,7 @@ Google Driver [Android14.0 Bundle](https://community.t-firefly.com/en/doc/downlo
 
 ### OTA server setup
 
-	Refer to [OTA Documentation](https://community.t-firefly.com/en/doc/download/161) to setup the sever.
+	Refer to [OTA Documentation](https://community.t-firefly.com/en/doc/download/224) to setup the sever.
 
 </CodeBlockTab>
 </CodeBlockTabs>

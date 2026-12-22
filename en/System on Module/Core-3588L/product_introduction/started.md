@@ -1,4 +1,4 @@
-[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3588L_8K%20artificial%20intelligence%20core%20board_Specification.pdf?v=1702604713) | [Purchase](https://www.firefly.store/products/core-3588l-ai-core-board-powered-by-rockchip-rk3588-lga-package) | [Downloads](https://community.t-firefly.com/en/doc/download/161)
+[Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E6%A0%B8%E5%BF%83%E6%9D%BF/Core-3588L_8K%20artificial%20intelligence%20core%20board_Specification.pdf?v=1702604713) | [Purchase](https://www.firefly.store/products/core-3588l-ai-core-board-powered-by-rockchip-rk3588-lga-package) | [Downloads](https://community.t-firefly.com/en/doc/download/224)
 
 # Introduction
 
