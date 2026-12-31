@@ -1,6 +1,6 @@
-# ROC-RK3588S-PC
-
 [Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3588S-PC%20Specification.pdf) | [Purchase](https://www.firefly.store/products/roc-rk3588s-pc-8-core-8k-ai-mainboard) | [Downloads](https://community.t-firefly.com/en/doc/download/164)
+
+# ROC-RK3588S-PC
 
 Based on Rockchip new generation of flagship AIOT chip -- RK3588S, the ROC-RK3588S-PC features an 8nm LP process and an 8-core (Cortex-A76x4+
 Cortex-A55x4) 64-bit CPU with up to 2.4 GHz.

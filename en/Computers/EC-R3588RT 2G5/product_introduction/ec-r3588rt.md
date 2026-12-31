@@ -1,6 +1,6 @@
-# EC-R3588RT
-
 [Specification](https://download.t-firefly.com/Spec/Computers/EC-R3588RT_EC-R3588RT%202G5_EC-R3588RT%2010G_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/ec-r3588rt-smart-router) | [Downloads](https://community.t-firefly.com/en/doc/download/240)
+
+# EC-R3588RT
 
 The EC-R3588RT is powered by the Rockchip RK3588 flagship octa-core 64-bit processor, with a maximum frequency of 2.4GHz and a 6 TOPS NPU; it supports 8K video encoding and decoding, 8K HDMI and 8K DP output;
 it provides 1 x 2.5G Ethernet port and 2 x Gigabit Ethernet ports, supports M.2 expansion for WiFi6, and has rich expansion interfaces. It supports multiple operating systems such as OpenWRT, Linux and Android;

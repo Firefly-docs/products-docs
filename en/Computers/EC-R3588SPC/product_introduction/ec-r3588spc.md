@@ -1,6 +1,6 @@
-# EC-R3588SPC
-
 [Specification](https://download.t-firefly.com/Spec/Computers/EC-R3588SPC_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/ec-r3588spc-octa-core-ai-industrial-computer-delivery-within-15-days) | [Downloads](https://community.t-firefly.com/en/doc/download/182)
+
+# EC-R3588SPC
 
 
 The EC-R3588SPC embedded computer is based on the high-performance open-source ROC-3588S-PC platform. It runs stably for a long time, supports 8K encoding and decoding, and its rich interfaces make it easy to connect to various industrial devices. It adopts the Rockchip RK3588S, a new-generation octa-core 64-bit processor, and can be configured with up to 32GB of super-large memory. It supports 8K video encoding and decoding, Gigabit Ethernet, dual-band WiFi and 4G LTE; with rich interfaces such as RS485, RS232 and CAN, it is suitable for edge computing, artificial intelligence, smart home, smart retail, smart industry and other fields.

@@ -1,6 +1,6 @@
-# ROC-RK3576-PC
-
 [规格书](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E8%A1%8C%E4%B8%9A%E4%B8%BB%E6%9D%BF/ROC-RK3576-PC_%E4%BD%8E%E5%8A%9F%E8%80%97%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%BB%E6%9D%BF_%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) | [购买链接](https://item.taobao.com/item.htm?id=801399117055) | [下载资料](https://community.t-firefly.com/doc/download/254)
+
+# ROC-RK3576-PC
 
 **ROC-RK3576-PC** 基于 Rockchip 新一代 8nm 高性能 AIoT 芯片 -- **RK3576** , 搭载八核（Cortex-A72 x 4 + Cortex-A53 x 4）64位 CPU，主频高达 2.2GHz，为高性能计算和多任务处
 理提供了强大支持。

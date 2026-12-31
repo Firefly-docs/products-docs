@@ -1,6 +1,6 @@
-# EC-R3576PC
-
 [Specification](https://download.t-firefly.com/Spec/Computers/EC-R3576PC_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/ec-r3576pc-large-model-industrial-mainframe-1) | [Downloads](https://community.t-firefly.com/en/doc/download/279)
+
+# EC-R3576PC
 
 **EC-R3576PC** is powered by the Rockchip RK3576, an octa-core 64-bit AIOT processor. With an advanced lithography process, it delivers high performance while maintaining low power consumption. It is equipped with an ARM Mali G52 MC3 GPU and a 6 TOPS NPU, supporting the private deployment of large-scale models under the Transformer architecture. With support for 4K@120fps decoding/4K@60fps encoding, the computer boasts a powerful display capability with 4K resolution at a high frame rate of 120 fps. Its industrial-grade metal enclosure and fanless design enable passive cooling. With an external watchdog, it provides industrial-grade stability, making it an excellent choice for AI applications requiring local deployment.
 

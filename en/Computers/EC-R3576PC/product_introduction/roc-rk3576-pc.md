@@ -1,6 +1,6 @@
-# ROC-RK3576-PC
-
 [Specification](https://download.t-firefly.com/%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E6%96%87%E6%A1%A3/%E5%BC%80%E6%BA%90%E4%B8%BB%E6%9D%BF/ROC-RK3576-PC_Low-power%20Large-model%20Mainboard_Product%20Introduction.pdf) | [Purchase](https://www.firefly.store/products/roc-rk3576-pc-octa-core-6t-aiot-mini-computer) | [Downloads](https://community.t-firefly.com/en/doc/download/254)
+
+# ROC-RK3576-PC
 
 ROC-RK3576-PC is based on the Rockchip second-generation 8nm high-performance AIoT chip -RK3576, equipped with eight-core (Cortex-A72 x 4 + Cortex-A53 x 4) 64-bit CPU, the main frequency of up to 2.2GHz, It provides strong support for high performance computing and multi-task processing.
 

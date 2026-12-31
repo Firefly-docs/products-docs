@@ -1,6 +1,6 @@
-# EC-R3588SPC FD
-
 [Specification](https://download.t-firefly.com/Spec/Computers/EC-R3588SPC%20FD_Specification_EN.pdf) | [Purchase](https://www.t-firefly.com/products/ec-r3588spc-fd-octa-core-ai-industrial-computer) | [Downloads](https://community.t-firefly.com/en/doc/download/221)
+
+# EC-R3588SPC FD
 
 
 Based on Rockchip new generation of flagship AIOT chip -- RK3588S, the EC-R3588SPC-FD features an 8nm LP process and an 8-core (Cortex-A76x4+Cortex-A55x4) 64-bit CPU with up to 2.4 GHz.Integrated ARM Mali-G610MP4 quad-core GPU, built-in AI accelerator NPU,can provide 6Tops computing power, support the mains, support up to 32 GB of memory, support 8K video codec and multiple formats of video input and output, support multiple operating systems can be applied to ARM PC, edge computing,cloud server, intelligent NVR and other fields.
