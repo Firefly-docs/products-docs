@@ -206,3 +206,34 @@ Android 双以太网口分内网和外网。
 	10 packets transmitted, 10 received, 0% packet loss, time 9015ms
 	rtt min/avg/max/mdev = 8.405/9.775/14.422/1.854 ms
 	```
+
+## EC-A3588Q 以太网 [step]
+
+EC-A3588Q 提供 2 个 RJ45 千兆网口，对应系统中的 `eth0`、`eth1` 两个设备。
+
+### 使用双以太网
+
+Android 双以太网口分内网和外网，主副网口对应关系如下：
+
+| 硬件设备名 | dts 节点 | Android 系统设备名 | 主副关系 |
+|---|---|---|---|
+| eth1 | gmac0 | Ethernet | 主网口，用于外网 |
+| eth0 | gmac1 | Ethernet 2 | 副网口，用于内网 |
+
+### 查看 IP 地址与连通性测试
+
+双网口接入网络后，可以通过调试串口或者 adb 查看 IP 地址：
+
+```
+ifconfig eth0
+ifconfig eth1
+```
+
+连通性测试：
+
+```
+ping -I eth0 -c 10 www.baidu.com
+ping -I eth1 -c 10 168.168.4.168
+```
+
+内网口（`eth0`）测试时，目标 IP 请根据实际内网环境修改。Linux 系统下可通过 `ip addr` 或 `ifconfig` 查看网口状态与 IP 地址。

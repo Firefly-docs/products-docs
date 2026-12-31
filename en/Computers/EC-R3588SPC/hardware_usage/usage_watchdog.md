@@ -7,11 +7,11 @@ Watchdog is actually a timer that will start counting once the board is powered 
 
 If watchdog is not fed in time or there is any timeouts,  system or application being trapped in a cycle or being stuck occur. At this time, watchdog will send a signal to reset the SOC in order to pull the system or application out of the current situation.
 
-EC-R3588SPC development board includes an integrated, on-chip watchdog. This section will show you how to manage it.
+ROC-RK3588S-PC development board includes an integrated, on-chip watchdog. This section will show you how to manage it.
 
 ## DTS configuration [step]
 
-The watchdog node of EC-R3588SPC defined in `kernel-5.10/arch/arm64/boot/dts/rockchip/rk3588s.dtsi`, as showm below:
+The watchdog node of ROC-RK3588S-PC defined in `kernel-5.10/arch/arm64/boot/dts/rockchip/rk3588s.dtsi`, as showm below:
 
 ```
 wdt: watchdog@feaf0000 {
@@ -146,3 +146,28 @@ case '2':10.24s
 case '3':40.96s
 case 'e':enable wdt
 ```
+
+
+## EC-R3588SPC FD Watchdog [step]
+
+The watchdog is actually a timer. After it is started, it begins to count. The system or software needs to communicate with the watchdog (commonly known as feeding the dog) within the specified time to reset the count. If the watchdog is not fed within the specified time, it will time out and send a reset signal to reset the main controller, so that the system gets rid of the deadlock.
+
+The DTS node of the RK3588S watchdog is defined in `kernel-5.10/arch/arm64/boot/dts/rockchip/rk3588s.dtsi`. The watchdog is disabled by default, and the wdt node needs to be enabled in the DTS file before it can be used:
+
+```
+&wdt{
+    status = "okay";
+};
+```
+
+The device name of the internal watchdog is `/dev/watchdog`. Users can control it with the `echo` command:
+
+```
+# Write any content (except the capital letter 'V') to enable the watchdog; it needs to be fed (written) once every 44 seconds
+echo A > /dev/watchdog
+
+# Enable the watchdog, and the kernel will feed the dog automatically every 22 seconds
+echo V > /dev/watchdog
+```
+
+* [Device Tree Manual](linux_dts_manual.md)

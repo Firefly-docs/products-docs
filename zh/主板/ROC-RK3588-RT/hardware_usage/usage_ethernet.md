@@ -156,3 +156,29 @@ vcc3v3_pcie20_eth0: vcc3v3-pcie20-eth0 {
 	10 packets transmitted, 10 received, 0% packet loss, time 9013ms
 	rtt min/avg/max/mdev = 9.265/13.262/41.757/9.562 ms
 	```
+
+## EC-R3588RT 以太网 [step]
+
+EC-R3588RT 整机提供 3 个 RJ45 网口：2 个千兆网口和 1 个 2.5G 网口。2.5G 网口支持巨型帧，拥有高带宽和低时延等特点。各网口在系统中识别为 `ethX` 设备（编号以实际系统为准）。
+
+### 查看 IP 地址与连通性测试
+
+网口接入网络后，可以通过调试串口或者 adb 查看 IP 地址：
+
+```
+ifconfig eth0
+ifconfig eth1
+```
+
+连通性测试：
+
+```
+ping -I eth0 -c 10 www.baidu.com
+ping -I eth1 -c 10 168.168.4.168
+```
+
+Linux 系统下也可通过 `ip addr` 或 `ifconfig` 查看网口状态与 IP 地址。
+
+## EC-R3588RT 2G5 以太网 [step]
+
+此外，EC-R3588RT_2G5 还通过 PCIe 扩展提供 4 个 2.5G 网口，可满足多路有线网络接入场景。

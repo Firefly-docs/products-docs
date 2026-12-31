@@ -4,7 +4,7 @@
 
 <Accordion title="Q：设备有哪些启动模式？" type="single" id="rk_upgrade_faq_boot_mode">
 
-**A：** EC-R3588SPC 有三种启动模式：
+**A：** ROC-RK3588S-PC 有三种启动模式：
 
 * Normal 模式
 * Loader 模式
@@ -168,7 +168,15 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-R3588SPC / EC-R3588SPC FD：MaskRom" type="warn">
+
+先断电，按住下图红框内的板上 MaskRom 键，再上电。此操作需要能接触该按键；耳机孔用于进入 Loader，不用于此步骤。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_maskrom_key.png" width="480" />
+
+</Callout>
+
+裸板操作：
 
 
 
@@ -177,7 +185,7 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 可以按maskrom 按键，然后进行上电
 <center>
 
-<img alt="" src="../../../../../rk3588_img/EC-R3588SPC/upgrade_maskrom_key.png" width="800">
+<img alt="" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_maskrom_key.png" width="800">
 </center>
 
 
@@ -189,15 +197,7 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 <img alt="" src="../../../../../rk3588_img/common/upgrade_maskrom_zh.png" width="800">
 </center>
 
-**进入 MaskRom 模式**
 
-可以按maskrom 按键，然后进行上电
-<center>
-
-<img alt="" src="../../../../../rk3588_img/EC-R3588SPC/upgrade_maskrom_key.png" width="800">
-</center>
-
-此时设备就会进入 MaskRom 模式。
 </Accordion>
 
 </Accordions>

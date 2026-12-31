@@ -138,3 +138,4 @@ CQ38W-3576 uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+

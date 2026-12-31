@@ -111,3 +111,34 @@ max user IRQ frequency  : 64
 
 A1:  检查一下 RTC 电池是否正确接入。
 
+
+
+## EC-R3588SPC FD RTC [step]
+
+EC-R3588SPC-FD 采用 HYM8563 作为 RTC（Real Time Clock）。HYM8563 是一款低功耗 CMOS 实时时钟/日历芯片，所有的地址和数据都通过 I2C 总线接口串行传递，可计时基于 32.768kHz 晶体的秒、分、小时、星期、天、月和年。驱动参考：`kernel-5.10/drivers/rtc/rtc-hym8563.c`。
+
+Linux 提供了三种用户空间调用接口，对应的路径为（设备编号以实际系统为准）：
+
+* SYSFS 接口：/sys/class/rtc/rtc0/
+* PROCFS 接口：/proc/driver/rtc
+* IOCTL 接口：/dev/rtc0
+
+比如查看当前 RTC 的日期和时间：
+
+```
+# cat /sys/class/rtc/rtc0/date
+2022-06-21
+# cat /sys/class/rtc/rtc0/time
+06:52:08
+```
+
+设置开机时间，如设置 120 秒后开机：
+
+```
+# 120秒后定时开机
+echo +120 > /sys/class/rtc/rtc0/wakealarm
+# 查看开机时间
+cat /sys/class/rtc/rtc0/wakealarm
+# 关机
+reboot -p
+```

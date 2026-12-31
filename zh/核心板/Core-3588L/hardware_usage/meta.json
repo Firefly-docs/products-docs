@@ -5,6 +5,7 @@
     "android_adb_use.md",
     "usage_adc.md",
     "usage_camera.md",
+    "usage_can.md",
     "usage_display.md",
     "usage_ethernet.md",
     "usage_gpio.md",
@@ -16,6 +17,9 @@
     "usage_sata.md",
     "usage_spi.md",
     "usage_uart.md",
-    "usage_watchdog.md"
+    "usage_watchdog.md",
+    "usage_sim.md",
+    "usage_tfcard.md",
+    "usage_usb.md"
   ]
 }

@@ -107,3 +107,41 @@ echo "firefly RS485 test..." > /dev/ttyUSB0
 ```
 
 开发板调试串口终端即可接收到字符串 "firefly RS485 test..."
+
+## EC-I3588J UART（RS232 / RS485） [step]
+
+ITX-3588J 提供 1 个 RS232 接口和 1 个 RS485 接口。其中 RS232 由主控 UART0 扩展（与 UART0 通过跳帽二选一使用），RS485 由主控 UART1 扩展（与 UART1 通过跳帽二选一使用），DTS 配置位于 `kernel-5.10/arch/arm64/boot/dts/rockchip/rk3588-firefly-itx-3588j.dtsi`。RS232、RS485 推荐使用官方的 FC10 转 DB9 串口线，不同厂商的串口线线序可能不同，会导致串口无法通信。
+
+各硬件接口对应的软件节点（以实际系统为准）：
+
+```
+RS232:  /dev/ttyS0
+RS485:  /dev/ttyS1
+```
+
+### 收发验证
+
+以 RS485（`/dev/ttyS1`）为例，使用主机的 USB 转串口适配器连接整机（主机端适配器节点以实际为准，如 `/dev/ttyUSB0`）。
+
+整机发送，主机接收：
+
+```
+# 主机终端先执行
+cat /dev/ttyUSB0
+# 整机调试串口终端执行
+echo "firefly RS485 test..." > /dev/ttyS1
+```
+
+主机终端即可接收到字符串 `firefly RS485 test...`。
+
+主机发送，整机接收：
+
+```
+# 整机调试串口终端先执行
+busybox stty -echo -F /dev/ttyS1       # 关闭回显
+cat /dev/ttyS1
+# 主机终端执行
+echo "firefly RS485 test..." > /dev/ttyUSB0
+```
+
+整机调试串口终端即可接收到字符串 `firefly RS485 test...`。RS232 的验证方法同理，将节点换成对应的 `/dev/ttyS0` 即可。

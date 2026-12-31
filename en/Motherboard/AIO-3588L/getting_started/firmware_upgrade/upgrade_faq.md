@@ -164,10 +164,39 @@ If the "Enter Loader mode" operation has been performed, but the burning tool st
 
 <Accordion title="Q: How to enter MaskRom mode?" type="single" id="rk_upgrade_faq_enter_maskrom">
 
-**A:** `MaskRom` mode is the last line of defense when the device is bricked. Forcibly entering `MaskRom` involves hardware operations and carries certain risks. Therefore, only try `MaskRom` mode when the device cannot enter `Loader` mode. The principle of entering `MaskRom` is to manually short-circuit the data pins of the EMMC to ground. The system will consider the EMMC data to be in error and clear the EMMC data.
+**A:** `MaskRom` pattern is the last line of defense equipment burn out. Forced entry `MaskRom` involved hardware operation, have certain risk, so only in the equipment into the `Loader` mode, can try `MaskRom` mode. The principle of entering `MaskRom` is to artificially short the EMMC data pin to the ground wire, and the system will consider the EMMC data error, thereby clearing the EMMC data.
 
 **Please read carefully and operate carefully!**
 
+<Callout title="EC-A3588L: MaskRom" type="warn">
+
+Disconnect power. Use a thin probe to hold down the button at the indicated MaskRom access hole, then apply power. Do not short the bare-board test points.
+
+<img alt="MaskRom button location" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+Bare-board procedure:
+
+
+
+
+
+You can press the MaskROM key and then power on the device  
+
+<center>
+
+<img alt="" src="../../../../../rk3588_img/Core-3588L/upgrade_maskrom_key.png" width="800">
+</center>
+
+
+
+At this point, the device should go into `MaskRom mode`.
+
+<center>
+
+<img alt="" src="../../../../../rk3588_img/common/upgrade_maskrom_zh.png" width="800">
+</center>
 
 </Accordion>
 

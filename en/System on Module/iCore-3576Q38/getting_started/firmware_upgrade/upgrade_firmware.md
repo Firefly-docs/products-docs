@@ -108,6 +108,11 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
     ### Loader mode
 
     #### Hardware way into Loader mode
+    <Callout title="CAM-3576Q38: Loader" type="warn">
+
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
+
+    </Callout>
 
     EXT-iCore-3576Q38 does not able to enter loader mode in hardware way.
 

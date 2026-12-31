@@ -4,7 +4,7 @@
 
 <Accordion title="Q：设备有哪些启动模式？" type="single" id="rk_upgrade_faq_boot_mode">
 
-**A：** ITX-3588J 有三种启动模式：
+**A：** ITX-3588J  有三种启动模式：
 
 * Normal 模式
 * Loader 模式
@@ -168,24 +168,38 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-I3588J：MaskRom" type="warn">
 
+机壳未引出 MaskRom 键。先断电并打开机壳，按住主板上的 BOOT 键，再上电。
 
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/EC-I3588J/upgrade_maskrom_key.jpg" width="480" />
 
+</Callout>
 
+裸板操作：
 
 
 1. 设备断开电源
-2. 用针状物捅住 EC-I3588J 上的 MaskRom 触点/孔位并保持
+2. 按住 ITX-3588J  的 MaskRom 按键或者使用镊子短接 Core-3588J 上的两个测试点（均如下图所示）
 3. 设备插入电源上电
+此时设备就会进入 MaskRom 模式。
 
-MaskRom 触点/孔位位置如下图所示：
 
 
+* 以下为 ITX-3588J  上相应的按键  
 <center>
 
-<img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
+<img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_maskrom_test_points_key.jpg" width="800">
 </center>
+  
+  
+* 以下为 Core-3588J 上的两个测试点  
+<center>
+
+<img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_maskrom_test_points_core.jpg" width="800">
+</center>
+
+
 
 
 
@@ -196,15 +210,7 @@ MaskRom 触点/孔位位置如下图所示：
 <img alt="" src="../../../../../rk3588_img/common/upgrade_maskrom_zh.png" width="800">
 </center>
 
-**进入 MaskRom 模式**
 
-需要拆开机箱，按住主板（ITX-3588J）上的 BOOT 按键，然后进行上电
-<center>
-
-<img alt="" src="../../../../../rk3588_img/EC-I3588J/upgrade_maskrom_key.jpg" width="800">
-</center>
-
-此时设备就会进入 MaskRom 模式。
 </Accordion>
 
 </Accordions>

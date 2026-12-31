@@ -1,6 +1,8 @@
 {
   "title": "产品简介",
   "pages": [
-    "started.md"
+    "roc-rk3588-rt.md",
+    "ec-r3588rt.md",
+    "ec-r3588rt-2g5.md"
   ]
 }

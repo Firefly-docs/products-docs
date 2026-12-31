@@ -2,10 +2,10 @@
 
 ## 前言
 
-本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 EC-I3588J 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
+本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 Core-3588J 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
 
 ## 准备工具 [step]
-* ITX-3588J 开发板
+* ITX-3588J  开发板
 * [固件](https://community.t-firefly.com/doc/download/161)
 * 主机
 * 良好的 Type-C 数据线
@@ -104,8 +104,41 @@
 
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-I3588J：Loader" type="warn">
 
-    EC-I3588J 整机外壳上没有预留 recovery 按键，所以没有硬件进入 Loader 模式的办法。
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
+
+    </Callout>
+
+    连接设备并通过**RECOVERY**按键进入Loader升级模式步骤如下：
+
+    * 先断开电源适配器连接
+    * 使用 Type-C 数据线一端连接主机，一端连接开发板
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_otg_interface.jpg" width="900">
+    </center>
+
+    * 按住设备上的 RECOVERY （恢复）键并保持
+    * 硬件版本不同，按键位置可能略有不同，请以实际丝印为准
+
+    V1.2及以上版本：
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_recovery_reset_new.jpg" width="800">
+    </center>
+
+    V1.1及以下版本：
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_recovery_reset.jpg" width="800">
+    </center>
+
+    * 接上电源
+    * 大约两秒钟后，松开 RECOVERY 键
 
 
     #### 软件方式进入Loader模式
@@ -151,24 +184,38 @@
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-I3588J：MaskRom" type="warn">
 
+机壳未引出 MaskRom 键。先断电并打开机壳，按住主板上的 BOOT 键，再上电。
 
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/EC-I3588J/upgrade_maskrom_key.jpg" width="480" />
 
+</Callout>
 
+裸板操作：
 
 
 1. 设备断开电源
-2. 用针状物捅住 EC-I3588J 上的 MaskRom 触点/孔位并保持
+2. 按住 ITX-3588J  的 MaskRom 按键或者使用镊子短接 Core-3588J 上的两个测试点（均如下图所示）
 3. 设备插入电源上电
+此时设备就会进入 MaskRom 模式。
 
-MaskRom 触点/孔位位置如下图所示：
 
 
+* 以下为 ITX-3588J  上相应的按键  
 <center>
 
-<img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
+<img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_maskrom_test_points_key.jpg" width="800">
 </center>
+  
+  
+* 以下为 Core-3588J 上的两个测试点  
+<center>
+
+<img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_maskrom_test_points_core.jpg" width="800">
+</center>
+
+
 
 
 

@@ -109,6 +109,11 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 
     #### Hardware way into Loader mode
+    <Callout title="EC-I3588J: Loader" type="warn">
+
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
+
+    </Callout>
 
     Connect the device and press the **RECOVERY** button to enter the Loader mode. The steps are as follows:
 
@@ -188,7 +193,15 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-I3588J: MaskRom" type="warn">
+
+There is no external MaskRom button. Disconnect power and open the enclosure. Hold down the BOOT button on the motherboard and apply power.
+
+<img alt="MaskRom button location" src="../../../../../rk3588_img/EC-I3588J/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+Bare-board procedure:
 
 
 1. Disconnect the device from the power supply

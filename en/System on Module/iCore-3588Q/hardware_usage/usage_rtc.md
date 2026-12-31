@@ -103,3 +103,67 @@ Please refer to the document `rtc.txt` for detailed instructions.
 
 **A1 :**  Check that the RTC battery is properly connected
 
+
+
+## EC-A3588Q RTC [step]
+
+The core board iCore-3588Q carried by the EC-A3588Q uses the HYM8563 as the RTC (Real Time Clock). The HYM8563 is a low-power CMOS real-time clock/calendar chip. All addresses and data are transferred serially through the I2C bus interface. It can count seconds, minutes, hours, weeks, days, months and years based on a 32.768kHz crystal. Driver reference: `kernel-5.10/drivers/rtc/rtc-hym8563.c`.
+
+Linux provides three user-space calling interfaces, and the corresponding paths are (the device number is subject to the actual system):
+
+* SYSFS interface: /sys/class/rtc/rtc0/
+* PROCFS interface: /proc/driver/rtc
+* IOCTL interface: /dev/rtc0
+
+### SYSFS interface
+
+You can directly use `cat` and `echo` to operate the interfaces under `/sys/class/rtc/rtc0/`.
+
+For example, check the current RTC date and time:
+
+```
+# cat /sys/class/rtc/rtc0/date
+2022-06-21
+# cat /sys/class/rtc/rtc0/time
+06:52:08
+```
+
+Set the power-on time, for example, power on after 120 seconds:
+
+```
+# Timed power-on after 120 seconds
+echo +120 > /sys/class/rtc/rtc0/wakealarm
+# Check the power-on time
+cat /sys/class/rtc/rtc0/wakealarm
+# Shut down
+reboot -p
+```
+
+### PROCFS interface
+
+Print the RTC-related information:
+
+```
+# cat /proc/driver/rtc
+rtc_time        : 06:53:50
+rtc_date        : 2022-06-21
+alrm_time       : 06:55:05
+alrm_date       : 2022-06-21
+alarm_IRQ       : yes
+alrm_pending    : no
+update IRQ enabled      : no
+periodic IRQ enabled    : no
+periodic IRQ frequency  : 1
+max user IRQ frequency  : 64
+24hr            : yes
+```
+
+### IOCTL interface
+
+You can use `ioctl` to control `/dev/rtc0`. For detailed usage, please refer to the document `kernel-5.10/Documentation/admin-guide/rtc.rst`.
+
+### FAQs
+
+#### Q: The time is not synchronized after power-on?
+
+A: Check whether the RTC battery is properly connected (the RTC power supply configuration of the computer is subject to the actual product).

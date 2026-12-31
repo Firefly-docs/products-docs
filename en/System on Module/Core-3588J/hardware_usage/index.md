@@ -17,3 +17,13 @@
 - [SPI](usage_spi.md)
 - [UART](usage_uart.md)
 - [Watchdog](usage_watchdog.md)
+
+- [Audio Interface Usage](usage_audio.md)
+
+
+- [SIM Card Usage](usage_sim.md)
+
+- [Storage Interface Usage](usage_storage.md)
+
+
+- [USB Usage](usage_usb.md)

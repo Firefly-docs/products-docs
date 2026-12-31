@@ -168,7 +168,15 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-A3588JD4：MaskRom" type="warn">
+
+先断电，用细杆按住图示 MaskRom 孔位内的按键，再上电。无需按裸板上的按键或短接测试点。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+裸板操作：
 
 
 1. 设备断开电源

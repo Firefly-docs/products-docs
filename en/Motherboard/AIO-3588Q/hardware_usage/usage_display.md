@@ -714,3 +714,52 @@ Video Port3: DISABLED
 
 
 Generally, if you encounter the problem that HDMI/Display Port cannot be displayed, you need to execute the above command to see if the connection status, edid and resolution are correct.
+
+## EC-A3588Q Display [step]
+
+The EC-A3588Q provides multiple display output interfaces and one video input interface:
+
+* HDMI2.1: HDMI output interface, supports the HDMI2.1 protocol, up to 7680x4320@60Hz (8K) output.
+* USB-C (DP1.4): Display Port output interface (software node `dp0`), up to 7680x4320@30Hz output.
+* VGA: implemented by a DP to VGA conversion chip (software node `dp1`), up to 1080p@60Hz output.
+* HDMI-IN: HDMI input interface, supports the HDMI2.0 protocol, up to 4K@60fps input.
+
+The RK3588 has four Video output ports (Port0 ~ Port3), and each Video output port is bound to a fixed display controller (for example, Port0 can be used to connect to display controllers such as DP0, DP1, HDMI/eDP0 and HDMI/eDP1). The maximum resolutions that each port can output are as follows:
+
+* Port0 can output up to 7680x4320@60Hz
+* Port1 can output up to 4096x2304@60Hz
+* Port2 can output up to 4096x2304@60Hz
+* Port3 can output up to 1920x1080@60Hz
+
+Notes on multi-screen usage: when the RK3588 does 8K output, it occupies the resources of both Port0 and Port1 at the same time. The default configuration of the SDK is HDMI0 (`hdmi0_in_vp0`) + DP0 (`dp0_in_vp2`) + HDMI-IN. With this configuration, HDMI2.1 (8K) and USB-C (DP1.4, 4K@60Hz) can output normally at the same time; do not reconfigure DP0 to vp1, otherwise the DP0 display will be abnormal when HDMI0 outputs 8K.
+
+Usage of HDMI-IN: the Android system comes with two APKs, **Live Tv** and **RockchipCamera2**. Open them to display the input picture of HDMI-IN; the Ubuntu firmware integrates a test script, just run `/usr/local/bin/test_hdmirx.sh` to preview the input.
+
+### Debugging methods
+
+* Set the resolution in the system: on Android, adjust the resolution in `Settings -> Display -> HDMI -> Resolution settings`.
+* Get the edid of the HDMI/Display Port (taking HDMI as an example):
+
+```
+busybox hexdump /sys/class/drm/card0-HDMI-A-1/edid
+```
+
+* Get the resolutions supported by the HDMI/Display Port (taking HDMI as an example):
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/modes
+```
+
+* Get the connection status of the HDMI/Display Port (taking HDMI as an example):
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/status
+```
+
+* Get the information of the Video Portx currently in use in the system (and the connected display controller):
+
+```
+cat /d/dri/0/summary
+```
+
+Generally, if you encounter the problem that the HDMI/Display Port cannot display, you need to run the above commands first to check whether the connection status, edid and resolution are correct.

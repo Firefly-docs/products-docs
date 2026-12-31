@@ -107,3 +107,25 @@
     10 packets transmitted, 10 received, 0% packet loss, time 9058ms
     rtt min/avg/max/mdev = 0.424/0.621/0.784/0.119 ms
     ```
+
+## EC-A3588L Ethernet [step]
+
+The AIO-3588L provides 2 RJ45 Gigabit network ports, corresponding to the `eth0` and `eth1` devices in the system.
+
+### Viewing IP addresses and connectivity test
+
+After the network ports are connected to the network, you can view the IP addresses through the debug serial port or adb:
+
+```
+ifconfig eth0
+ifconfig eth1
+```
+
+Connectivity test:
+
+```
+ping -I eth0 -c 10 www.baidu.com
+ping -I eth1 -c 10 168.168.4.168
+```
+
+Please modify the target IP according to the actual network environment. Under Linux, you can use `ip addr` or `ifconfig` to view the status and IP address of the network ports; under Android, the primary/secondary relationship of the dual Ethernet ports (internal/external network) is subject to the actual system.

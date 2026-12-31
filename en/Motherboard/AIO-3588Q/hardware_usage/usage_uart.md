@@ -90,3 +90,42 @@ echo "firefly RS485 test..." > /dev/ttyUSB0
 ```
 
 The development board debugs the serial terminal to receive the string "firefly RS485 test..."
+
+## EC-A3588Q UART (RS232 / RS485) [step]
+
+The EC-A3588Q provides 2 RS232 interfaces (RS232_0, RS232_1) and 1 RS485 interface. RS232_0 is expanded from the main control UART0, RS232_1 is expanded from the main control UART5, and RS485 is expanded from the main control UART1. It is recommended to use the official FC10 to DB9 serial cable. The pin order of serial cables from different manufacturers may be different, which will cause the serial port communication to fail.
+
+The software nodes corresponding to each hardware interface:
+
+```
+RS232_0:  /dev/ttyS0
+RS232_1:  /dev/ttyS5
+RS485:    /dev/ttyS1
+```
+
+### Send and receive verification
+
+Take RS485 (`/dev/ttyS1`) as an example, use the USB to serial adapter of the host computer to connect to the development board (the adapter node on the host side is subject to the actual one, such as `/dev/ttyUSB0`).
+
+The development board sends, and the host receives:
+
+```
+# Run on the host terminal first
+cat /dev/ttyUSB0
+# Run on the debug serial terminal of the development board
+echo "firefly RS485 test..." > /dev/ttyS1
+```
+
+The host terminal will receive the string `firefly RS485 test...`.
+
+The host sends, and the development board receives:
+
+```
+# Run on the debug serial terminal of the development board first
+busybox stty -echo -F /dev/ttyS1       # Turn off echo
+cat /dev/ttyS1
+# Run on the host terminal
+echo "firefly RS485 test..." > /dev/ttyUSB0
+```
+
+The debug serial terminal of the development board will receive the string `firefly RS485 test...`. The verification methods of RS232_0 and RS232_1 are the same; just replace the nodes with the corresponding `/dev/ttyS0` and `/dev/ttyS5`.

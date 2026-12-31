@@ -4,10 +4,17 @@
     "usb_to_ttl.md",
     "usage_camera.md",
     "usage_can.md",
+    "usage_display.md",
+    "usage_ethernet.md",
     "usage_gpio.md",
     "usage_led.md",
     "usage_rtc.md",
     "usage_uart.md",
-    "usage_watchdog.md"
+    "usage_watchdog.md",
+    "usage_audio.md",
+    "usage_npu.md",
+    "usage_sim.md",
+    "usage_tfcard.md",
+    "usage_usb.md"
   ]
 }

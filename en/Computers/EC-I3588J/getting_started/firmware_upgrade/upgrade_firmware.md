@@ -6,7 +6,7 @@ This article describes how to upgrade the firmware file on the host to the flash
 
 ## Preparatory Tools [step]
 
-* ITX-3588J development board
+* ITX-3588J  development board
 * [Firmware](https://community.t-firefly.com/en/doc/download/161)
 * host computer
 * Type-C data cable
@@ -109,8 +109,41 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 
     #### Hardware way into Loader mode
+    <Callout title="EC-I3588J: Loader" type="warn">
 
-    The EC-I3588J enclosure has no reserved Recovery button, so there is no hardware way to enter Loader mode.
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
+
+    </Callout>
+
+    Connect the device and press the **RECOVERY** button to enter the Loader mode. The steps are as follows:
+
+    * Disconnect the power adapter first:
+    * Type-C data cable connects one end to the host and the other end to the development board.
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_otg_interface.jpg" width="900">
+    </center>
+
+    * Press the `RECOVERY` button on the device and hold.
+    * Different hardware versions may result in slightly different button positions. Please refer to the actual screen printing for accuracy.
+
+    **V1.2 and above:**
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_recovery_reset_new.jpg" width="800">
+    </center>
+
+    **V1.1 and below:**
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_recovery_reset.jpg" width="800">
+    </center>
+
+    * Connect to the power supply.
+    * About two seconds later, release the `RECOVERY` button.
 
 
     #### Software way into Loader mode
@@ -160,9 +193,37 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-I3588J: MaskRom" type="warn">
+
+There is no external MaskRom button. Disconnect power and open the enclosure. Hold down the BOOT button on the motherboard and apply power.
+
+<img alt="MaskRom button location" src="../../../../../rk3588_img/EC-I3588J/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+Bare-board procedure:
 
 
+1. Disconnect the device from the power supply
+2. Hold the MaskRom button on ITX-3588J  or tweeze the two test points on Core-3588J (both shown below)  
+3. The device is plugged into the power supply and powered on
+
+At this point, the device enters MaskRom mode.
+
+
+
+* the button of  ITX-3588J 
+<center>
+
+<img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_maskrom_test_points_key.jpg" width="800">
+</center>
+  
+  
+*  two test points of Core-3588J
+<center>
+
+<img alt="" src="../../../../../rk3588_img/Core-3588J/upgrade_maskrom_test_points_core.jpg" width="800">
+</center>
 
 
 
@@ -229,7 +290,7 @@ At this point, the device should go into `MaskRom mode`.
   </CodeBlockTab>
 </CodeBlockTabs>
 
-[EC-I3588J firmware]: https://community.t-firefly.com/en/doc/download/161
+[Core-3588J firmware]: https://community.t-firefly.com/en/doc/download/161
 [Androidtool_xxx (version number)]: https://community.t-firefly.com/en/doc/download/161#windows_12
 [Release_DriverAssistant.zip]: https://community.t-firefly.com/en/doc/download/161#windows_341
 [Linux_Upgrade_Tool]: https://community.t-firefly.com/en/doc/download/161#linux_12

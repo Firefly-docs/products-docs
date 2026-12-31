@@ -108,6 +108,11 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
     ### Loader mode
 
     #### Hardware way into Loader mode
+    <Callout title="EC-A3576JD4: Loader" type="warn">
+
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
+
+    </Callout>
 
     AIO-3576JD4 does not able to enter loader mode in hardware way.
 
@@ -120,6 +125,12 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
     reboot loader
     ```
 
+    Then you need to check if this switch on board is set to "1", if not, please set it to "1"
+
+    <center>
+
+    ![](../../../../../rk3576_img/Core-3576JD4/upgrade_otg_interface_switch.png)
+    </center>
 
     #### Check the Loader mode
 
@@ -161,17 +172,23 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-A3576JD4: MaskRom" type="warn">
+
+No disassembly is needed. Disconnect power. Insert a thin probe into the headphone jack, hold down the internal MaskRom button and apply power. Release after about three seconds.
+
+<img alt="MaskRom button location" src="../../../../../rk3576_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+Bare-board procedure:
 
 1. Disconnect the device from the power supply
-2. Insert a thin stick into the headphone jack on the enclosure to press and hold the internal MaskRom key
-3. Plug in the power supply, and release after about 3 seconds
-
-The MaskRom headphone jack position is shown in the figure below:
+2. Press and hold the MaskRom key on Core-3576JD4 (shown in the picture below)
+3. Plug in the power supply, keep holding the key for about 3 seconds and then release it
 
 <center>
 
-<img alt="" src="../../../../../rk3576_img/common/upgrade_hole.png" width="150">
+<img alt="" src="../../../../../rk3576_img/Core-3576JD4/upgrade_maskrom_key.jpg" width="800">
 </center>
 
 

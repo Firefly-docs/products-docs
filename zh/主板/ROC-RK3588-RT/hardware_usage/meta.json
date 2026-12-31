@@ -3,10 +3,14 @@
   "pages": [
     "usb_to_ttl.md",
     "android_adb_use.md",
+    "usage_display.md",
     "usage_ethernet.md",
     "usage_led.md",
     "usage_pcie.md",
     "usage_rtc.md",
-    "usage_sata.md"
+    "usage_sata.md",
+    "usage_uart.md",
+    "usage_watchdog.md",
+    "usage_storage.md"
   ]
 }

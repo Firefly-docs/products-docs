@@ -17,12 +17,6 @@ If you encounter the problem that TX and RX cannot input and output when using o
 
 </Callout>
 
-<Callout title="Note" type="warn">
-
-EC-R3576PC-FD is an integrated host computer. The debug serial port is not directly exposed; you need to open the case to access the debug serial port on the internal motherboard (ROC-RK3576-PC).
-
-</Callout>
-
 
 ROC-RK3576-PC serial port connection diagram:
 
@@ -144,3 +138,16 @@ ROC-RK3576-PC uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-R3576PC Debug Serial [step]
+
+The EC-R3576PC does not expose a debug serial port on the enclosure. You need to open the host to access the debug serial port on the mainboard and connect an external USB to TTL serial module for debugging. For daily debugging, commands can also be executed through the ADB channel.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).
+
+## EC-R3576PC FD Debug Serial [step]
+
+The EC-R3576PC-FD does not expose a debug serial port on the enclosure. You need to open the host and connect an external USB to TTL serial module to the debug serial pin row on the mainboard for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

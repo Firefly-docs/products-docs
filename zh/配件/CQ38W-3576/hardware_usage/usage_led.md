@@ -127,3 +127,4 @@ test_battery-charging test_battery-full test_battery-charging-blink-full-solid
 test_usb-online mmc0 [timer] heartbeat backlight default-on ir-user-click mmc1 
 rfkill0 tcpm-source-psy-6-0022-online rfkill1 rfkill2
 ```
+

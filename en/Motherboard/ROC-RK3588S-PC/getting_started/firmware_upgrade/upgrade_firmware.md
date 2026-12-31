@@ -109,6 +109,13 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 
     #### Hardware way into Loader mode
+    <Callout title="EC-R3588SPC / EC-R3588SPC FD: Loader" type="warn">
+
+    Disconnect power and connect the USB upgrade cable. Insert a thin probe into the headphone jack, hold down the internal button and apply power to enter Loader mode. This is not the MaskRom button.
+
+    <img alt="Loader button access hole" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+    </Callout>
 
     Connect the device and press the **RECOVERY** button to enter the Loader mode. The steps are as follows:
 
@@ -178,7 +185,15 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-R3588SPC / EC-R3588SPC FD: MaskRom" type="warn">
+
+Disconnect power. Hold down the board-mounted MaskRom button marked in red below, then apply power. This requires access to the button; the headphone jack is for Loader, not for this step.
+
+<img alt="MaskRom button location" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_maskrom_key.png" width="480" />
+
+</Callout>
+
+Bare-board procedure:
 
 
 

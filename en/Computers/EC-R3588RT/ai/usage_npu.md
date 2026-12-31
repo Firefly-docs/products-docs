@@ -6,7 +6,7 @@ RKNN is the model type used by the Rockchip NPU platform. It is a model file end
 
 The RKNN model can run directly on the RK3588 platform. There are demos under `rknpu2/examples`. Refer to the `README.md` to compile Android or Linux Demo (Need cross-compile environment). You can also just download compiled [demo](https://community.t-firefly.com/en/doc/download/233).
 
-Run yolov5 demo on the EC-R3588RT as follows:
+Run yolov5 demo on the ROC-RK3588-RT as follows:
 ```shell
 # Platform is a chip platform, such as RK3576, RK3588, RK3566-RK3568, etc
 :/ # cd /data/rknn_yolov5_demo_Android/    (use rknn_yolov5_demo_Linux in Linux System)
@@ -189,12 +189,12 @@ done
 
 ```
 
-#### Run on EC-R3588RT NPU connected to the PC
+#### Run on ROC-RK3588-RT NPU connected to the PC
 
-RKNN Toolkit2 runs on the PC and connects to the EC-R3588RT through the PC's USB. RKNN Toolkit2 transfers the RKNN model to the NPU device of EC-R3588RT to run, and then obtains the inference results, performance information, etc. from the EC-R3588RT
+RKNN Toolkit2 runs on the PC and connects to the ROC-RK3588-RT through the PC's USB. RKNN Toolkit2 transfers the RKNN model to the NPU device of ROC-RK3588-RT to run, and then obtains the inference results, performance information, etc. from the ROC-RK3588-RT
 
 
-* First prepare EC-R3588RT environment: update librknnrt.so and run rknn_server
+* First prepare ROC-RK3588-RT environment: update librknnrt.so and run rknn_server
 
 *Android*
 ```shell

@@ -109,8 +109,13 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 
     #### Hardware way into Loader mode
+    <Callout title="EC-A3588SJD4 AI: Loader" type="warn">
 
-    The EC-A3588SJD4-AI enclosure has no reserved Recovery button, so there is no hardware way to enter Loader mode.
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
+
+    </Callout>
+
+    AIO-3588SJD4-AI has no Recovery button, so there is no hardware method to enter Loader mode, please use the software method.
 
 
     #### Software way into Loader mode
@@ -160,8 +165,24 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-A3588SJD4 AI: MaskRom" type="warn">
 
+There is no external MaskRom button. Disconnect power and open the enclosure. Hold down the MaskRom button on the board shown below and apply power.
+
+<img alt="MaskRom button location" src="../../../../../rk3588_img/EC-A3588SJD4-AI/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+Bare-board procedure:
+
+1. Disconnect the device from the power supply
+2. Hold the MaskRom button on AIO-3588SJD4-AI (shown in the picture below)
+3. The device is plugged into the power supply and powered on
+
+<center>
+
+![](../../../../../rk3588_img/Core-3588SJD4-AI/maskrom_key.jpg)
+</center>
 
 
 
@@ -229,7 +250,7 @@ At this point, the device should go into `MaskRom mode`.
   </CodeBlockTab>
 </CodeBlockTabs>
 
-[EC-A3588SJD4-AI firmware]: https://community.t-firefly.com/en/doc/download/323
+[Core-3588SJD4-AI firmware]: https://community.t-firefly.com/en/doc/download/323
 [Androidtool_xxx (version number)]: https://community.t-firefly.com/en/doc/download/323#windows_12
 [Release_DriverAssistant.zip]: https://community.t-firefly.com/en/doc/download/323#windows_341
 [Linux_Upgrade_Tool]: https://community.t-firefly.com/en/doc/download/323#linux_12

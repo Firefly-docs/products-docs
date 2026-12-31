@@ -200,3 +200,45 @@ Video Port3: DISABLED
 
 
 Generally, if you encounter the problem that HDMI/Display Port cannot be displayed, you need to execute the above command to see if the connection status, edid and resolution are correct.
+
+## EC-A3588JD4 Display [step]
+
+The AIO-3588JD4 provides one HDMI display output interface:
+
+* HDMI2.1: HDMI output interface, supports the HDMI2.1 protocol (software node `hdmi0`), up to 7680x4320@60Hz (8K) output.
+
+The RK3588 has four Video output ports (Port0 ~ Port3), and each Video output port is bound to a fixed display controller (for example, Port0 can be used to connect to display controllers such as DP0, DP1, HDMI/eDP0 and HDMI/eDP1). The maximum resolutions that each port can output are as follows:
+
+* Port0 can output up to 7680x4320@60Hz
+* Port1 can output up to 4096x2304@60Hz
+* Port2 can output up to 4096x2304@60Hz
+* Port3 can output up to 1920x1080@60Hz
+
+### Debugging methods
+
+* Set the resolution in the system: on Android, adjust the resolution in `Settings -> Display -> HDMI -> Resolution settings`.
+* Get the edid of the HDMI:
+
+```
+busybox hexdump /sys/class/drm/card0-HDMI-A-1/edid
+```
+
+* Get the resolutions supported by the HDMI:
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/modes
+```
+
+* Get the connection status of the HDMI:
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/status
+```
+
+* Get the information of the Video Portx currently in use in the system (and the connected display controller):
+
+```
+cat /d/dri/0/summary
+```
+
+Generally, if you encounter the problem that the HDMI cannot display, you need to run the above commands first to check whether the connection status, edid and resolution are correct.

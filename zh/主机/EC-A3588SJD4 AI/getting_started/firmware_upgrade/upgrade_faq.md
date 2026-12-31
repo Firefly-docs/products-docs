@@ -168,24 +168,26 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-A3588SJD4 AI：MaskRom" type="warn">
 
+机壳未引出 MaskRom 键。先断电并打开机壳，按住图示板上的 MaskRom 键，再上电。
 
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/EC-A3588SJD4-AI/upgrade_maskrom_key.jpg" width="480" />
 
+</Callout>
 
-
+裸板操作：
 
 1. 设备断开电源
-2. 用针状物捅住 EC-A3588SJD4-AI 上的 MaskRom 触点/孔位并保持
+2. 按住 AIO-3588SJD4-AI 的 MaskRom 按键（如下图所示）
 3. 设备插入电源上电
-
-MaskRom 触点/孔位位置如下图所示：
-
 
 <center>
 
-<img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
+![](../../../../../rk3588_img/Core-3588SJD4-AI/maskrom_key.jpg)
 </center>
+
+
 
 
 
@@ -196,15 +198,7 @@ MaskRom 触点/孔位位置如下图所示：
 <img alt="" src="../../../../../rk3588_img/common/upgrade_maskrom_zh.png" width="800">
 </center>
 
-**进入 MaskRom 模式**
 
-AIO-3588SJD4-AI 整机外壳上没有引出 MaskRom 按键，需要拆开主机后，按住核心板上的 MaskRom 按键，然后进行上电
-<center>
-
-<img alt="" src="../../../../../rk3588_img/EC-A3588SJD4-AI/upgrade_maskrom_key.jpg" width="800">
-</center>
-
-此时设备就会进入 MaskRom 模式。
 </Accordion>
 
 </Accordions>

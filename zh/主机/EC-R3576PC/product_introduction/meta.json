@@ -1,6 +1,8 @@
 {
   "title": "产品简介",
   "pages": [
-    "started.md"
+    "roc-rk3576-pc.md",
+    "ec-r3576pc.md",
+    "ec-r3576pc-fd.md"
   ]
 }

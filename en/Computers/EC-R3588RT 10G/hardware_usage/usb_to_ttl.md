@@ -144,3 +144,4 @@ EC-R3588RT_10G uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+

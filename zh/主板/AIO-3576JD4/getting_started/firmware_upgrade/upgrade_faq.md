@@ -173,7 +173,15 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 </Callout>
 
-操作步骤如下：
+<Callout title="EC-A3576JD4：MaskRom" type="warn">
+
+无需拆机。先断电，用细杆从耳机孔按住内部的 MaskRom 键，保持按下并上电，约 3 秒后松开。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3576_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+裸板操作：
 
 1. 设备断开电源
 2. 按住 Core-3576JD4 的 MaskRom 按键（如下图所示）
@@ -183,9 +191,6 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 <img alt="" src="../../../../../rk3576_img/Core-3576JD4/upgrade_maskrom_key.jpg" width="800">
 </center>
-
-
-如果是带外壳整机，可以使用小棍子伸入耳机孔来按 maskrom 键。
 
 
 此时设备就会进入 MaskRom 模式。

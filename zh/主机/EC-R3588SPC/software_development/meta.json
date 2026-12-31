@@ -1,6 +1,7 @@
 {
-  "title": "开发指南",
+  "title": "软件开发使用",
   "pages": [
-    "software_usage_guide.md"
+    "linux",
+    "android"
   ]
 }

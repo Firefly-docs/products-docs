@@ -206,3 +206,21 @@ Android 双以太网口分内网和外网。
 	10 packets transmitted, 10 received, 0% packet loss, time 9015ms
 	rtt min/avg/max/mdev = 8.405/9.775/14.422/1.854 ms
 	```
+
+## EC-I3588J 以太网 [step]
+
+ITX-3588J 提供 2 个 RJ45 网口（支持 1Gbps），对应系统中的 `eth0`、`eth1` 两个设备（设备编号以实际系统为准）。
+
+网口接入网络后，可以通过调试串口或者 adb 查看 IP 地址：
+
+```
+ifconfig eth0
+ifconfig eth1
+```
+
+连通性测试：
+
+```
+ping -I eth0 -c 10 www.baidu.com
+ping -I eth1 -c 10 168.168.4.168
+```

@@ -169,17 +169,23 @@ If the "Enter Loader mode" operation has been performed, but the burning tool st
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-A3576JD4: MaskRom" type="warn">
+
+No disassembly is needed. Disconnect power. Insert a thin probe into the headphone jack, hold down the internal MaskRom button and apply power. Release after about three seconds.
+
+<img alt="MaskRom button location" src="../../../../../rk3576_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+Bare-board procedure:
 
 1. Disconnect the device from the power supply
-2. Insert a thin stick into the headphone jack on the enclosure to press and hold the internal MaskRom key
-3. Plug in the power supply, and release after about 3 seconds
-
-The MaskRom headphone jack position is shown in the figure below:
+2. Press and hold the MaskRom key on Core-3576JD4 (shown in the picture below)
+3. Plug in the power supply, keep holding the key for about 3 seconds and then release it
 
 <center>
 
-<img alt="" src="../../../../../rk3576_img/common/upgrade_hole.png" width="150">
+<img alt="" src="../../../../../rk3576_img/Core-3576JD4/upgrade_maskrom_key.jpg" width="800">
 </center>
 
 
@@ -189,9 +195,7 @@ At this point, the device should go into `MaskRom mode`.
 
 <img alt="" src="../../../../../rk3576_img/common/upgrade_maskrom_zh.png" width="800">
 </center>
-**Board notes**
 
-No need to open the enclosure: the headphone jack on the EC-A3576JD4 case doubles as the MaskRom entry. Follow the steps above, insert a thin stick into the headphone jack to press and hold the key, then power on to enter MaskRom mode.
 </Accordion>
 
 </Accordions>

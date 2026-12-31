@@ -1,7 +1,6 @@
 {
-  "title": "Development Guide",
+  "title": "Software Development",
   "pages": [
-    "software_usage_guide.md",
-    "board_usage.md"
+    "linux"
   ]
 }

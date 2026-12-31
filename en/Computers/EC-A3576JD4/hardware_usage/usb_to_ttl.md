@@ -17,12 +17,6 @@ If you encounter the problem that TX and RX cannot input and output when using o
 
 </Callout>
 
-<Callout title="Note" type="warn">
-
-EC-A3576JD4 is an integrated host computer. The debug serial port is not directly exposed; you need to open the case to access the debug serial port on the internal motherboard (AIO-3576JD4).
-
-</Callout>
-
 
 AIO-3576JD4 serial port connection diagram:
 
@@ -144,3 +138,10 @@ AIO-3576JD4 uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-A3576JD4 Debug Serial [step]
+
+The EC-A3576JD4 does not expose a debug serial port on the enclosure. You need to open the host and connect an external USB to TTL serial module to the debug serial pin row on the mainboard for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

@@ -140,3 +140,28 @@ case '2':10.24s
 case '3':40.96s
 case 'e':enable wdt
 ```
+
+
+## EC-R3588SPC FD Watchdog [step]
+
+看门狗（watchdog）实际是一个定时器，启动之后会开始计时。系统或者软件需要在规定时间内与看门狗通信（俗称喂狗）重置计时，如果规定时间内没有喂狗，看门狗超时后会发出复位信号让主控复位，脱离卡死。
+
+RK3588S 的 watchdog 的 DTS 节点在 `kernel-5.10/arch/arm64/boot/dts/rockchip/rk3588s.dtsi` 文件中定义，watchdog 默认是关闭的，需在 DTS 文件中打开 wdt 节点方能使用：
+
+```
+&wdt{
+    status = "okay";
+};
+```
+
+内部看门狗的设备名称为 `/dev/watchdog`，用户可通过 `echo` 命令来控制该设备：
+
+```
+# 写入任意内容（大写字母'V'除外），开启看门狗，每 44 秒内需要写入一次（喂狗）
+echo A > /dev/watchdog
+
+# 开启看门狗，并且内核会每隔 22 秒自动喂一次狗
+echo V > /dev/watchdog
+```
+
+* [设备树手册](linux_dts_manual.md)

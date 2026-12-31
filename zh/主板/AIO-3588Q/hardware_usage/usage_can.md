@@ -117,3 +117,30 @@ cansend can0 123#1122334455667788
 #### CAN
 如果CAN的比特率1M建议修改CAN时钟到300M, 信号更稳定。低于1M比特率的, 时钟设置200M就可以。
 
+
+
+## EC-A3588Q CAN [step]
+
+EC-A3588Q 提供 1 路 CAN 接口。接线时 CAN_H 接 CAN_H，CAN_L 接 CAN_L。
+
+CAN 设备在系统中识别为 `can0`，通信测试命令如下：
+
+```
+# 关闭 can0 设备
+ip link set can0 down
+# 设置比特率为 250Kbps
+ip link set can0 type can bitrate 250000
+# 打开 can0 设备
+ip link set can0 up
+# 接收端执行 candump，阻塞等待报文
+candump can0
+# 发送端执行 cansend，发送报文
+cansend can0 123#1122334455667788
+```
+
+`candump`、`cansend` 工具包含在 SDK 中，也可以从 can-utils 获取。
+
+调试与验证说明：
+
+* 通信两端的比特率必须配置一致，否则会接收不到报文；可用 `ip -details link show can0` 查看 CAN 设备的详细配置与状态。
+* 若发送后接收不到报文，请检查总线 CAN_H 和 CAN_L 是否松动或者接反。

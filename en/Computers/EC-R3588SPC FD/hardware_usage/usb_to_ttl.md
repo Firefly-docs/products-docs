@@ -17,12 +17,6 @@ If you encounter the problem that TX and RX cannot input and output when using o
 
 </Callout>
 
-<Callout title="Note" type="warn">
-
-EC-R3588SPC-FD is an integrated host computer. The debug serial port is not directly exposed; you need to open the case to access the debug serial port on the internal motherboard (ROC-RK3588S-PC).
-
-</Callout>
-
 
 ROC-RK3588S-PC serial port connection diagram:
 
@@ -144,3 +138,16 @@ ROC-RK3588S-PC uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-R3588SPC Debug Serial [step]
+
+The EC-R3588SPC does not expose a debug serial port on the enclosure. You need to open the host to access the debug serial port on the carrier board and connect an external USB to TTL serial module for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).
+
+## EC-R3588SPC FD Debug Serial [step]
+
+The EC-R3588SPC-FD does not expose a debug serial port on the enclosure. You need to remove the top cover to access the debug serial port on the carrier board (ROC-RK3588S-PC) and connect an external USB to TTL serial module for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

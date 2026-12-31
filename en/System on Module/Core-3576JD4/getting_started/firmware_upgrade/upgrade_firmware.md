@@ -108,6 +108,11 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
     ### Loader mode
 
     #### Hardware way into Loader mode
+    <Callout title="EC-A3576JD4: Loader" type="warn">
+
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
+
+    </Callout>
 
     AIO-3576JD4 does not able to enter loader mode in hardware way.
 
@@ -167,7 +172,15 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-A3576JD4: MaskRom" type="warn">
+
+No disassembly is needed. Disconnect power. Insert a thin probe into the headphone jack, hold down the internal MaskRom button and apply power. Release after about three seconds.
+
+<img alt="MaskRom button location" src="../../../../../rk3576_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+Bare-board procedure:
 
 1. Disconnect the device from the power supply
 2. Press and hold the MaskRom key on Core-3576JD4 (shown in the picture below)
@@ -177,9 +190,6 @@ The operation steps are as follows:
 
 <img alt="" src="../../../../../rk3576_img/Core-3576JD4/upgrade_maskrom_key.jpg" width="800">
 </center>
-
-
-If the product comes with the case, you can press the MaskRom key through the headphone jack with a thin stick.
 
 
 At this point, the device should go into `MaskRom mode`.

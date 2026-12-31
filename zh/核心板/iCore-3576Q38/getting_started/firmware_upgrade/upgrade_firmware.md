@@ -101,6 +101,11 @@
     ### Loader模式
 
     #### 硬件方式进入Loader模式
+    <Callout title="CAM-3576Q38：Loader" type="warn">
+
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
+
+    </Callout>
 
     EXT-iCore-3576Q38 没有硬件进入 Loader 模式的办法。
 

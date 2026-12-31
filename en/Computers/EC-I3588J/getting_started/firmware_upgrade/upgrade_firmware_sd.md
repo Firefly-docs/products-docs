@@ -6,7 +6,7 @@ This article mainly introduced how to upgrade the firmware on the host to the SD
 
 ## Preparatory Tools [step]
 
-* ITX-3588J
+* ITX-3588J 
 * firmware
 * host computer
 * USB Card Reader 
@@ -17,7 +17,7 @@ This article mainly introduced how to upgrade the firmware on the host to the SD
  
 * Insert microSD card(Suggest using a card with a capacity of 32GB or less) into USB card reader and then into USB port of host computer 
 * Run SD_Firmware_Tool, check the "Upgrade Firmware" box and select the correct removable disk device
-* Choose firmware we want to upgrade into the ITX-3588J
+* Choose firmware we want to upgrade into the ITX-3588J 
 * Click  button `Create` to make it and wait until it is finshed
 
 

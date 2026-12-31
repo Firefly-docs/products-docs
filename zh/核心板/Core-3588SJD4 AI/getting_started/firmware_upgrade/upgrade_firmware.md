@@ -104,6 +104,11 @@
 
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-A3588SJD4 AI：Loader" type="warn">
+
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
+
+    </Callout>
 
     AIO-3588SJD4-AI 硬件上没有设计 recovery 按键，因此没有硬件进入 loader 模式的方法，请使用软件方式。
 
@@ -151,7 +156,15 @@
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-A3588SJD4 AI：MaskRom" type="warn">
+
+机壳未引出 MaskRom 键。先断电并打开机壳，按住图示板上的 MaskRom 键，再上电。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/EC-A3588SJD4-AI/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+裸板操作：
 
 1. 设备断开电源
 2. 按住 AIO-3588SJD4-AI 的 MaskRom 按键（如下图所示）

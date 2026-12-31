@@ -17,6 +17,7 @@
     "usage_sata.md",
     "usage_spi.md",
     "usage_uart.md",
-    "usage_watchdog.md"
+    "usage_watchdog.md",
+    "usage_sim.md"
   ]
 }

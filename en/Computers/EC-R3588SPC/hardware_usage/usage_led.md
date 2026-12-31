@@ -2,65 +2,33 @@
 
 ## Introduction [step]
 
-EC-R3588SPCThere is a three color LED light and two monochrome lights on the development board, as shown in the following table：
+There are 3 LEDs on the ROC-RK3588S-PC development board, as the following table shows:
 
-| LED     | Pin name  | Pin number |remarks|
-| ----    | ----      | ----       |----|
-| Blue    | GPIO1_D5  | 61         |Tricolor Led|
-| Red     | GPIO3_B2  | 106        |Tricolor Led|
-| Green   | GPIO3_C0  | 112        |Tricolor Led|
-| Ext Yellow（L2）    | GPIO3_B7  | 111         |Lower Monochrome Led work with Relay|
-| Ext Green（L1）    | GPIO3_C1  | 113        |Upper Monochrome Led|
-
-<center>
-
-<img alt="" src="../../../../rk3588_img/EC-R3588SPC/led_position_en.jpg" width="700">
-</center>
+| LED     | Pin name  | Pin number |
+| ----    | ----      | ----       |
+| Blue    | GPIO1_D5  | 61         | 
+| Red     | GPIO3_B2  | 106        | 
+| Green   | GPIO3_C0  | 112        |
 
 
 LEDs can be controlled by using the LED device subsystem or by directly operating GPIO.
 
 ## Controlling LEDs by device [step]
 
-Linux has its own LED subsystem for LED devices. In EC-R3588SPC, LEDs are configured as LED class devices.You can control them via `/sys/class/leds/`.
+Linux has its own LED subsystem for LED devices. In ROC-RK3588S-PC, LEDs are configured as LED class devices.You can control them via `/sys/class/leds/`.
 
-Tricolor led：
-*   Blue:  Turn on after the system powers on.
-*   Red:   defined by user.
-*   Green: defined by user.
+The default status of the three on-board leds are:
 
-Monochrome led：
-*   Ext Yellow : Relay work in indicator(Silk screen：L2)
-*   Ext Green : defined by user.  (Silk screen：L1)
+* Blue:   Turn on after the system powers on.
+* Red:    defined by user.
+* Green:  defined by user.
 
 
 You can change the behavior of each LED by using the echo command to write command to its brightness property:
 
-
-Tricolor led：
 ```
-echo 1 > sys/class/leds/\:power/brightness //Blue led on
-echo 0 > sys/class/leds/\:power/brightness //Blue led off
-```
-```
-echo 1 > sys/class/leds/\:user/brightness //Red led on
-echo 0 > sys/class/leds/\:user/brightness //Red led off
-```
-```
-echo 1 > sys/class/leds/\:user1/brightness //Green led on
-echo 0 > sys/class/leds/\:user1/brightness //Green led off
-```
-
-L1 Monochrome led：
-```
-echo 1 > /sys/class/leds/ext_led1/brightness //Ext Yellow led on
-echo 0 > /sys/class/leds/ext_led1/brightness //Ext Yellow led off
-```
-
-L2 Monochrome led：
-```
-echo 1 > /sys/class/leds/ext_led2/brightness //Ext Green led on
-echo 0 > /sys/class/leds/ext_led2/brightness //Ext Green led off
+# echo 0 >/sys/class/leds/firefly:blue:power/brightness  //Blue led off
+# echo 1 >/sys/class/leds/firefly:blue:power/brightness  //Blue led on
 ```
 
 
@@ -75,7 +43,7 @@ For more information, please read the document `leds-class.txt`.
 
 First of all, we need to know how many LED definition, while the corresponding property of the LED is.
 
-Define Tricolor led node in file `kernel/arch/arm64/boot/dts/rockchip/roc-rk3588s-pc.dtsi`：
+Define LED node in file `kernel/arch/arm64/boot/dts/rockchip/roc-rk3588s-pc.dtsi`：
 ```
 firefly_leds: leds {
     compatible = "gpio-leds";
@@ -105,32 +73,14 @@ firefly_leds: leds {
         pinctrl-0 = <&led_user1>;
     };
 };
-
 ```
-Define Monochrome led node in file `kernel/arch/arm64/boot/dts/rockchip/roc-rk3588s-pc-ext.dtsi` ：
-```
-&firefly_leds {
-               ext_yellow_led: ext_led1 {
-                       gpios = <&gpio3 RK_PB7 GPIO_ACTIVE_HIGH>;//yellow led
-                       pinctrl-names = "default";
-                       pinctrl-0 = <&led_user2>;
-               };
-
-               ext_green_led: ext_led2 {
-                       gpios = <&gpio3 RK_PC1 GPIO_ACTIVE_HIGH>;//green led
-                       pinctrl-names = "default";
-                       pinctrl-0 = <&led_user3>;
-               };
-};
-```
-
 
 
 Note: The value of `compatible` must match the one in `drivers/leds/leds-gpio.c`.
 
 ### Simple trigger LED
 
-It is a simple trigger mode to control LEDs, as follows on the default open yellow LED. And EC-R3588SPC's yellow LED will be turned on after boot.
+It is a simple trigger mode to control LEDs, as follows on the default open yellow LED. And ROC-RK3588S-PC's yellow LED will be turned on after boot.
 
 (1) Defined LED trigger In the `kernel/drivers/leds/trigger/led-firefly-demo.c` add the following:
 
@@ -179,7 +129,7 @@ Device Drivers
    --->LED Trigger support
       --->LED Timer Trigger
 ```
-Save the configuration and compile the kernel, the `kernel.img` burn EC-R3588SPC board. We can use the serial input command, you can see the blue light non-stop interval flashing.
+Save the configuration and compile the kernel, the `kernel.img` burn ROC-RK3588S-PC board. We can use the serial input command, you can see the blue light non-stop interval flashing.
 
 ```
 echo "timer" > /sys/class/leds/:user/trigger

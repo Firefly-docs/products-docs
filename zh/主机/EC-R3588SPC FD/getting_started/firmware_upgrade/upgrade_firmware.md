@@ -2,7 +2,7 @@
 
 ## 前言
 
-本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 EC-R3588SPC-FD 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
+本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 ROC-RK3588S-PC 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
 
 ## 准备工具 [step]
 * ROC-RK3588S-PC 开发板
@@ -104,24 +104,33 @@
 
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-R3588SPC / EC-R3588SPC FD：Loader" type="warn">
 
-    1. 设备断开电源
-    2. 用针状物捅住 EC-R3588SPC-FD 上的耳机孔位并保持
-    3. 设备插入电源上电
+    断电，连接 USB 升级线。用细杆从耳机孔按住内部按键，保持按下并接通电源，即可进入 Loader 模式。此孔位不是下文的 MaskRom 按键。
 
-    耳机孔位位置如下图所示：
+    <img alt="Loader 按键孔位" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+    </Callout>
+
+    连接设备并通过**RECOVERY**按键进入Loader升级模式步骤如下：
+
+    * 先断开电源适配器连接
+    * 使用 Type-C 数据线一端连接主机，一端连接开发板
 
     <center>
 
-    <img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
+    <img alt="" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_otg_interface.jpg" width="900">
     </center>
 
-    此时设备就会进入 Recovery 模式。
+    * 按住设备上的 RECOVERY （恢复）键并保持
 
     <center>
 
-    <img alt="" src="../../../../../rk3588_img/common/upgrade_maskrom_zh.png" width="800">
+    <img alt="" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_recovery_reset.jpg" width="800">
     </center>
+
+    * 接上电源
+    * 大约两秒钟后，松开 RECOVERY 键
 
 
     #### 软件方式进入Loader模式
@@ -167,7 +176,15 @@
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-R3588SPC / EC-R3588SPC FD：MaskRom" type="warn">
+
+先断电，按住下图红框内的板上 MaskRom 键，再上电。此操作需要能接触该按键；耳机孔用于进入 Loader，不用于此步骤。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_maskrom_key.png" width="480" />
+
+</Callout>
+
+裸板操作：
 
 
 
@@ -176,7 +193,7 @@
 可以按maskrom 按键，然后进行上电
 <center>
 
-<img alt="" src="../../../../../rk3588_img/EC-R3588SPC-FD/upgrade_maskrom_key.png" width="800">
+<img alt="" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_maskrom_key.png" width="800">
 </center>
 
 

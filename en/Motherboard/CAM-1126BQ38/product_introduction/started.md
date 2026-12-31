@@ -1,4 +1,4 @@
-[Specification](https://download.t-firefly.com/Spec/CoreBorads/ICORE-1126BQ38_ICORE-1126BJQ38_Specification_EN.pdf) | [Purchase](https://www.firefly.store/products/cam-1126bq38-38mm-ai-vision-motherboard) | [Downloads](https://community.t-firefly.com/en/doc/download/367)
+[Specification](https://download.t-firefly.com/Spec/Mainboards/CAM-1126BQ38_CAM-1126BJQ38_Specification_EN.pdf) | [Purchase](https://www.firefly.store/products/cam-1126bq38-38mm-ai-vision-motherboard) | [Downloads](https://community.t-firefly.com/en/doc/download/367)
 
 # Introduction
 

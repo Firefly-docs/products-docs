@@ -109,3 +109,34 @@ Please refer to the document `rtc.txt` for detailed instructions.
 
 **A1 :**  Check that the RTC battery is properly connected
 
+
+
+## EC-R3588SPC FD RTC [step]
+
+The EC-R3588SPC-FD uses the HYM8563 as the RTC (Real Time Clock). The HYM8563 is a low-power CMOS real-time clock/calendar chip. All addresses and data are transferred serially via the I2C bus interface, and it can count seconds, minutes, hours, weeks, days, months and years based on a 32.768kHz crystal. Driver reference: `kernel-5.10/drivers/rtc/rtc-hym8563.c`.
+
+Linux provides three user-space call interfaces, and the corresponding paths are (the device number is subject to the actual system):
+
+* SYSFS interface: /sys/class/rtc/rtc0/
+* PROCFS interface: /proc/driver/rtc
+* IOCTL interface: /dev/rtc0
+
+For example, check the current date and time of the RTC:
+
+```
+# cat /sys/class/rtc/rtc0/date
+2022-06-21
+# cat /sys/class/rtc/rtc0/time
+06:52:08
+```
+
+Set the power-on time, for example, power on after 120 seconds:
+
+```
+# Scheduled power-on after 120 seconds
+echo +120 > /sys/class/rtc/rtc0/wakealarm
+# Check the power-on time
+cat /sys/class/rtc/rtc0/wakealarm
+# Power off
+reboot -p
+```

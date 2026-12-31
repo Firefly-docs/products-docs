@@ -144,3 +144,4 @@ ROC-RK3588S-PC uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+

@@ -691,3 +691,52 @@ Video Port3: DISABLED
 ```
 
 一般如果遇到 HDMI/Display Port 无法显示的问题，都需要先执行上面的命令去看一下连接状态、edid 和分辨率是否正确。
+
+## EC-A3588Q 显示接口 [step]
+
+EC-A3588Q 提供多个显示输出接口和一路视频输入接口：
+
+* HDMI2.1：HDMI 输出接口，支持 HDMI2.1 协议，最高支持 7680x4320@60Hz（8K）输出。
+* USB-C（DP1.4）：Display Port 输出接口（软件节点 `dp0`），最高支持 7680x4320@30Hz 输出。
+* VGA：由 DP 转 VGA 芯片实现（软件节点 `dp1`），最高支持 1080p@60Hz 输出。
+* HDMI-IN：HDMI 输入接口，支持 HDMI2.0 协议，最高支持 4K@60fps 输入。
+
+RK3588 拥有四路 Video 输出端口（Port0 ~ Port3），每一个 Video 输出端口都绑定了固定的显示控制器（如 Port0 可以用于与 DP0、DP1、HDMI/eDP0 和 HDMI/eDP1 等显示控制器连接），各端口可输出的最大分辨率如下：
+
+* Port0 最大可以输出 7680x4320@60Hz
+* Port1 最大可以输出 4096x2304@60Hz
+* Port2 最大可以输出 4096x2304@60Hz
+* Port3 最大可以输出 1920x1080@60Hz
+
+多屏使用注意事项：RK3588 做 8K 输出时会同时占用 Port0 与 Port1 的资源。SDK 默认配置为 HDMI0（`hdmi0_in_vp0`）+ DP0（`dp0_in_vp2`）+ HDMI-IN，此配置下 HDMI2.1（8K）与 USB-C（DP1.4，4K@60Hz）可以同时正常输出；请勿将 DP0 改配到 vp1，否则 HDMI0 8K 输出时 DP0 显示会异常。
+
+HDMI-IN 的使用：Android 系统自带 **Live Tv** 和 **RockchipCamera2** 两个 APK，打开即可显示 HDMI-IN 的输入画面；Ubuntu 固件集成了测试脚本，直接运行 `/usr/local/bin/test_hdmirx.sh` 即可预览输入。
+
+### 调试手段
+
+* 在系统中设置分辨率：Android 在 `设置 -> 显示 -> HDMI -> 分辨率设置` 中调整分辨率。
+* 获取 HDMI/Display Port 的 edid（以 HDMI 为例）：
+
+```
+busybox hexdump /sys/class/drm/card0-HDMI-A-1/edid
+```
+
+* 获取 HDMI/Display Port 所支持的分辨率（以 HDMI 为例）：
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/modes
+```
+
+* 获取 HDMI/Display Port 的连接状态（以 HDMI 为例）：
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/status
+```
+
+* 获取系统中正在使用的 Video Portx（与所连接的显示控制器）信息：
+
+```
+cat /d/dri/0/summary
+```
+
+一般如果遇到 HDMI/Display Port 无法显示的问题，都需要先执行上面的命令查看连接状态、edid 和分辨率是否正确。

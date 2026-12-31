@@ -74,3 +74,27 @@ echo "firefly uart test..." > /dev/ttyS7   # Input string
 ```
 
 The final debugging serial port terminal can receive the string "firefly uart test..."
+
+
+## EC-A3588L UART (RS232 / RS485) [step]
+
+The AIO-3588L provides 2 RS232 interfaces and 1 RS485 interface externally. In the SDK of the AIO-3588L core board, the enabled serial ports are UART3, UART6, UART7 and UART8, and the corresponding software nodes are as follows (the mapping between the RS232/RS485 interfaces and each UART is subject to the actual system):
+
+```
+UART3:  /dev/ttyS3 (multiplexed with CAN1, configured as UART3 by default)
+UART6:  /dev/ttyS6
+UART7:  /dev/ttyS7
+UART8:  /dev/ttyS8
+```
+
+### Send and receive verification
+
+The simplest way of verification is to short-circuit the TX and RX pins of the serial port for a self-loopback test, and run the following commands on the debug serial or adb terminal (taking `/dev/ttyS7` as an example, the node is subject to the actual system):
+
+```
+busybox stty -echo -F /dev/ttyS7          # Turn off echo
+cat /dev/ttyS7 &                          # Get the input string of /dev/ttyS7 in the background
+echo "firefly uart test..." > /dev/ttyS7  # Send the string
+```
+
+The terminal will receive the string `firefly uart test...`. The RS232/RS485 can also be verified with the USB to serial adapter of the host computer: one end is connected to the host, and the other end is connected to the serial port of the development board. The sending and receiving methods are the same as above.

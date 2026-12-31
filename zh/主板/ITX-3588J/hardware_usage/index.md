@@ -17,3 +17,13 @@
 - [SPI 使用](usage_spi.md)
 - [UART 使用](usage_uart.md)
 - [Watchdog 使用](usage_watchdog.md)
+
+- [音频接口使用](usage_audio.md)
+
+
+- [SIM 卡使用](usage_sim.md)
+
+- [存储接口使用](usage_storage.md)
+
+
+- [USB 使用](usage_usb.md)

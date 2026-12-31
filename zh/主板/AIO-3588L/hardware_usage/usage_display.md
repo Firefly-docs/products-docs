@@ -508,3 +508,53 @@ Video Port3: DISABLED
 
 
 一般如果遇到 HDMI/Display Port 无法显示的问题，都需要先执行上面的命令去看一下连接状态、edid 和分辨率是否正确。
+
+## EC-A3588L 显示接口 [step]
+
+AIO-3588L 提供多个显示输出接口：
+
+* HDMI2.1：HDMI 输出接口（软件节点 `hdmi0`），支持 HDMI2.1 协议，最高支持 7680x4320@60Hz（8K）输出。
+* HDMI2.0：HDMI 输出接口（软件节点 `hdmi1`），支持 HDMI2.0 协议，最高支持 4096x2304@60Hz 输出。
+* Display Port1.4：Display Port 输出接口（软件节点 `dp0`），最高支持 7680x4320@30Hz 输出。
+* MIPI-DSI x2：两路 MIPI DSI 输出接口，最高可输出 4096x2304@60Hz（取决于连接的 Portx）。
+
+RK3588 拥有四路 Video 输出端口（Port0 ~ Port3），每一个 Video 输出端口都绑定了固定的显示控制器（如 Port0 可以用于与 DP0、DP1、HDMI/eDP0 和 HDMI/eDP1 等显示控制器连接），各端口可输出的最大分辨率如下：
+
+* Port0 最大可以输出 7680x4320@60Hz
+* Port1 最大可以输出 4096x2304@60Hz
+* Port2 最大可以输出 4096x2304@60Hz
+* Port3 最大可以输出 1920x1080@60Hz
+
+多屏使用注意事项：
+
+* 目前一个 Portx 在同一时间只能输出一种分辨率格式，如果多个不同分辨率的显示接口配置在同一个 Portx 上，同一时间只能使用其中一个。
+* RK3588 做 8K 输出时会同时占用 Port0 与 Port1 的资源。例如 HDMI0（接 Port0）做 8K 输出时，HDMI1（接 Port1）显示会异常；只有当 Port0 输出小于等于 4K@60Hz 时，Port1 才可以正常输出 4K@60Hz。
+
+### 调试手段
+
+* 在系统中设置分辨率：Android 在 `设置 -> 显示 -> HDMI -> 分辨率设置` 中调整分辨率。
+* 获取 HDMI/Display Port 的 edid（以 HDMI 为例）：
+
+```
+busybox hexdump /sys/class/drm/card0-HDMI-A-1/edid
+```
+
+* 获取 HDMI/Display Port 所支持的分辨率（以 HDMI 为例）：
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/modes
+```
+
+* 获取 HDMI/Display Port 的连接状态（以 HDMI 为例）：
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/status
+```
+
+* 获取系统中正在使用的 Video Portx（与所连接的显示控制器）信息：
+
+```
+cat /d/dri/0/summary
+```
+
+一般如果遇到 HDMI/Display Port 无法显示的问题，都需要先执行上面的命令查看连接状态、edid 和分辨率是否正确。

@@ -138,3 +138,10 @@ AIO-3588L uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-A3588L Debug Serial [step]
+
+The EC-A3588L does not expose a debug serial port on the enclosure. You need to open the host to access the debug serial port on the core board, and connect an external USB to TTL serial module for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

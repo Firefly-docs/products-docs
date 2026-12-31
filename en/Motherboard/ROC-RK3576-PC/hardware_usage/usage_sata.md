@@ -113,3 +113,8 @@ fio -filename=/dev/block/sda -direct=1 -iodepth 1 -thread -rw=write -ioengine=ps
 fio -filename=/dev/block/sda -direct=1 -iodepth 1 -thread -rw=read -ioengine=psync -bs=1M -size=200G -numjobs=30 -runtime=60 -group_reporting -name=mytes
 ```
 
+
+
+## EC-R3576PC Note [step]
+
+The EC-R3576PC default configuration does not include a SATA or PCIe storage device.

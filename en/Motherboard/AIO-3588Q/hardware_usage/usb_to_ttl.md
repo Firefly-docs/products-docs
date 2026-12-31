@@ -138,3 +138,10 @@ AIO-3588Q  uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-A3588Q Debug Serial [step]
+
+The EC-A3588Q does not expose a debug serial port on the enclosure. You need to open the host before you can access the debug serial port on the mainboard for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

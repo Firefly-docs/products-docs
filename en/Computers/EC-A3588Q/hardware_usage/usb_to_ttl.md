@@ -17,14 +17,8 @@ If you encounter the problem that TX and RX cannot input and output when using o
 
 </Callout>
 
-<Callout title="Note" type="warn">
 
-EC-A3588Q is an integrated host computer. The debug serial port is not directly exposed; you need to open the case to access the debug serial port on the internal motherboard (EC-A3588Q).
-
-</Callout>
-
-
-EC-A3588Q serial port connection diagram:
+AIO-3588Q  serial port connection diagram:
 
 <center>
 
@@ -34,7 +28,7 @@ EC-A3588Q serial port connection diagram:
 
 ## Serial Parameters [step]
 
-EC-A3588Q uses the following serial parameters:
+AIO-3588Q  uses the following serial parameters:
 
 - Baud rate: 1500000
 - Data bit: 8
@@ -144,3 +138,10 @@ EC-A3588Q uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-A3588Q Debug Serial [step]
+
+The EC-A3588Q does not expose a debug serial port on the enclosure. You need to open the host before you can access the debug serial port on the mainboard for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

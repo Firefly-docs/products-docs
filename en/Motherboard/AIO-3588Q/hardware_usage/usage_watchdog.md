@@ -146,3 +146,53 @@ case '2':10.24s
 case '3':40.96s
 case 'e':enable wdt
 ```
+
+
+## EC-A3588Q Watchdog [step]
+
+### Introduction
+
+The watchdog is actually a timer. After it is started, it begins to count. The system or software needs to communicate with the watchdog within the specified time (commonly known as feeding the dog) to reset the count, and so on repeatedly, so as to confirm that the system and software are running normally.
+
+If the dog is not fed within the specified time, the watchdog will time out, indicating that the system or application has fallen into a loop or is stuck. At this time, the watchdog will send a reset signal to reset the main control and get rid of the deadlock.
+
+### DTS Configuration
+
+The DTS node of the RK3588 watchdog is defined in the file `kernel-5.10/arch/arm64/boot/dts/rockchip/rk3588s.dtsi`:
+
+```
+wdt: watchdog@feaf0000 {
+    compatible = "snps,dw-wdt";
+    reg = <0x0 0xfeaf0000 0x0 0x100>;
+    clocks = <&cru TCLK_WDT0>, <&cru PCLK_WDT0>;
+    clock-names = "tclk", "pclk";
+    interrupts = <GIC_SPI 315 IRQ_TYPE_LEVEL_HIGH>;
+    status = "disabled";
+};
+```
+
+The watchdog is disabled by default. You need to enable the wdt node in the DTS file before using it:
+
+```
+&wdt{
+    status = "okay";
+};
+```
+
+### Usage
+
+The driver file of the watchdog is `kernel-5.10/drivers/watchdog/dw_wdt.c`. The device name of the internal watchdog is `/dev/watchdog`, and users can control the device with the `echo` command:
+
+```
+# Write any content (except the uppercase letter 'V') to enable the watchdog. It needs to be written once within every 44 seconds (feeding the dog)
+echo A > /dev/watchdog
+
+# Enable the watchdog, and the kernel will automatically feed the dog every 22 seconds
+echo V > /dev/watchdog
+```
+
+You can also control the watchdog through a program: after opening `/dev/watchdog` with `open`, the watchdog starts counting immediately. Use `ioctl` (`WDIOC_SETTIMEOUT`/`WDIOC_GETTIMEOUT`) to set and get the timeout, and loop `write` to feed the dog. Note that: when the user has not set the timeout, the driver will apply the default requested timeout of 30s; the driver maintains a preset timeout list internally, and will find a suitable time in the list as the final set timeout, so the final effective timeout is not necessarily equal to the time passed in by the application layer.
+
+Reference document: SDK/RKDocs (docs for Linux)/common/watchdog
+
+If the computer has an external hardware watchdog, a device file in the form of `wdt_XXX` will be generated under `/dev/` (which can be confirmed by `ls /dev/wdt_*`). Enabling and feeding the dog can be done by writing to the device file (whether it is supported is subject to the actual system).

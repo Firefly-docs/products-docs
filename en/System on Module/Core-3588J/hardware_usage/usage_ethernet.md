@@ -206,3 +206,21 @@ Android dual ethernet had intranet and outer net.
 	10 packets transmitted, 10 received, 0% packet loss, time 9015ms
 	rtt min/avg/max/mdev = 8.405/9.775/14.422/1.854 ms
 	```
+
+## EC-I3588J Ethernet [step]
+
+The ITX-3588J provides 2 RJ45 network ports (support 1Gbps), corresponding to the `eth0` and `eth1` devices in the system (the device numbers are subject to the actual system).
+
+After the network ports are connected to the network, you can view the IP addresses through the debug serial port or adb:
+
+```
+ifconfig eth0
+ifconfig eth1
+```
+
+Connectivity test:
+
+```
+ping -I eth0 -c 10 www.baidu.com
+ping -I eth1 -c 10 168.168.4.168
+```

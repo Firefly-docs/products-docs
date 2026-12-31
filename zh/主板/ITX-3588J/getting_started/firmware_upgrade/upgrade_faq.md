@@ -168,7 +168,15 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-I3588J：MaskRom" type="warn">
+
+机壳未引出 MaskRom 键。先断电并打开机壳，按住主板上的 BOOT 键，再上电。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/EC-I3588J/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+裸板操作：
 
 
 1. 设备断开电源

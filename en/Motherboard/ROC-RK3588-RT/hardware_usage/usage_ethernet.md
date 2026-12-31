@@ -156,3 +156,30 @@ vcc3v3_pcie20_eth0: vcc3v3-pcie20-eth0 {
 	10 packets transmitted, 10 received, 0% packet loss, time 9013ms
 	rtt min/avg/max/mdev = 9.265/13.262/41.757/9.562 ms
 	```
+
+
+## EC-R3588RT Ethernet [step]
+
+The EC-R3588RT provides 3 RJ45 Ethernet ports: 2 Gigabit ports and 1 2.5G port. The 2.5G port supports jumbo frames, and features high bandwidth and low latency. Each port is recognized as an `ethX` device in the system (the number is subject to the actual system).
+
+### View IP address and connectivity test
+
+After the Ethernet ports are connected to the network, you can view the IP addresses through the debug serial port or adb:
+
+```
+ifconfig eth0
+ifconfig eth1
+```
+
+Connectivity test:
+
+```
+ping -I eth0 -c 10 www.baidu.com
+ping -I eth1 -c 10 168.168.4.168
+```
+
+On Linux, you can also use `ip addr` or `ifconfig` to check the port status and IP addresses.
+
+## EC-R3588RT 2G5 Ethernet [step]
+
+In addition, the EC-R3588RT_2G5 also provides 4 x 2.5G Ethernet ports through PCIe expansion, suitable for multi-port wired network access scenarios.

@@ -115,6 +115,11 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
     </center>
 
     #### Hardware way into Loader mode
+    <Callout title="EC-A3588JD4: Loader" type="warn">
+
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
+
+    </Callout>
 
     AIO-3588JD4 There is no recovery button reserved on the hardware, so there is no hardware way to enter Loader mode.
 
@@ -166,7 +171,15 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-A3588JD4: MaskRom" type="warn">
+
+Disconnect power. Use a thin probe to hold down the button at the indicated MaskRom access hole, then apply power. Do not short the bare-board test points.
+
+<img alt="MaskRom button location" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+Bare-board procedure:
 
 
 1. Disconnect the device from the power supply

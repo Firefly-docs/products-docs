@@ -17,6 +17,10 @@
     "usage_sata.md",
     "usage_spi.md",
     "usage_uart.md",
-    "usage_watchdog.md"
+    "usage_watchdog.md",
+    "usage_audio.md",
+    "usage_sim.md",
+    "usage_storage.md",
+    "usage_usb.md"
   ]
 }

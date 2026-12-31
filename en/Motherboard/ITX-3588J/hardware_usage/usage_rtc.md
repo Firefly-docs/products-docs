@@ -110,3 +110,4 @@ Please refer to the document `rtc.txt` for detailed instructions.
 
 **A1 :**  Check that the RTC battery is properly connected
 
+

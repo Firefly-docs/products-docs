@@ -2,16 +2,16 @@
 
 ## 前言
 
-本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 EC-A3588Q 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
+本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 iCore-3588Q 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
 
 ## 准备工具 [step]
-* EC-A3588Q 开发板
-* [固件](https://community.t-firefly.com/doc/download/202)
+* AIO-3588Q  开发板
+* [固件](https://community.t-firefly.com/doc/download/181)
 * 主机
 * 良好的 Type-C 数据线
 
 ## 准备固件 [step]
-固件可以通过编译SDK获得，也可以通过[资源下载](https://community.t-firefly.com/doc/download/202)处下载公版固件（统一固件）。固件文件一般有两种：
+固件可以通过编译SDK获得，也可以通过[资源下载](https://community.t-firefly.com/doc/download/181)处下载公版固件（统一固件）。固件文件一般有两种：
 
 * 单个统一固件
 
@@ -35,7 +35,7 @@
     ### Windows操作系统
     * 安装RK USB驱动
 
-    下载 [Release_DriverAssistant.zip](https://community.t-firefly.com/doc/download/202)，解压，然后运行里面的 DriverInstall.exe 。为了所有设备都使用更新的驱动，请先选择`驱动卸载`，然后再选择`驱动安装`。
+    下载 [Release_DriverAssistant.zip](https://community.t-firefly.com/doc/download/181)，解压，然后运行里面的 DriverInstall.exe 。为了所有设备都使用更新的驱动，请先选择`驱动卸载`，然后再选择`驱动安装`。
     <center>
 
     ![](../../../../../rk3588_img/common/upgrade_firmware_install_rk_usb.jpg)
@@ -50,7 +50,7 @@
 
     </Callout>
 
-    也可以单独下载 [AndroidTool](https://community.t-firefly.com/doc/download/202)，解压，运行 `RKDevTool_Release_v2.xx` 目录里面的 `RKDevTool.exe`（注意，如果是 Windows 7/8,需要按鼠标右键，选择以管理员身份运行），如下图：
+    也可以单独下载 [AndroidTool](https://community.t-firefly.com/doc/download/181)，解压，运行 `RKDevTool_Release_v2.xx` 目录里面的 `RKDevTool.exe`（注意，如果是 Windows 7/8,需要按鼠标右键，选择以管理员身份运行），如下图：
 
     <center>
 
@@ -61,9 +61,9 @@
   <CodeBlockTab value="Linux">
     ### Linux操作系统
     Linux 下无须安装设备驱动
-    * [Linux_Upgrade_Tool](https://community.t-firefly.com/doc/download/202)工具
+    * [Linux_Upgrade_Tool](https://community.t-firefly.com/doc/download/181)工具
 
-    下载 [Linux_Upgrade_Tool](https://community.t-firefly.com/doc/download/202), 并按以下方法安装到系统中，方便调用：
+    下载 [Linux_Upgrade_Tool](https://community.t-firefly.com/doc/download/181), 并按以下方法安装到系统中，方便调用：
 
     ```
     unzip Linux_Upgrade_Tool_xxxx.zip
@@ -74,9 +74,9 @@
     ```
 
 
-    * [Linux_adb_fastboot](https://community.t-firefly.com/doc/download/202)工具
+    * [Linux_adb_fastboot](https://community.t-firefly.com/doc/download/181)工具
 
-    下载 [Linux_adb_fastboot](https://community.t-firefly.com/doc/download/202), 并按以下方法安装到系统中，方便调用：
+    下载 [Linux_adb_fastboot](https://community.t-firefly.com/doc/download/181), 并按以下方法安装到系统中，方便调用：
 
     ```
     sudo mv adb /usr/local/bin
@@ -104,8 +104,31 @@
 
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-A3588Q：Loader" type="warn">
 
-    EC-A3588Q 整机外壳上没有预留 recovery 按键，所以没有硬件进入 Loader 模式的办法。
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
+
+    </Callout>
+
+    连接设备并通过**RECOVERY**按键进入Loader升级模式步骤如下：
+
+    * 先断开电源适配器连接
+    * 使用 Type-C 数据线一端连接主机，一端连接开发板
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/iCore-3588Q/upgrade_otg_interface.jpg" width="900">
+    </center>
+
+    * 按住设备上的 RECOVERY （恢复）键并保持
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/iCore-3588Q/upgrade_recovery_reset.jpg" width="800">
+    </center>
+
+    * 接上电源
+    * 大约两秒钟后，松开 RECOVERY 键
 
 
     #### 软件方式进入Loader模式
@@ -151,24 +174,38 @@
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-A3588Q：MaskRom" type="warn">
 
+先断电，用细杆按住图示 MaskRom 孔位内的按键，再上电。无需按裸板上的按键或短接测试点。
 
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/EC-A3588Q/EC-3588Q_MASKROM.png" width="480" />
 
+</Callout>
 
+裸板操作：
 
 
 1. 设备断开电源
-2. 用针状物捅住 EC-A3588Q 上的 MaskRom 触点/孔位并保持
+2. 按住 AIO-3588Q  的 MaskRom 按键或者使用镊子短接 iCore-3588Q 上的两个测试点（均如下图所示）
 3. 设备插入电源上电
+此时设备就会进入 MaskRom 模式。
 
-MaskRom 触点/孔位位置如下图所示：
 
 
+* 以下为 AIO-3588Q  上相应的按键  
 <center>
 
-<img alt="" src="../../../../../rk3588_img/EC-A3588Q/EC-3588Q_MASKROM.png" width="400">
+<img alt="" src="../../../../../rk3588_img/iCore-3588Q/upgrade_maskrom_test_points_key.jpg" width="800">
 </center>
+  
+  
+* 以下为 iCore-3588Q 上的两个测试点  
+<center>
+
+<img alt="" src="../../../../../rk3588_img/iCore-3588Q/upgrade_maskrom_test_points_core.jpg" width="800">
+</center>
+
+
 
 
 

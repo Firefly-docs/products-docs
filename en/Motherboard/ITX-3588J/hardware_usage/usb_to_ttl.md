@@ -138,3 +138,10 @@ ITX-3588J  uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-I3588J Debug Serial [step]
+
+The ITX-3588J does not expose a debug serial port on the enclosure. You need to open the chassis before you can access the debug serial port on the mainboard, and connect an external USB to TTL serial module for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

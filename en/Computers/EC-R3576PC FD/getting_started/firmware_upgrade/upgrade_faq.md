@@ -169,15 +169,23 @@ If the "Enter Loader mode" operation has been performed, but the burning tool st
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-R3576PC / EC-R3576PC FD: MaskRom" type="warn">
 
-1. Disconnect the device from the power supply and open the enclosure
-2. Press and hold the MaskRom key on the mainboard (shown in the picture below)
-3. Keep holding the key and plug in the power supply, release after about 3 seconds
+There is no external MaskRom button. Disconnect power and open the enclosure. Hold down the MaskRom button on the board shown below and apply power.
+
+<img alt="MaskRom button location" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+Bare-board procedure:
+
+1. Disconnect the device from the power supply
+2. Press and hold the MaskRom key on ROC-RK3576-PC (shown in the picture below)
+3. Plug in the power supply, keep holding the key for about 3 seconds and then release it
 
 <center>
 
-<img alt="" src="../../../../../rk3576_img/EC-R3576PC-FD/upgrade_maskrom_key.jpg" width="800">
+<img alt="" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_maskrom_key.jpg" width="800">
 </center>
 
 
@@ -187,9 +195,7 @@ At this point, the device should go into `MaskRom mode`.
 
 <img alt="" src="../../../../../rk3576_img/common/upgrade_maskrom_zh.png" width="800">
 </center>
-**Board notes**
 
-The EC-R3576PC-FD enclosure exposes neither a MaskRom key nor a hole. Open the case, press and hold the MaskRom key on the mainboard (same as ROC-RK3576-PC, see the figure above), then power on and release the key after a few seconds.
 </Accordion>
 
 </Accordions>

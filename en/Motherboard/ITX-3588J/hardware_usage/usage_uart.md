@@ -107,3 +107,41 @@ echo "firefly RS485 test..." > /dev/ttyUSB0
 ```
 
 The development board debugs the serial terminal to receive the string "firefly RS485 test..."
+
+## EC-I3588J UART (RS232 / RS485) [step]
+
+The ITX-3588J provides 1 RS232 interface and 1 RS485 interface. RS232 is expanded from the main control UART0 (shared with UART0 through jumpers, select one of them), and RS485 is expanded from the main control UART1 (shared with UART1 through jumpers, select one of them). The DTS configuration is located in `kernel-5.10/arch/arm64/boot/dts/rockchip/rk3588-firefly-itx-3588j.dtsi`. It is recommended to use the official FC10 to DB9 serial cable for RS232 and RS485. The pin order of serial cables from different manufacturers may be different, which will cause the serial port communication to fail.
+
+The software nodes corresponding to each hardware interface (subject to the actual system):
+
+```
+RS232:  /dev/ttyS0
+RS485:  /dev/ttyS1
+```
+
+### Send and receive verification
+
+Take RS485 (`/dev/ttyS1`) as an example, use the USB to serial adapter of the host computer to connect to the device (the adapter node on the host side is subject to the actual one, such as `/dev/ttyUSB0`).
+
+The device sends, and the host receives:
+
+```
+# Run on the host terminal first
+cat /dev/ttyUSB0
+# Run on the debug serial terminal of the device
+echo "firefly RS485 test..." > /dev/ttyS1
+```
+
+The host terminal will receive the string `firefly RS485 test...`.
+
+The host sends, and the device receives:
+
+```
+# Run on the debug serial terminal of the device first
+busybox stty -echo -F /dev/ttyS1       # Turn off echo
+cat /dev/ttyS1
+# Run on the host terminal
+echo "firefly RS485 test..." > /dev/ttyUSB0
+```
+
+The debug serial terminal of the device will receive the string `firefly RS485 test...`. The verification method of RS232 is the same; just replace the node with the corresponding `/dev/ttyS0`.

@@ -114,3 +114,4 @@ The receiving end only successfully received the message once, and then no longe
 
 If the bitrate of CAN is 1M, it is recommended to modify the CAN clock rate to 300M to make the signal more stable. If the bitrate is lower than 1M, the clock rate can be set to 200M.
 
+

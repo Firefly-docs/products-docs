@@ -90,3 +90,42 @@ echo "firefly RS485 test..." > /dev/ttyUSB0
 ```
 
 开发板调试串口终端即可接收到字符串 "firefly RS485 test..."
+
+## EC-A3588Q UART（RS232 / RS485） [step]
+
+EC-A3588Q 提供 2 个 RS232 接口（RS232_0、RS232_1）和 1 个 RS485 接口。其中 RS232_0 由主控 UART0 扩展，RS232_1 由主控 UART5 扩展，RS485 由主控 UART1 扩展。推荐使用官方 FC10 转 DB9 串口线，不同厂商的串口线线序可能不同，会导致串口无法通信。
+
+各硬件接口对应的软件节点：
+
+```
+RS232_0:  /dev/ttyS0
+RS232_1:  /dev/ttyS5
+RS485:    /dev/ttyS1
+```
+
+### 收发验证
+
+以 RS485（`/dev/ttyS1`）为例，使用主机的 USB 转串口适配器连接开发板（主机端适配器节点以实际为准，如 `/dev/ttyUSB0`）。
+
+开发板发送，主机接收：
+
+```
+# 主机终端先执行
+cat /dev/ttyUSB0
+# 开发板调试串口终端执行
+echo "firefly RS485 test..." > /dev/ttyS1
+```
+
+主机终端即可接收到字符串 `firefly RS485 test...`。
+
+主机发送，开发板接收：
+
+```
+# 开发板调试串口终端先执行
+busybox stty -echo -F /dev/ttyS1       # 关闭回显
+cat /dev/ttyS1
+# 主机终端执行
+echo "firefly RS485 test..." > /dev/ttyUSB0
+```
+
+开发板调试串口终端即可接收到字符串 `firefly RS485 test...`。RS232_0、RS232_1 的验证方法同理，将节点换成对应的 `/dev/ttyS0`、`/dev/ttyS5` 即可。

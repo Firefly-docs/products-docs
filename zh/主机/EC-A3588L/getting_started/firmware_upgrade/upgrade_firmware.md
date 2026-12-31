@@ -2,7 +2,7 @@
 
 ## 前言
 
-本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 EC-A3588L 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
+本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 Core-3588L 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
 
 ## 准备工具 [step]
 * AIO-3588L 开发板
@@ -104,8 +104,32 @@
 
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-A3588L：Loader" type="warn">
 
-    EC-A3588L 整机外壳上没有预留 recovery 按键，所以没有硬件进入 Loader 模式的办法。
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
+
+    </Callout>
+
+    连接设备并通过**RECOVERY**按键进入Loader升级模式步骤如下：
+
+    * 先断开电源适配器连接
+    * 使用 Type-C 数据线一端连接主机，一端连接开发板
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/Core-3588L/upgrade_otg_interface.jpg" width="900">
+    </center>
+
+    * 按住设备上的 RECOVERY （恢复）键并保持
+    * 硬件版本不同，按键位置可能略有不同，请以实际丝印为准
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/Core-3588L/upgrade_recovery_reset.png" width="800">
+    </center>
+
+    * 接上电源
+    * 大约两秒钟后，松开 RECOVERY 键
 
 
     #### 软件方式进入Loader模式
@@ -151,23 +175,24 @@
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-A3588L：MaskRom" type="warn">
+
+先断电，用细杆按住图示 MaskRom 孔位内的按键，再上电。无需按裸板上的按键或短接测试点。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+裸板操作：
 
 
 
 
 
-
-1. 设备断开电源
-2. 用针状物捅住 EC-A3588L 上的 MaskRom 触点/孔位并保持
-3. 设备插入电源上电
-
-MaskRom 触点/孔位位置如下图所示：
-
-
+可以按maskrom 按键，然后进行上电
 <center>
 
-<img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
+<img alt="" src="../../../../../rk3588_img/Core-3588L/upgrade_maskrom_key.png" width="800">
 </center>
 
 

@@ -4,7 +4,7 @@
 
 <Accordion title="Q：设备有哪些启动模式？" type="single" id="rk_upgrade_faq_boot_mode">
 
-**A：** EC-R3576PC 有三种启动模式：
+**A：** ROC-RK3576-PC 有三种启动模式：
 
 * Normal 模式
 * Loader 模式
@@ -173,15 +173,23 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 </Callout>
 
-操作步骤如下：
+<Callout title="EC-R3576PC / EC-R3576PC FD：MaskRom" type="warn">
 
-1. 设备断开电源，拆开整机外壳
-2. 按住主板上的 MaskRom 按键（如下图所示）
-3. 保持按键并插入电源上电，约 3 秒后松开
+机壳未引出 MaskRom 键。先断电并打开机壳，按住图示板上的 MaskRom 键，再上电。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+裸板操作：
+
+1. 设备断开电源
+2. 按住 ROC-RK3576-PC 的 MaskRom 按键（如下图所示）
+3. 设备插入电源上电，保持按键约 3 秒后松开
 
 <center>
 
-<img alt="" src="../../../../../rk3576_img/EC-R3576PC/upgrade_maskrom_key.jpg" width="800">
+<img alt="" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_maskrom_key.jpg" width="800">
 </center>
 
 
@@ -191,9 +199,7 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 <img alt="" src="../../../../../rk3576_img/common/upgrade_maskrom_zh.png" width="800">
 </center>
-**板级说明**
 
-EC-R3576PC 整机外壳上没有引出 MaskRom 按键和孔位，需要拆开主机后，按住主板上的 MaskRom 按键（见上文图片）再上电，几秒后松开按键。
 </Accordion>
 
 </Accordions>

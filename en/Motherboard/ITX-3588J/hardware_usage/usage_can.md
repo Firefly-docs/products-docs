@@ -118,3 +118,30 @@ The receiving end only successfully received the message once, and then no longe
 
 If the bitrate of CAN is 1M, it is recommended to modify the CAN clock rate to 300M to make the signal more stable. If the bitrate is lower than 1M, the clock rate can be set to 200M.
 
+
+
+## EC-I3588J CAN [step]
+
+The ITX-3588J provides 1 CAN interface (added in V1.1 version; the H and L markings are reversed in V1.1, and the silkscreen is correct for V1.2 and subsequent versions. Please check the terminal silkscreen before wiring). When wiring, connect CAN_H to CAN_H and CAN_L to CAN_L.
+
+The CAN device is recognized as `can0` in the system. The communication test commands are as follows:
+
+```
+# Shut down the can0 device
+ip link set can0 down
+# Set the bitrate to 250Kbps
+ip link set can0 type can bitrate 250000
+# Bring up the can0 device
+ip link set can0 up
+# Run candump on the receiving end, blocking and waiting for frames
+candump can0
+# Run cansend on the sending end to send a frame
+cansend can0 123#1122334455667788
+```
+
+The `candump` and `cansend` tools are included in the SDK, and can also be obtained from can-utils.
+
+Debugging and verification notes:
+
+* The bitrates of both communication ends must be configured to be the same, otherwise no frames can be received; you can use `ip -details link show can0` to view the detailed configuration and status of the CAN device.
+* If no frames are received after sending, please check whether the bus CAN_H and CAN_L are loose or reversed.

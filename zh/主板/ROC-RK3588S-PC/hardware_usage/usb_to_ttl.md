@@ -138,3 +138,16 @@ ROC-RK3588S-PC 使用以下串口参数：
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-R3588SPC 调试串口 [step]
+
+EC-R3588SPC 整机未引出调试串口接口，需要拆开主机后接入底板上的调试串口并外接 USB 转 TTL 串口模块进行调试。
+
+调试串口的连接方式与使用方法详见：[调试串口](usb_to_ttl.md)。
+
+## EC-R3588SPC FD 调试串口 [step]
+
+EC-R3588SPC-FD 整机未引出调试串口接口，需要拆下上盖后接入底板（ROC-RK3588S-PC）上的调试串口，并外接 USB 转 TTL 串口模块进行调试。
+
+调试串口的连接方式与使用方法详见：[调试串口](usb_to_ttl.md)。

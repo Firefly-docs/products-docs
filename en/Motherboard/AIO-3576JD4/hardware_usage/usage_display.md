@@ -22,3 +22,15 @@ If you need other display interfaces while designing your own motherboard, you c
 kernel/arch/arm64/boot/dts/rockchip/rk3576-firefly-roc-rk3576-pc.dtsi
 kernel/arch/arm64/boot/dts/rockchip/rk3576-firefly-roc-rk3576-pc-mipi101-M101014-BE45-A1.dts
 ```
+
+## EC-A3576JD4 Display Interface [step]
+
+The AIO-3576JD4 provides 1 HDMI display output interface, which supports the HDMI2.1 protocol with a maximum resolution of 4K@120Hz.
+
+If the HDMI display fails, first run the following commands to check whether the connection status, edid and resolution are correct:
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/status
+busybox hexdump /sys/class/drm/card0-HDMI-A-1/edid
+cat /sys/class/drm/card0-HDMI-A-1/modes
+```

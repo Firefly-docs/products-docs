@@ -129,3 +129,30 @@ CAN时钟频率修改方法参考如下：
     ip -d link show can1
     ```
 
+
+
+## EC-A3576JD4 CAN [step]
+
+AIO-3576JD4 提供 1 路 CAN 接口（凤凰端子座）。接线时 CAN_H 接 CAN_H，CAN_L 接 CAN_L。
+
+CAN 设备在系统中识别为 `can0`，通信测试命令如下：
+
+```
+# 关闭 can0 设备
+ip link set can0 down
+# 设置比特率为 250Kbps
+ip link set can0 type can bitrate 250000
+# 打开 can0 设备
+ip link set can0 up
+# 接收端执行 candump，阻塞等待报文
+candump can0
+# 发送端执行 cansend，发送报文
+cansend can0 123#1122334455667788
+```
+
+`candump`、`cansend` 工具包含在 SDK 中，也可以从 can-utils 获取（Ubuntu 系统可使用 `apt update && apt install can-utils` 安装）。
+
+调试与验证说明：
+
+* 通信两端的比特率必须配置一致，否则会接收不到报文；可用 `ip -details link show can0` 查看 CAN 设备的详细配置与状态。
+* 若发送后接收不到报文，请检查总线 CAN_H 和 CAN_L 是否松动或者接反。

@@ -140,3 +140,15 @@ test_battery-charging test_battery-full test_battery-charging-blink-full-solid
 test_usb-online mmc0 [timer] heartbeat backlight default-on ir-user-click mmc1 
 rfkill0 tcpm-source-psy-6-0022-online rfkill1 rfkill2
 ```
+
+
+## EC-R3576PC LED [step]
+
+EC-R3576PC 提供 3 个 LED（一个三色灯，两个单色灯）。LED 以设备的形式定义在 `/sys/class/leds/` 目录下，用户可以通过写 `brightness` 控制亮灭，例如：
+
+```
+echo 1 > /sys/class/leds/extuser/brightness # 点亮下层单色灯(L2)
+echo 0 > /sys/class/leds/extuser/brightness # 熄灭下层单色灯(L2)
+```
+
+具体设备名以系统中 `ls /sys/class/leds/` 的实际输出为准。

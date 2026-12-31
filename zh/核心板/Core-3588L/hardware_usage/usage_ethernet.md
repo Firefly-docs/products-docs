@@ -111,3 +111,25 @@
     10 packets transmitted, 10 received, 0% packet loss, time 9013ms
     rtt min/avg/max/mdev = 9.265/13.262/41.757/9.562 ms
     ```
+
+## EC-A3588L 以太网 [step]
+
+AIO-3588L 提供 2 个 RJ45 千兆网口，对应系统中的 `eth0`、`eth1` 两个设备。
+
+### 查看 IP 地址与连通性测试
+
+网口接入网络后，可以通过调试串口或者 adb 查看 IP 地址：
+
+```
+ifconfig eth0
+ifconfig eth1
+```
+
+连通性测试：
+
+```
+ping -I eth0 -c 10 www.baidu.com
+ping -I eth1 -c 10 168.168.4.168
+```
+
+目标 IP 请根据实际网络环境修改。Linux 系统下可通过 `ip addr` 或 `ifconfig` 查看网口状态与 IP 地址；Android 系统下双网口的内外网主副关系以实际系统为准。

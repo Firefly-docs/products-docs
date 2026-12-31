@@ -2,7 +2,7 @@
 
 ## 前言
 
-本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 EC-A3588SJD4-AI 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
+本文介绍了如何将主机上的固件，通过 Type-C 数据线烧录到 Core-3588SJD4-AI 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
 
 ## 准备工具 [step]
 * AIO-3588SJD4-AI 开发板
@@ -104,8 +104,13 @@
 
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-A3588SJD4 AI：Loader" type="warn">
 
-    EC-A3588SJD4-AI 整机外壳上没有预留 recovery 按键，所以没有硬件进入 Loader 模式的办法。
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
+
+    </Callout>
+
+    AIO-3588SJD4-AI 硬件上没有设计 recovery 按键，因此没有硬件进入 loader 模式的方法，请使用软件方式。
 
 
     #### 软件方式进入Loader模式
@@ -151,24 +156,26 @@
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-A3588SJD4 AI：MaskRom" type="warn">
 
+机壳未引出 MaskRom 键。先断电并打开机壳，按住图示板上的 MaskRom 键，再上电。
 
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/EC-A3588SJD4-AI/upgrade_maskrom_key.jpg" width="480" />
 
+</Callout>
 
-
+裸板操作：
 
 1. 设备断开电源
-2. 用针状物捅住 EC-A3588SJD4-AI 上的 MaskRom 触点/孔位并保持
+2. 按住 AIO-3588SJD4-AI 的 MaskRom 按键（如下图所示）
 3. 设备插入电源上电
-
-MaskRom 触点/孔位位置如下图所示：
-
 
 <center>
 
-<img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
+![](../../../../../rk3588_img/Core-3588SJD4-AI/maskrom_key.jpg)
 </center>
+
+
 
 
 

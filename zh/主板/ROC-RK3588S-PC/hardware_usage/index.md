@@ -8,8 +8,17 @@
 - [Ethernet 使用](usage_ethernet.md)
 - [GPIO 使用](usage_gpio.md)
 - [LED 使用](usage_led.md)
+- [Relay 使用](usage_relay.md)
+- [DIN 使用](usage_din.md)
 - [PWM 使用](usage_pwm.md)
 - [RTC 使用](usage_rtc.md)
 - [SATA 使用](usage_sata.md)
 - [UART 使用](usage_uart.md)
 - [Watchdog 使用](usage_watchdog.md)
+
+
+
+- [SIM 卡使用](usage_sim.md)
+
+
+

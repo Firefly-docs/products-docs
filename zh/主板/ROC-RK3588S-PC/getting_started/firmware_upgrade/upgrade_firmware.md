@@ -104,6 +104,13 @@
 
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-R3588SPC / EC-R3588SPC FD：Loader" type="warn">
+
+    断电，连接 USB 升级线。用细杆从耳机孔按住内部按键，保持按下并接通电源，即可进入 Loader 模式。此孔位不是下文的 MaskRom 按键。
+
+    <img alt="Loader 按键孔位" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+    </Callout>
 
     连接设备并通过**RECOVERY**按键进入Loader升级模式步骤如下：
 
@@ -169,7 +176,15 @@
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-R3588SPC / EC-R3588SPC FD：MaskRom" type="warn">
+
+先断电，按住下图红框内的板上 MaskRom 键，再上电。此操作需要能接触该按键；耳机孔用于进入 Loader，不用于此步骤。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_maskrom_key.png" width="480" />
+
+</Callout>
+
+裸板操作：
 
 
 

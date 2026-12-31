@@ -2,7 +2,7 @@
 
 ## 前言
 
-本文介绍了如何将主机上的固件，通过Type-C 数据线烧录到 EC-A3576JD4 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
+本文介绍了如何将主机上的固件，通过Type-C 数据线烧录到 Core-3576JD4 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
 
 ## 准备工具 [step]
 * AIO-3576JD4 开发板
@@ -101,6 +101,11 @@
     ### Loader模式
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-A3576JD4：Loader" type="warn">
+
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
+
+    </Callout>
 
     AIO-3576JD4 没有硬件进入 Loader 模式的办法。
 
@@ -112,6 +117,12 @@
     reboot loader
     ```
 
+    另外需要检查板子上的这个拨码开关是否在 1 的位置，如果不是，请拨到 1
+
+    <center>
+
+    ![](../../../../../rk3576_img/Core-3576JD4/upgrade_otg_interface_switch.png)
+    </center>
 
     #### 查看Loader模式
     如何确定板子是否进入Loader模式，我们可以通过工具去查看
@@ -154,17 +165,23 @@
 
 </Callout>
 
-操作步骤如下：
+<Callout title="EC-A3576JD4：MaskRom" type="warn">
+
+无需拆机。先断电，用细杆从耳机孔按住内部的 MaskRom 键，保持按下并上电，约 3 秒后松开。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3576_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+裸板操作：
 
 1. 设备断开电源
-2. 用小棍子伸入整机外壳上的耳机孔，按住内部的 MaskRom 按键并保持
-3. 设备插入电源上电，约 3 秒后松开
-
-MaskRom 耳机孔位置如下图所示：
+2. 按住 Core-3576JD4 的 MaskRom 按键（如下图所示）
+3. 设备插入电源上电，保持按键约 3 秒后松开
 
 <center>
 
-<img alt="" src="../../../../../rk3576_img/common/upgrade_hole.png" width="150">
+<img alt="" src="../../../../../rk3576_img/Core-3576JD4/upgrade_maskrom_key.jpg" width="800">
 </center>
 
 

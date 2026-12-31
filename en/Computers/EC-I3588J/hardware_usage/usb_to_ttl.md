@@ -17,14 +17,8 @@ If you encounter the problem that TX and RX cannot input and output when using o
 
 </Callout>
 
-<Callout title="Note" type="warn">
 
-EC-I3588J is an integrated host computer. The debug serial port is not directly exposed; you need to open the case to access the debug serial port on the internal motherboard (ITX-3588J).
-
-</Callout>
-
-
-ITX-3588J serial port connection diagram:
+ITX-3588J  serial port connection diagram:
 
 <center>
 
@@ -34,7 +28,7 @@ ITX-3588J serial port connection diagram:
 
 ## Serial Parameters [step]
 
-ITX-3588J uses the following serial parameters:
+ITX-3588J  uses the following serial parameters:
 
 - Baud rate: 1500000
 - Data bit: 8
@@ -144,3 +138,10 @@ ITX-3588J uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-I3588J Debug Serial [step]
+
+The ITX-3588J does not expose a debug serial port on the enclosure. You need to open the chassis before you can access the debug serial port on the mainboard, and connect an external USB to TTL serial module for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

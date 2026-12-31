@@ -105,3 +105,8 @@ fio -filename=/dev/block/sda -direct=1 -iodepth 1 -thread -rw=write -ioengine=ps
 fio -filename=/dev/block/sda -direct=1 -iodepth 1 -thread -rw=read -ioengine=psync -bs=1M -size=200G -numjobs=30 -runtime=60 -group_reporting -name=mytes
 ```
 
+
+
+## EC-R3576PC 说明 [step]
+
+EC-R3576PC 默认配置不包含 SATA 或 PCIe 存储设备。

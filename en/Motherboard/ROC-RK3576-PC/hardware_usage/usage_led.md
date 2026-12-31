@@ -138,3 +138,15 @@ test_battery-charging test_battery-full test_battery-charging-blink-full-solid
 test_usb-online mmc0 [timer] heartbeat backlight default-on ir-user-click mmc1 
 rfkill0 tcpm-source-psy-6-0022-online rfkill1 rfkill2
 ```
+
+
+## EC-R3576PC LED [step]
+
+The EC-R3576PC provides 3 LEDs (one tricolor LED and two monochrome LEDs). The LEDs are defined as devices under the `/sys/class/leds/` directory, and you can control on/off by writing to `brightness`, for example:
+
+```
+echo 1 > /sys/class/leds/extuser/brightness # light on the lower monochrome led (L2)
+echo 0 > /sys/class/leds/extuser/brightness # light off the lower monochrome led (L2)
+```
+
+The specific device names depend on the actual output of `ls /sys/class/leds/` in the system.

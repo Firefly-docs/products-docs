@@ -2,6 +2,9 @@
   "pages": [
     "product_introduction",
     "getting_started",
-    "software_development"
+    "software_development",
+    "hardware_usage",
+    "ai",
+    "accessories_modules"
   ]
 }

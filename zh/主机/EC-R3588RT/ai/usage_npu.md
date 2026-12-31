@@ -7,7 +7,7 @@ RKNN 是 Rockchip NPU 平台使用的模型类型，以`.rknn`后缀结尾的模
 
 RKNN 模型可以直接运行在 RK3588 平台上，在`rknpu2/examples`中有例子，根据`README.md`编译生成 Android 或 Linux Demo（需要交叉编译环境）。也可以直接下载编译好的 [Demo](https://community.t-firefly.com/doc/download/233)。
 
-在 EC-R3588RT 上运行yolov5 demo如下:
+在 ROC-RK3588-RT 上运行yolov5 demo如下:
 ```shell
 # Platform 为芯片平台，如RK3576，RK3588, RK3566_RK3568等
 :/ # cd /data/rknn_yolov5_demo_Android  (Linux 系统使用 rknn_yolov5_demo_Linux 即可)
@@ -188,13 +188,13 @@ mobilenet_v1
 done
 ```
 
-#### 运行在与 PC 相连的 EC-R3588RT NPU 平台上
+#### 运行在与 PC 相连的 ROC-RK3588-RT NPU 平台上
 
-RKNN-Toolkit2 通过 PC 的 USB 连接到 OTG 设备 EC-R3588RT。RKNN-Toolkit2
-将 RKNN 模型传到 EC-R3588RT 的 NPU 上运行，再从 EC-R3588RT 上获取推理结果、性能信息等：
+RKNN-Toolkit2 通过 PC 的 USB 连接到 OTG 设备 ROC-RK3588-RT。RKNN-Toolkit2
+将 RKNN 模型传到 ROC-RK3588-RT 的 NPU 上运行，再从 ROC-RK3588-RT 上获取推理结果、性能信息等：
 
 
-* 首先部署 EC-R3588RT 环境：更新librknnrt.so及运行rknn_server 
+* 首先部署 ROC-RK3588-RT 环境：更新librknnrt.so及运行rknn_server 
 *Android*
 ```shell
 adb root && adb remount
@@ -291,5 +291,5 @@ done
 其他 Toolkit Demo 可以在`rknn-toolkit2/examples/`下找到，例如量化、精度评估等。具体实现以及使用方法请参考 Demo 内源代码以及详细开发文档。
 
 ## 详细开发文档 [step]
-EC-R3588RT NPU 及 Toolkit 详细使用方法请参考RKNN SDK下《Rockchip_RKNPU_User_Guide_RKNN_API_\*.pdf》、《Rockchip_User_Guide_RKNN_Toolkit2_\*.pdf》文档。
+ROC-RK3588-RT NPU 及 Toolkit 详细使用方法请参考RKNN SDK下《Rockchip_RKNPU_User_Guide_RKNN_API_\*.pdf》、《Rockchip_User_Guide_RKNN_Toolkit2_\*.pdf》文档。
 

@@ -6,14 +6,14 @@ This article describes how to upgrade the firmware file on the host to the flash
 
 ## Preparatory Tools [step]
 
-* EC-R3588SPC development board
-* [Firmware](https://community.t-firefly.com/en/doc/download/182)
+* ROC-RK3588S-PC development board
+* [Firmware](https://community.t-firefly.com/en/doc/download/164)
 * host computer
 * Type-C data cable
 
 ## Prepare Firmware [step]
 
-The firmware can be obtained by compiling the SDK, or you can download the public firmware (unified firmware) from the [Resource download](https://community.t-firefly.com/en/doc/download/182). There are two types of firmware files:
+The firmware can be obtained by compiling the SDK, or you can download the public firmware (unified firmware) from the [Resource download](https://community.t-firefly.com/en/doc/download/164). There are two types of firmware files:
 
 * A single unified firmware
 
@@ -36,7 +36,7 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
     ### Windows Operating System
     * Install RK USB driver
 
-    Download [Release_DriverAssistant.zip](https://community.t-firefly.com/en/doc/download/182), extract, and then run the DriverInstall.exe inside .
+    Download [Release_DriverAssistant.zip](https://community.t-firefly.com/en/doc/download/164), extract, and then run the DriverInstall.exe inside .
     In order for all devices to use the updated driver, first select Driver uninstall(驱动卸载) and then select Driver install(驱动安装).
 
     <center>
@@ -52,7 +52,7 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
 
     </Callout>
 
-    You can also download [AndroidTool](https://community.t-firefly.com/en/doc/download/182) separately, unzip it, and run `RKDevTool.exe` in the `RKDevTool_Release_v2.xx` directory (note that if you are running Windows 7/8, you need to right-click and select Run as administrator), as shown below:
+    You can also download [AndroidTool](https://community.t-firefly.com/en/doc/download/164) separately, unzip it, and run `RKDevTool.exe` in the `RKDevTool_Release_v2.xx` directory (note that if you are running Windows 7/8, you need to right-click and select Run as administrator), as shown below:
 
     <center>
 
@@ -65,9 +65,9 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
 
     There is no need to install device driver under Linux.
 
-    * [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/182)
+    * [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/164)
 
-    Download [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/182), And install it into the system as follows for easy invocation:
+    Download [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/164), And install it into the system as follows for easy invocation:
 
     ```
     unzip Linux_Upgrade_Tool_xxxx.zip
@@ -77,9 +77,9 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
     sudo chmod a+x /usr/local/bin/upgrade_tool
     ```
 
-    * [Linux_adb_fastboot](https://community.t-firefly.com/en/doc/download/182)
+    * [Linux_adb_fastboot](https://community.t-firefly.com/en/doc/download/164)
 
-    Download [Linux_adb_fastboot](https://community.t-firefly.com/en/doc/download/182), And install it into the system as follows for easy invocation:
+    Download [Linux_adb_fastboot](https://community.t-firefly.com/en/doc/download/164), And install it into the system as follows for easy invocation:
 
     ```
     sudo mv adb /usr/local/bin
@@ -109,24 +109,33 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 
     #### Hardware way into Loader mode
+    <Callout title="EC-R3588SPC / EC-R3588SPC FD: Loader" type="warn">
 
-    1. Disconnect the device from the power supply
-    2. Press and hold the earphone hole on EC-R3588SPC with a pin tool
-    3. The device is plugged into the power supply and powered on
+    Disconnect power and connect the USB upgrade cable. Insert a thin probe into the headphone jack, hold down the internal button and apply power to enter Loader mode. This is not the MaskRom button.
 
-    The earphone hole position is shown in the figure below:
+    <img alt="Loader button access hole" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+    </Callout>
+
+    Connect the device and press the **RECOVERY** button to enter the Loader mode. The steps are as follows:
+
+    * Disconnect the power adapter first:
+    * Type-C data cable connects one end to the host and the other end to the development board.
 
     <center>
 
-    <img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
+    <img alt="" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_otg_interface.jpg" width="900">
     </center>
 
-    At this point, the device enters Recovery mode.
+    * Press the `RECOVERY` button on the device and hold.
 
     <center>
 
-    <img alt="" src="../../../../../rk3588_img/common/upgrade_maskrom_zh.png" width="800">
+    <img alt="" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_recovery_reset.jpg" width="800">
     </center>
+
+    * Connect to the power supply.
+    * About two seconds later, release the `RECOVERY` button.
 
 
     #### Software way into Loader mode
@@ -176,7 +185,15 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-R3588SPC / EC-R3588SPC FD: MaskRom" type="warn">
+
+Disconnect power. Hold down the board-mounted MaskRom button marked in red below, then apply power. This requires access to the button; the headphone jack is for Loader, not for this step.
+
+<img alt="MaskRom button location" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_maskrom_key.png" width="480" />
+
+</Callout>
+
+Bare-board procedure:
 
 
 
@@ -186,7 +203,7 @@ You can press the MaskROM key and then power on the device
 
 <center>
 
-<img alt="" src="../../../../../rk3588_img/EC-R3588SPC/upgrade_maskrom_key.png" width="800">
+<img alt="" src="../../../../../rk3588_img/ROC-RK3588S-PC/upgrade_maskrom_key.png" width="800">
 </center>
 
 
@@ -253,9 +270,9 @@ At this point, the device should go into `MaskRom mode`.
   </CodeBlockTab>
 </CodeBlockTabs>
 
-[EC-R3588SPC firmware]: https://community.t-firefly.com/en/doc/download/182
-[Androidtool_xxx (version number)]: https://community.t-firefly.com/en/doc/download/182#windows_12
-[Release_DriverAssistant.zip]: https://community.t-firefly.com/en/doc/download/182#windows_341
-[Linux_Upgrade_Tool]: https://community.t-firefly.com/en/doc/download/182#linux_12
-[upgrade_tool_xxx (version number)]: https://community.t-firefly.com/en/doc/download/182#linux_12
+[ROC-RK3588S-PC firmware]: https://community.t-firefly.com/en/doc/download/164
+[Androidtool_xxx (version number)]: https://community.t-firefly.com/en/doc/download/164#windows_12
+[Release_DriverAssistant.zip]: https://community.t-firefly.com/en/doc/download/164#windows_341
+[Linux_Upgrade_Tool]: https://community.t-firefly.com/en/doc/download/164#linux_12
+[upgrade_tool_xxx (version number)]: https://community.t-firefly.com/en/doc/download/164#linux_12
 

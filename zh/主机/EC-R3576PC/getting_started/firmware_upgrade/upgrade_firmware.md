@@ -2,10 +2,10 @@
 
 ## 前言
 
-本文介绍了如何将主机上的固件，通过Type-C 数据线烧录到 EC-R3576PC 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
+本文介绍了如何将主机上的固件，通过Type-C 数据线烧录到 ROC-RK3576-PC 开发板的存储器中。升级时，需要根据主机操作系统和固件类型来选择合适的升级方式。
 
 ## 准备工具 [step]
-* EC-R3576PC 开发板
+* ROC-RK3576-PC 开发板
 * [固件](https://community.t-firefly.com/doc/download/254)
 * 主机
 * 良好的Type-C 数据线
@@ -101,10 +101,34 @@
     ### Loader模式
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-R3576PC / EC-R3576PC FD：Loader" type="warn">
 
-EC-R3576PC 为整机产品，外壳上没有引出进入 Loader 模式的按键，无法通过硬件方式进入 Loader 模式，请使用下方软件方式进入 Loader 模式。
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
 
-板载按键为 MaskRom 按键，仅用于进入 MaskRom 模式，操作步骤请参见本页 `maskrom` 标签页。
+    </Callout>
+
+    连接设备并通过**RECOVERY**按键进入Loader升级模式步骤如下：
+
+
+    * 先断开电源适配器连接
+    * 使用 Type-C 数据线一端连接主机，一端连接开发板
+
+    <center>
+
+    <img alt="" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_otg_interface.jpg" width="900">
+    </center>
+
+    * 按住设备上的 RECOVERY （恢复）键并保持
+
+    <center>
+
+    <img alt="" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_recovery_reset.jpg" width="800">
+    </center>
+
+    * 接上电源
+    * 大约两秒钟后，松开 RECOVERY 键
+
+
 
     #### 软件方式进入Loader模式
     Type-C 数据线接好后在串口调试终端或adb shell给板子运行以下命令
@@ -155,15 +179,23 @@ EC-R3576PC 为整机产品，外壳上没有引出进入 Loader 模式的按键�
 
 </Callout>
 
-操作步骤如下：
+<Callout title="EC-R3576PC / EC-R3576PC FD：MaskRom" type="warn">
 
-1. 设备断开电源，拆开整机外壳
-2. 按住主板上的 MaskRom 按键（如下图所示）
-3. 保持按键并插入电源上电，约 3 秒后松开
+机壳未引出 MaskRom 键。先断电并打开机壳，按住图示板上的 MaskRom 键，再上电。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+裸板操作：
+
+1. 设备断开电源
+2. 按住 ROC-RK3576-PC 的 MaskRom 按键（如下图所示）
+3. 设备插入电源上电，保持按键约 3 秒后松开
 
 <center>
 
-<img alt="" src="../../../../../rk3576_img/EC-R3576PC/upgrade_maskrom_key.jpg" width="800">
+<img alt="" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_maskrom_key.jpg" width="800">
 </center>
 
 

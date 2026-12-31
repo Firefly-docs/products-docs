@@ -168,23 +168,24 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-A3588L：MaskRom" type="warn">
+
+先断电，用细杆按住图示 MaskRom 孔位内的按键，再上电。无需按裸板上的按键或短接测试点。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+裸板操作：
 
 
 
 
 
-
-1. 设备断开电源
-2. 用针状物捅住 EC-A3588L 上的 MaskRom 触点/孔位并保持
-3. 设备插入电源上电
-
-MaskRom 触点/孔位位置如下图所示：
-
-
+可以按maskrom 按键，然后进行上电
 <center>
 
-<img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
+<img alt="" src="../../../../../rk3588_img/Core-3588L/upgrade_maskrom_key.png" width="800">
 </center>
 
 
@@ -196,15 +197,7 @@ MaskRom 触点/孔位位置如下图所示：
 <img alt="" src="../../../../../rk3588_img/common/upgrade_maskrom_zh.png" width="800">
 </center>
 
-**进入 MaskRom 模式**
 
-用针状物捅住 EC-A3588L 上的 MaskRom 触点/孔位并保持，然后进行上电
-<center>
-
-<img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
-</center>
-
-此时设备就会进入 MaskRom 模式。
 </Accordion>
 
 </Accordions>

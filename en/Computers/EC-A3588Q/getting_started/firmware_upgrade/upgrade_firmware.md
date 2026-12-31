@@ -6,7 +6,7 @@ This article describes how to upgrade the firmware file on the host to the flash
 
 ## Preparatory Tools [step]
 
-* EC-A3588Q development board
+* AIO-3588Q  development board
 * [Firmware](https://community.t-firefly.com/en/doc/download/181)
 * host computer
 * Type-C data cable
@@ -36,7 +36,7 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
     ### Windows Operating System
     * Install RK USB driver
 
-    Download [Release_DriverAssistant.zip](https://community.t-firefly.com/en/doc/download/184), extract, and then run the DriverInstall.exe inside .
+    Download [Release_DriverAssistant.zip](https://community.t-firefly.com/en/doc/download/181), extract, and then run the DriverInstall.exe inside .
     In order for all devices to use the updated driver, first select Driver uninstall(驱动卸载) and then select Driver install(驱动安装).
 
     <center>
@@ -52,7 +52,7 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
 
     </Callout>
 
-    You can also download [AndroidTool](https://community.t-firefly.com/en/doc/download/184) separately, unzip it, and run `RKDevTool.exe` in the `RKDevTool_Release_v2.xx` directory (note that if you are running Windows 7/8, you need to right-click and select Run as administrator), as shown below:
+    You can also download [AndroidTool](https://community.t-firefly.com/en/doc/download/181) separately, unzip it, and run `RKDevTool.exe` in the `RKDevTool_Release_v2.xx` directory (note that if you are running Windows 7/8, you need to right-click and select Run as administrator), as shown below:
 
     <center>
 
@@ -65,9 +65,9 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
 
     There is no need to install device driver under Linux.
 
-    * [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/184)
+    * [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/181)
 
-    Download [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/184), And install it into the system as follows for easy invocation:
+    Download [Linux_Upgrade_Tool](https://community.t-firefly.com/en/doc/download/181), And install it into the system as follows for easy invocation:
 
     ```
     unzip Linux_Upgrade_Tool_xxxx.zip
@@ -77,9 +77,9 @@ The firmware can be obtained by compiling the SDK, or you can download the publi
     sudo chmod a+x /usr/local/bin/upgrade_tool
     ```
 
-    * [Linux_adb_fastboot](https://community.t-firefly.com/en/doc/download/184)
+    * [Linux_adb_fastboot](https://community.t-firefly.com/en/doc/download/181)
 
-    Download [Linux_adb_fastboot](https://community.t-firefly.com/en/doc/download/184), And install it into the system as follows for easy invocation:
+    Download [Linux_adb_fastboot](https://community.t-firefly.com/en/doc/download/181), And install it into the system as follows for easy invocation:
 
     ```
     sudo mv adb /usr/local/bin
@@ -109,8 +109,31 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 
     #### Hardware way into Loader mode
+    <Callout title="EC-A3588Q: Loader" type="warn">
 
-    The EC-A3588Q enclosure has no reserved Recovery button, so there is no hardware way to enter Loader mode.
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
+
+    </Callout>
+
+    Connect the device and press the **RECOVERY** button to enter the Loader mode. The steps are as follows:
+
+    * Disconnect the power adapter first:
+    * Type-C data cable connects one end to the host and the other end to the development board.
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/iCore-3588Q/upgrade_otg_interface.jpg" width="900">
+    </center>
+
+    * Press the `RECOVERY` button on the device and hold.
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/iCore-3588Q/upgrade_recovery_reset.png" width="800">
+    </center>
+
+    * Connect to the power supply.
+    * About two seconds later, release the `RECOVERY` button.
 
 
     #### Software way into Loader mode
@@ -160,24 +183,38 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-A3588Q: MaskRom" type="warn">
 
+Disconnect power. Use a thin probe to hold down the button at the indicated MaskRom access hole, then apply power. Do not short the bare-board test points.
 
+<img alt="MaskRom button location" src="../../../../../rk3588_img/EC-A3588Q/EC-3588Q_MASKROM.png" width="480" />
 
+</Callout>
 
+Bare-board procedure:
 
 
 1. Disconnect the device from the power supply
-2. Press and hold the MaskRom contact/hole on EC-A3588Q with a pin tool
+2. Hold the MaskRom button on AIO-3588Q  or tweeze the two test points on iCore-3588Q (both shown below)  
 3. The device is plugged into the power supply and powered on
 
-The MaskRom contact/hole position is shown in the figure below:
+At this point, the device enters MaskRom mode.
 
 
+
+* the button of  AIO-3588Q 
 <center>
 
-<img alt="" src="../../../../../rk3588_img/EC-A3588Q/EC-3588Q_MASKROM.png" width="400">
+<img alt="" src="../../../../../rk3588_img/iCore-3588Q/upgrade_maskrom_test_points_key.jpg" width="800">
 </center>
+  
+  
+*  two test points of iCore-3588Q
+<center>
+
+<img alt="" src="../../../../../rk3588_img/iCore-3588Q/upgrade_maskrom_test_points_core.jpg" width="800">
+</center>
+
 
 
 
@@ -243,20 +280,9 @@ At this point, the device should go into `MaskRom mode`.
   </CodeBlockTab>
 </CodeBlockTabs>
 
-[EC-A3588Q firmware]: https://community.t-firefly.com/en/doc/download/181
+[iCore-3588Q firmware]: https://community.t-firefly.com/en/doc/download/181
 [Androidtool_xxx (version number)]: https://community.t-firefly.com/en/doc/download/181#windows_12
 [Release_DriverAssistant.zip]: https://community.t-firefly.com/en/doc/download/181#windows_341
 [Linux_Upgrade_Tool]: https://community.t-firefly.com/en/doc/download/181#linux_12
 [upgrade_tool_xxx (version number)]: https://community.t-firefly.com/en/doc/download/181#linux_12
 
-
-## MaskRom Mode Upgrade
-
-The EC-A3588Q enters upgrade mode via MaskRom: before power-on, press and hold the MaskRom contact with a pin tool, then connect the power. The device will be recognized in MaskRom mode, after which you can flash the firmware following the upgrade procedure.
-
-The contact position is shown in the figure below:
-
-<center>
-
-<img alt="" src="../../../../../rk3588_img/EC-A3588Q/EC-3588Q_MASKROM.png" width="400">
-</center>

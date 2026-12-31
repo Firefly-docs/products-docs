@@ -17,12 +17,6 @@
 
 </Callout>
 
-<Callout title="注意" type="warn">
-
-EC-A3576JD4 为整机形态，调试串口未直接引出，需要拆开外壳后，接入内部主板（AIO-3576JD4）上的调试串口。
-
-</Callout>
-
 
 AIO-3576JD4 串口连接图：
 
@@ -144,3 +138,10 @@ AIO-3576JD4 使用以下串口参数：
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-A3576JD4 调试串口 [step]
+
+EC-A3576JD4 整机未引出调试串口接口，需要拆开主机后，使用外接 USB 转 TTL 串口模块连接主板上的调试串口排针进行调试。
+
+调试串口的连接方式与使用方法详见：[调试串口](usb_to_ttl.md)。

@@ -138,3 +138,4 @@ AIO-3588SG uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+

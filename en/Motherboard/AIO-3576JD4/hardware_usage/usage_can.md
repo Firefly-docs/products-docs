@@ -129,3 +129,30 @@ For example:
     ip -d link show can1
     ```
 
+
+
+## EC-A3576JD4 CAN [step]
+
+The AIO-3576JD4 provides 1 CAN interface (Phoenix terminal). When wiring, connect CAN_H to CAN_H and CAN_L to CAN_L.
+
+The CAN device is recognized as `can0` in the system. The communication test commands are as follows:
+
+```
+# Shut down the can0 device
+ip link set can0 down
+# Set the bitrate to 250Kbps
+ip link set can0 type can bitrate 250000
+# Bring up the can0 device
+ip link set can0 up
+# Run candump on the receiving end, blocking and waiting for frames
+candump can0
+# Run cansend on the sending end to send a frame
+cansend can0 123#1122334455667788
+```
+
+The `candump` and `cansend` tools are included in the SDK and can also be obtained from can-utils (on Ubuntu, install them with `apt update && apt install can-utils`).
+
+Debugging and verification notes:
+
+* The bitrates of both communication ends must be configured consistently, otherwise no frame can be received; you can use `ip -details link show can0` to check the detailed configuration and status of the CAN device.
+* If no frame is received after sending, check whether CAN_H and CAN_L on the bus are loose or reversed.

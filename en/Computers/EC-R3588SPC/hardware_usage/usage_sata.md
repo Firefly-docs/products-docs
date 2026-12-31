@@ -1,7 +1,5 @@
 # SATA
 
-<font color=#FF0000>Note: The default configuration of EC-R3588SPC does not include SATA or PCIe storage devices</font>
-
 ## Introduction [step]
 There is 1 M.2 interface on the ROC-RK3588S-PC development board.
 
@@ -11,7 +9,7 @@ The default software is configured as M.2 SATA3.0 interface, which supports the 
 
 <center>
 
-<img alt="" src="../../../../rk3588_img/EC-R3588SPC/usage_sata_interface.jpg" width="900">
+<img alt="" src="../../../../rk3588_img/ROC-RK3588S-PC/usage_sata_interface.jpg" width="900">
 </center>
 
 ## Software configuration [step]
@@ -23,7 +21,7 @@ Select the option SATA or PCIe that needs to take effect
 
  <center>
 
- <img alt="" src="../../../../rk3588_img/EC-R3588SPC/swtich_sata_pcie.jpg" width="700">
+ <img alt="" src="../../../../rk3588_img/ROC-RK3588S-PC/swtich_sata_pcie.jpg" width="700">
  </center>
 
  The modification will take effect only after the system is restarted
@@ -117,3 +115,48 @@ fio -filename=/dev/block/sda -direct=1 -iodepth 1 -thread -rw=write -ioengine=ps
 fio -filename=/dev/block/sda -direct=1 -iodepth 1 -thread -rw=read -ioengine=psync -bs=1M -size=200G -numjobs=30 -runtime=60 -group_reporting -name=mytes
 ```
 
+
+
+## EC-R3588SPC Note [step]
+
+The EC-R3588SPC default configuration does not include a SATA or PCIe storage device.
+
+## EC-R3588SPC FD SATA [step]
+
+The EC-R3588SPC-FD provides one M.2 interface, which is configured as M.2 SATA3.0 by default (supporting SSDs with the SATA protocol), and can also be configured as M.2 PCIe2.0 by software (supporting SSDs with the NVMe protocol). The system needs to be restarted after the configuration is changed.
+
+The DTS configuration is located in `kernel-5.10/arch/arm64/boot/dts/rockchip/roc-rk3588s-pc.dtsi`:
+
+```
+#define M2_SATA_OR_PCIE 1 /*1 = SATA , 0 = PCIe */
+
+/* default use sata3.0 , pcie2.0 optional*/
+&combphy0_ps {
+    status = "okay";
+};
+
+#if M2_SATA_OR_PCIE
+&sata0 {
+    pinctrl-names = "default";
+    pinctrl-0 = <&sata_reset>;
+    status = "okay";
+};
+#else
+&pcie2x1l2 {
+    reset-gpios = <&gpio3 RK_PD1 GPIO_ACTIVE_HIGH>;
+    vpcie3v3-supply = <&vcc3v3_pcie20>;
+    status = "okay";
+};
+#endif
+```
+
+Taking SATA3.0 as an example, the device is recognized as `sda` in the system (`/dev/block/sda` on Android). Manual mounting:
+
+```
+# Format it as an EXT4 file system
+mkfs.ext4 /dev/sda
+# Mount it
+mount /dev/sda /mnt/
+# Check the mounting path
+df -h
+```

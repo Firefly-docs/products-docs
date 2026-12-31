@@ -22,3 +22,15 @@ RK3576 拥有 3 路 vp (Video Port)，每一个 vp 端口都绑定了固定的�
 kernel/arch/arm64/boot/dts/rockchip/rk3576-firefly-roc-rk3576-pc.dtsi
 kernel/arch/arm64/boot/dts/rockchip/rk3576-firefly-roc-rk3576-pc-mipi101-M101014-BE45-A1.dts
 ```
+
+## EC-A3576JD4 显示接口 [step]
+
+AIO-3576JD4 提供 1 个 HDMI 显示输出接口，支持 HDMI2.1 协议，分辨率最高可以支持 4K@120Hz。
+
+若遇到 HDMI 无法显示的问题，可以先执行以下命令查看连接状态、edid 和分辨率是否正确：
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/status
+busybox hexdump /sys/class/drm/card0-HDMI-A-1/edid
+cat /sys/class/drm/card0-HDMI-A-1/modes
+```

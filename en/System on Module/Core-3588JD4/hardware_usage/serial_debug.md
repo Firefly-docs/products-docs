@@ -158,3 +158,10 @@ Connect the device "Typec" and the computer. AIO-3588JD4 Typec has two functions
     After the setup is complete, go back to the previous menu and select `Save setup as dfl` to save it as the default configuration, which will be used by default in the future.
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-A3588JD4 Debug Serial [step]
+
+The EC-A3588JD4 does not expose a debug serial port on the enclosure. You need to open the host to access the debug serial port on the core board, and connect an external USB to TTL serial module for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

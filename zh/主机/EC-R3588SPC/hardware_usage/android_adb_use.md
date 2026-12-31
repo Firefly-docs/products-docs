@@ -11,7 +11,7 @@ ADB，全称 Android Debug Bridge，是 Android 的命令行调试工具，可�
 
 <center>
 
-<img alt="" src="../../../../rk3588_img/EC-R3588SPC/upgrade_otg_interface.jpg" width="900">
+<img alt="" src="../../../../rk3588_img/ROC-RK3588S-PC/upgrade_otg_interface.jpg" width="900">
 </center>
 
 

@@ -1,12 +1,12 @@
 # NPU
-RK3588 has a NPU(*Neural Process Unit*) that Neural network acceleration engine with processing performance up to 6 TOPS. Using this NPU module needs to download [RKNN SDK](https://community.t-firefly.com/en/doc/download/182) which provides programming interfaces for RK series chips platforms with NPU. This SDK can help users deploy RKNN models exported by RKNN-Toolkit2 and accelerate the implementation of AI applications. The specific list of supported platforms can be found in the README document included with the SDK or by visiting [airockchip](https://github.com/airockchip/rknn-toolkit2/). It is recommended to refer to the official updates provided by [airockchip](https://github.com/airockchip/rknn-toolkit2/) for development purposes.
+RK3588 has a NPU(*Neural Process Unit*) that Neural network acceleration engine with processing performance up to 6 TOPS. Using this NPU module needs to download [RKNN SDK](https://community.t-firefly.com/en/doc/download/164) which provides programming interfaces for RK series chips platforms with NPU. This SDK can help users deploy RKNN models exported by RKNN-Toolkit2 and accelerate the implementation of AI applications. The specific list of supported platforms can be found in the README document included with the SDK or by visiting [airockchip](https://github.com/airockchip/rknn-toolkit2/). It is recommended to refer to the official updates provided by [airockchip](https://github.com/airockchip/rknn-toolkit2/) for development purposes.
 
 ## RKNN Model [step]
 RKNN is the model type used by the Rockchip NPU platform. It is a model file ending with the suffix `.rknn `. RKNN SDK provides a complete model transformation Python tool for users to convert their self-developed algorithm model into RKNN model
 
-The RKNN model can run directly on the RK3588 platform. There are demos under `rknpu2/examples`. Refer to the `README.md` to compile Android or Linux Demo (Need cross-compile environment). You can also just download compiled [demo](https://community.t-firefly.com/en/doc/download/182).
+The RKNN model can run directly on the RK3588 platform. There are demos under `rknpu2/examples`. Refer to the `README.md` to compile Android or Linux Demo (Need cross-compile environment). You can also just download compiled [demo](https://community.t-firefly.com/en/doc/download/164).
 
-Run yolov5 demo on the EC-R3588SPC as follows:
+Run yolov5 demo on the ROC-RK3588S-PC as follows:
 ```shell
 # Platform is a chip platform, such as RK3576, RK3588, RK3566-RK3568, etc
 :/ # cd /data/rknn_yolov5_demo_Android/    (use rknn_yolov5_demo_Linux in Linux System)
@@ -189,12 +189,12 @@ done
 
 ```
 
-#### Run on EC-R3588SPC NPU connected to the PC
+#### Run on ROC-RK3588S-PC NPU connected to the PC
 
-RKNN Toolkit2 runs on the PC and connects to the EC-R3588SPC through the PC's USB. RKNN Toolkit2 transfers the RKNN model to the NPU device of EC-R3588SPC to run, and then obtains the inference results, performance information, etc. from the EC-R3588SPC
+RKNN Toolkit2 runs on the PC and connects to the ROC-RK3588S-PC through the PC's USB. RKNN Toolkit2 transfers the RKNN model to the NPU device of ROC-RK3588S-PC to run, and then obtains the inference results, performance information, etc. from the ROC-RK3588S-PC
 
 
-* First prepare EC-R3588SPC environment: update librknnrt.so and run rknn_server
+* First prepare ROC-RK3588S-PC environment: update librknnrt.so and run rknn_server
 
 *Android*
 ```shell

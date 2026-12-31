@@ -509,3 +509,53 @@ Video Port3: DISABLED
 
 
 Generally, if you encounter the problem that HDMI/Display Port cannot be displayed, you need to execute the above command to see if the connection status, edid and resolution are correct.
+
+## EC-A3588L Display [step]
+
+The AIO-3588L provides multiple display output interfaces:
+
+* HDMI2.1: HDMI output interface (software node `hdmi0`), supports the HDMI2.1 protocol, up to 7680x4320@60Hz (8K) output.
+* HDMI2.0: HDMI output interface (software node `hdmi1`), supports the HDMI2.0 protocol, up to 4096x2304@60Hz output.
+* Display Port1.4: Display Port output interface (software node `dp0`), up to 7680x4320@30Hz output.
+* MIPI-DSI x2: two MIPI DSI output interfaces, up to 4096x2304@60Hz output (depending on the connected Portx).
+
+The RK3588 has four Video output ports (Port0 ~ Port3), and each Video output port is bound to a fixed display controller (for example, Port0 can be used to connect to display controllers such as DP0, DP1, HDMI/eDP0 and HDMI/eDP1). The maximum resolutions that each port can output are as follows:
+
+* Port0 can output up to 7680x4320@60Hz
+* Port1 can output up to 4096x2304@60Hz
+* Port2 can output up to 4096x2304@60Hz
+* Port3 can output up to 1920x1080@60Hz
+
+Notes on multi-screen usage:
+
+* Currently, one Portx can only output one resolution format at the same time. If multiple display interfaces with different resolutions are configured on the same Portx, only one of them can be used at the same time.
+* When the RK3588 does 8K output, it occupies the resources of both Port0 and Port1 at the same time. For example, when HDMI0 (connected to Port0) does 8K output, the display of HDMI1 (connected to Port1) will be abnormal; only when Port0 outputs less than or equal to 4K@60Hz can Port1 output 4K@60Hz normally.
+
+### Debugging methods
+
+* Set the resolution in the system: on Android, adjust the resolution in `Settings -> Display -> HDMI -> Resolution settings`.
+* Get the edid of the HDMI/Display Port (taking HDMI as an example):
+
+```
+busybox hexdump /sys/class/drm/card0-HDMI-A-1/edid
+```
+
+* Get the resolutions supported by the HDMI/Display Port (taking HDMI as an example):
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/modes
+```
+
+* Get the connection status of the HDMI/Display Port (taking HDMI as an example):
+
+```
+cat /sys/class/drm/card0-HDMI-A-1/status
+```
+
+* Get the information of the Video Portx currently in use in the system (and the connected display controller):
+
+```
+cat /d/dri/0/summary
+```
+
+Generally, if you encounter the problem that the HDMI/Display Port cannot display, you need to run the above commands first to check whether the connection status, edid and resolution are correct.

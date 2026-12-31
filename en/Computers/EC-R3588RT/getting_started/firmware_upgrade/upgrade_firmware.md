@@ -6,7 +6,7 @@ This article describes how to upgrade the firmware file on the host to the flash
 
 ## Preparatory Tools [step]
 
-* EC-R3588RT development board
+* ROC-RK3588-RT development board
 * [Firmware](https://community.t-firefly.com/en/doc/download/233)
 * host computer
 * Type-C data cable
@@ -109,8 +109,31 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 
     #### Hardware way into Loader mode
+    <Callout title="EC-R3588RT / EC-R3588RT 2G5: Loader" type="warn">
 
-    The EC-R3588RT enclosure has no reserved Recovery button, so there is no hardware way to enter Loader mode.
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
+
+    </Callout>
+
+    Connect the device and press the **RECOVERY** button to enter the Loader mode. The steps are as follows:
+
+    * Disconnect the power adapter first:
+    * Type-C data cable connects one end to the host and the other end to the development board.
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/ROC-RK3588-RT/upgrade_otg_interface.png" width="900">
+    </center>
+
+    * Press the `RECOVERY` button on the device and hold.
+
+    <center>
+
+    <img alt="" src="../../../../../rk3588_img/ROC-RK3588-RT/upgrade_recovery_reset.png" width="800">
+    </center>
+
+    * Connect to the power supply.
+    * About two seconds later, release the `RECOVERY` button.
 
 
     #### Software way into Loader mode
@@ -160,7 +183,15 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-R3588RT / EC-R3588RT 2G5: MaskRom" type="warn">
+
+Disconnect power. Use a thin probe to hold down the button at the indicated MaskRom access hole, then apply power. Do not short the bare-board test points.
+
+<img alt="MaskRom button location" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+Bare-board procedure:
 
 
 
@@ -229,7 +260,7 @@ At this point, the device should go into `MaskRom mode`.
   </CodeBlockTab>
 </CodeBlockTabs>
 
-[EC-R3588RT firmware]: https://community.t-firefly.com/en/doc/download/233
+[ROC-RK3588-RT firmware]: https://community.t-firefly.com/en/doc/download/233
 [Androidtool_xxx (version number)]: https://community.t-firefly.com/en/doc/download/233#windows_12
 [Release_DriverAssistant.zip]: https://community.t-firefly.com/en/doc/download/233#windows_341
 [Linux_Upgrade_Tool]: https://community.t-firefly.com/en/doc/download/233#linux_12

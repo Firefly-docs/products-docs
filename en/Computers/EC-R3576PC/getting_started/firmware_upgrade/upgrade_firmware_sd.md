@@ -6,7 +6,7 @@ This article mainly introduced how to upgrade the firmware on the host to the SD
 
 ## Preparatory Tools [step]
 
-* EC-R3576PC
+* ROC-RK3576-PC
 * firmware
 * host computer
 * USB Card Reader 
@@ -16,7 +16,7 @@ This article mainly introduced how to upgrade the firmware on the host to the SD
  
 * Insert microSD card into USB card reader and then into USB port of host computer 
 * Run SD_Firmware_Tool, check the "Upgrade Firmware" box and select the correct removable disk device
-* Choose firmware we want to upgrade into the EC-R3576PC
+* Choose firmware we want to upgrade into the ROC-RK3576-PC
 * Click  button `Create` to make it and wait until it is finshed
 
 

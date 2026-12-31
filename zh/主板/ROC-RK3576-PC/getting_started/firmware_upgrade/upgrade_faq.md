@@ -173,7 +173,15 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 </Callout>
 
-操作步骤如下：
+<Callout title="EC-R3576PC / EC-R3576PC FD：MaskRom" type="warn">
+
+机壳未引出 MaskRom 键。先断电并打开机壳，按住图示板上的 MaskRom 键，再上电。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+裸板操作：
 
 1. 设备断开电源
 2. 按住 ROC-RK3576-PC 的 MaskRom 按键（如下图所示）

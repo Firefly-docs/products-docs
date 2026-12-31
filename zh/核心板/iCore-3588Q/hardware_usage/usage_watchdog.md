@@ -140,3 +140,53 @@ case '2':10.24s
 case '3':40.96s
 case 'e':enable wdt
 ```
+
+
+## EC-A3588Q Watchdog [step]
+
+### 简介
+
+看门狗（watchdog）实际是一个定时器，启动之后会开始计时。系统或者软件需要在规定时间内与看门狗通信（俗称喂狗）重置计时，如此反复下去，以此来确定系统和软件正常运行。
+
+如果规定时间内没有喂狗，看门狗超时，说明系统或应用陷入循环、卡死，此时看门狗会发出复位信号让主控复位，脱离卡死。
+
+### DTS 配置
+
+RK3588 的 watchdog 的 DTS 节点在 `kernel-5.10/arch/arm64/boot/dts/rockchip/rk3588s.dtsi` 文件中定义：
+
+```
+wdt: watchdog@feaf0000 {
+    compatible = "snps,dw-wdt";
+    reg = <0x0 0xfeaf0000 0x0 0x100>;
+    clocks = <&cru TCLK_WDT0>, <&cru PCLK_WDT0>;
+    clock-names = "tclk", "pclk";
+    interrupts = <GIC_SPI 315 IRQ_TYPE_LEVEL_HIGH>;
+    status = "disabled";
+};
+```
+
+watchdog 默认是关闭的，需在 DTS 文件中打开 wdt 节点方能使用：
+
+```
+&wdt{
+    status = "okay";
+};
+```
+
+### 使用
+
+watchdog 的驱动文件为 `kernel-5.10/drivers/watchdog/dw_wdt.c`。内部看门狗的设备名称为 `/dev/watchdog`，用户可通过 `echo` 命令来控制该设备：
+
+```
+# 写入任意内容（大写字母'V'除外），开启看门狗，每 44 秒内需要写入一次（喂狗）
+echo A > /dev/watchdog
+
+# 开启看门狗，并且内核会每隔 22 秒自动喂一次狗
+echo V > /dev/watchdog
+```
+
+也可以通过程序来控制看门狗：使用 `open` 打开 `/dev/watchdog` 后看门狗立刻开始计时，通过 `ioctl`（`WDIOC_SETTIMEOUT`/`WDIOC_GETTIMEOUT`）设置和获取超时时间，并循环 `write` 喂狗。需要注意的是：当用户没有设置超时时间时，驱动会应用默认请求的超时时间 30s；驱动内部维护一个预置的超时时间列表，会在列表中找到一个合适的时间作为最终设置的超时时间，因此最终生效的超时时间并不一定等于应用层传入的时间。
+
+参考文档：SDK/RKDocs（Linux 为 docs）/common/watchdog
+
+如整机存在外部硬件看门狗，`/dev/` 下会生成 `wdt_XXX` 形式的设备文件（可通过 `ls /dev/wdt_*` 确认），通过写设备文件即可完成使能和喂狗（是否支持以实际系统为准）。

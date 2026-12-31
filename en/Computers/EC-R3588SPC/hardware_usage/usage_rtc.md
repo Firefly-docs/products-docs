@@ -2,7 +2,7 @@
 
 ## Introduction [step]
 
-EC-R3588SPC development BOARD uses HYM8563 as RTC(*Real Time Clock*), HYM8563 is a low power CMOS real-time Clock/calendar chip, it provides a programmable Clock output, an interrupt Output and a power down detector, all addresses and data are passed serially through the I2C bus interface.The maximum bus speed is 400Kbits/s, after each read and write data, the embedded word address register will automatically increment
+ROC-RK3588S-PC development BOARD uses HYM8563 as RTC(*Real Time Clock*), HYM8563 is a low power CMOS real-time Clock/calendar chip, it provides a programmable Clock output, an interrupt Output and a power down detector, all addresses and data are passed serially through the I2C bus interface.The maximum bus speed is 400Kbits/s, after each read and write data, the embedded word address register will automatically increment
 
 * Timing can be based on 32.768kHz crystals in seconds, minutes, hours, weeks, days, months and years
 * Wide working voltage range :1.0~5.5V
@@ -10,15 +10,45 @@ EC-R3588SPC development BOARD uses HYM8563 as RTC(*Real Time Clock*), HYM8563 is
 * Internal integrated oscillating capacitor
 * drain open circuit interrupt pin
 
+ROC-RK3588S-PC add a capacitor to supply power to the RTC as shown in the following figure to ensure that the RTC runs in a short time.
+
+<center>
+
+<img alt="" src="../../../../rk3588_img/ROC-RK3588S-PC/usage_rtc_capacitor.jpg" width="400">
+</center>
 
 ## Driver RTC [step]
 
+The dts configuration reference in the Android SDK: `kernel-5.10/arch/arm64/boot/dts/rockchip/roc-rk3588s-pc.dtsi`
+
+```
+&i2c2 {
+    status = "okay";
+    clock-frequency = <400000>;
+    pinctrl-names = "default";
+    pinctrl-0 = <&i2c2m0_xfer>;
+
+    hym8563: hym8563@51 {
+        compatible = "haoyu,hym8563";
+        reg = <0x51>;
+        #clock-cells = <0>;
+        clock-frequency = <32768>;
+        clock-output-names = "hym8563";
+        pinctrl-names = "default";
+        pinctrl-0 = <&hym8563_int>;
+        interrupt-parent = <&gpio0>;
+        interrupts = <RK_PB0 IRQ_TYPE_LEVEL_LOW>;
+        wakeup-source;
+        status = "okay";
+    };
+};
+```
 
 Driver Reference: `kernel-5.10/drivers/rtc/rtc-hym8563.c`
 
 ## Interface usage [step]
 
-Linux provides three user-space call interfaces. The corresponding path in the EC-R3588SPC development board is:
+Linux provides three user-space call interfaces. The corresponding path in the ROC-RK3588S-PC development board is:
 
 *   **SYSFS Interface :** `/sys/class/rtc/rtc0/`
 *   **PROCFS Interface :** `/proc/driver/rtc`
@@ -79,3 +109,34 @@ Please refer to the document `rtc.txt` for detailed instructions.
 
 **A1 :**  Check that the RTC battery is properly connected
 
+
+
+## EC-R3588SPC FD RTC [step]
+
+The EC-R3588SPC-FD uses the HYM8563 as the RTC (Real Time Clock). The HYM8563 is a low-power CMOS real-time clock/calendar chip. All addresses and data are transferred serially via the I2C bus interface, and it can count seconds, minutes, hours, weeks, days, months and years based on a 32.768kHz crystal. Driver reference: `kernel-5.10/drivers/rtc/rtc-hym8563.c`.
+
+Linux provides three user-space call interfaces, and the corresponding paths are (the device number is subject to the actual system):
+
+* SYSFS interface: /sys/class/rtc/rtc0/
+* PROCFS interface: /proc/driver/rtc
+* IOCTL interface: /dev/rtc0
+
+For example, check the current date and time of the RTC:
+
+```
+# cat /sys/class/rtc/rtc0/date
+2022-06-21
+# cat /sys/class/rtc/rtc0/time
+06:52:08
+```
+
+Set the power-on time, for example, power on after 120 seconds:
+
+```
+# Scheduled power-on after 120 seconds
+echo +120 > /sys/class/rtc/rtc0/wakealarm
+# Check the power-on time
+cat /sys/class/rtc/rtc0/wakealarm
+# Power off
+reboot -p
+```

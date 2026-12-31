@@ -104,6 +104,11 @@
 
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-R3588RT / EC-R3588RT 2G5：Loader" type="warn">
+
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
+
+    </Callout>
 
     连接设备并通过**RECOVERY**按键进入Loader升级模式步骤如下：
 
@@ -169,7 +174,15 @@
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-R3588RT / EC-R3588RT 2G5：MaskRom" type="warn">
+
+先断电，用细杆按住图示 MaskRom 孔位内的按键，再上电。无需按裸板上的按键或短接测试点。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+裸板操作：
 
 
 

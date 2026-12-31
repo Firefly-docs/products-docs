@@ -138,3 +138,10 @@ AIO-3588SJD4-AI 使用以下串口参数：
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-A3588SJD4 AI 调试串口 [step]
+
+AIO-3588SJD4-AI 整机未引出调试串口接口，需要拆开主机后接入主板上的调试串口，并外接 USB 转 TTL 串口模块进行调试。
+
+调试串口的连接方式与使用方法详见：[调试串口](usb_to_ttl.md)。

@@ -1,20 +1,23 @@
-# DIN
+# DIN Usage
+
+
+## EC-R3588SPC DIN [step]
 
 EC-R3588SPC supports an optocoupler isolation input, where IN corresponds to INPUT1 in the hardware schematic diagram and G corresponds to INPUT_COM in the hardware schematic diagram.
 
-## Interface Diagram [step]
+### Interface Diagram
 <center>
 
-![](../../../../rk3588_img/EC-R3588SPC/input_interface.jpg)
+![](../../../../rk3588_img/ROC-RK3588S-PC/input_interface.jpg)
 </center>
 
-## schematic diagram [step]
+### schematic diagram
 <center>
 
-<img alt="" src="../../../../rk3588_img/EC-R3588SPC/input_sch.jpg" width="700">
+<img alt="" src="../../../../rk3588_img/ROC-RK3588S-PC/input_sch.jpg" width="700">
 </center>
 
-## Detect [step]
+### Detect
 The `INPUT1` in the schematic corresponds to the `IN` for silk screen printing, and the `INPUT_COM` corresponds to `G`. When `INPUT1(IN)` and INPUT_COM(G) are conducting, `GPIO3_D2_INPUT` will detect a low level; When `INPUT1(IN)` and INPUT_COM(G) are disconnected, `GPIO3_D2_INPUT` will detect a high level.
 
 * Example 1: If 'Input (IN)' is connected to 5V, then it is to detect the input status of 'Input-COM (G)'. When 'Input-COM (G)' is low, the main control detects that 'GPIO3DD2-INPUT' is low;

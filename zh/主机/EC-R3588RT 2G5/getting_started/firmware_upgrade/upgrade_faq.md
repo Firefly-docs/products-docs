@@ -4,7 +4,7 @@
 
 <Accordion title="Q：设备有哪些启动模式？" type="single" id="rk_upgrade_faq_boot_mode">
 
-**A：** EC-R3588RT_2G5 有三种启动模式：
+**A：** ROC-RK3588-RT 有三种启动模式：
 
 * Normal 模式
 * Loader 模式
@@ -168,24 +168,18 @@ MaskRom 模式用于 bootloader 损坏时的系统修复。
 
 **请小心阅读，并谨慎操作！**
 
-操作步骤如下：
+<Callout title="EC-R3588RT / EC-R3588RT 2G5：MaskRom" type="warn">
+
+先断电，用细杆按住图示 MaskRom 孔位内的按键，再上电。无需按裸板上的按键或短接测试点。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+裸板操作：
 
 
 
-
-
-
-1. 设备断开电源
-2. 用针状物捅住 EC-R3588RT_2G5 上的 MaskRom 触点/孔位并保持
-3. 设备插入电源上电
-
-MaskRom 触点/孔位位置如下图所示：
-
-
-<center>
-
-<img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
-</center>
 
 
 
@@ -196,15 +190,7 @@ MaskRom 触点/孔位位置如下图所示：
 <img alt="" src="../../../../../rk3588_img/common/upgrade_maskrom_zh.png" width="800">
 </center>
 
-**进入 MaskRom 模式**
 
-用针状物捅住 EC-R3588RT_2G5 上的 MaskRom 触点/孔位并保持，然后进行上电
-<center>
-
-<img alt="" src="../../../../../rk3588_img/common/upgrade_hole.png" width="150">
-</center>
-
-此时设备就会进入 MaskRom 模式。
 </Accordion>
 
 </Accordions>

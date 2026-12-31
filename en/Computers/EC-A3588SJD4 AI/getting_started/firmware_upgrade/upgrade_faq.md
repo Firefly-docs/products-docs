@@ -164,19 +164,40 @@ If the "Enter Loader mode" operation has been performed, but the burning tool st
 
 <Accordion title="Q: How to enter MaskRom mode?" type="single" id="rk_upgrade_faq_enter_maskrom">
 
-**A:** `MaskRom` mode is the last line of defense when the device is bricked. Forcibly entering `MaskRom` involves hardware operations and carries certain risks. Therefore, only try `MaskRom` mode when the device cannot enter `Loader` mode. The principle of entering `MaskRom` is to manually short-circuit the data pins of the EMMC to ground. The system will consider the EMMC data to be in error and clear the EMMC data.
+**A:** `MaskRom` pattern is the last line of defense equipment burn out. Forced entry `MaskRom` involved hardware operation, have certain risk, so only in the equipment into the `Loader` mode, can try `MaskRom` mode. The principle of entering `MaskRom` is to artificially short the EMMC data pin to the ground wire, and the system will consider the EMMC data error, thereby clearing the EMMC data.
 
 **Please read carefully and operate carefully!**
 
-**Enter MaskRom mode**
+<Callout title="EC-A3588SJD4 AI: MaskRom" type="warn">
 
-The AIO-3588SJD4-AI enclosure does not expose a MaskRom key. You need to open the host, press and hold the MaskRom key on the core board, and then power on the device
+There is no external MaskRom button. Disconnect power and open the enclosure. Hold down the MaskRom button on the board shown below and apply power.
+
+<img alt="MaskRom button location" src="../../../../../rk3588_img/EC-A3588SJD4-AI/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+Bare-board procedure:
+
+1. Disconnect the device from the power supply
+2. Hold the MaskRom button on AIO-3588SJD4-AI (shown in the picture below)
+3. The device is plugged into the power supply and powered on
+
 <center>
 
-<img alt="" src="../../../../../rk3588_img/EC-A3588SJD4-AI/upgrade_maskrom_key.jpg" width="800">
+![](../../../../../rk3588_img/Core-3588SJD4-AI/maskrom_key.jpg)
 </center>
 
-At this point, the device enters MaskRom mode.
+
+
+
+
+At this point, the device should go into `MaskRom mode`.
+
+<center>
+
+<img alt="" src="../../../../../rk3588_img/common/upgrade_maskrom_zh.png" width="800">
+</center>
+
 </Accordion>
 
 </Accordions>

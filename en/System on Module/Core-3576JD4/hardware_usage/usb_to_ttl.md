@@ -138,3 +138,10 @@ AIO-3576JD4 uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-A3576JD4 Debug Serial [step]
+
+The EC-A3576JD4 does not expose a debug serial port on the enclosure. You need to open the host and connect an external USB to TTL serial module to the debug serial pin row on the mainboard for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).

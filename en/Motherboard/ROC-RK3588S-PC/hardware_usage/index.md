@@ -8,8 +8,17 @@
 - [Ethernet](usage_ethernet.md)
 - [GPIO](usage_gpio.md)
 - [LED](usage_led.md)
+- [Relay](usage_relay.md)
+- [DIN](usage_din.md)
 - [PWM](usage_pwm.md)
 - [RTC](usage_rtc.md)
 - [SATA](usage_sata.md)
 - [UART](usage_uart.md)
 - [Watchdog](usage_watchdog.md)
+
+
+
+- [SIM Card Usage](usage_sim.md)
+
+
+

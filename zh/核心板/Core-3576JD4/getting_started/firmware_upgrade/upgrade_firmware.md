@@ -101,6 +101,11 @@
     ### Loader模式
 
     #### 硬件方式进入Loader模式
+    <Callout title="EC-A3576JD4：Loader" type="warn">
+
+    该型号未引出用于进入 Loader 的 Recovery 按键。裸板按键步骤不适用于该型号；如果系统可以启动，请使用本页的软件方式进入 Loader。
+
+    </Callout>
 
     AIO-3576JD4 没有硬件进入 Loader 模式的办法。
 
@@ -160,7 +165,15 @@
 
 </Callout>
 
-操作步骤如下：
+<Callout title="EC-A3576JD4：MaskRom" type="warn">
+
+无需拆机。先断电，用细杆从耳机孔按住内部的 MaskRom 键，保持按下并上电，约 3 秒后松开。
+
+<img alt="MaskRom 按键位置" src="../../../../../rk3576_img/common/upgrade_hole.png" width="150" />
+
+</Callout>
+
+裸板操作：
 
 1. 设备断开电源
 2. 按住 Core-3576JD4 的 MaskRom 按键（如下图所示）
@@ -170,9 +183,6 @@
 
 <img alt="" src="../../../../../rk3576_img/Core-3576JD4/upgrade_maskrom_key.jpg" width="800">
 </center>
-
-
-如果是带外壳整机，可以使用小棍子伸入耳机孔来按 maskrom 键。
 
 
 此时设备就会进入 MaskRom 模式。

@@ -73,3 +73,27 @@ echo "firefly uart test..." > /dev/ttyS7   # 输入字符串
 ```
 
 最终调试串口终端即可接收到字符串 "firefly uart test..."
+
+
+## EC-A3588L UART（RS232 / RS485） [step]
+
+AIO-3588L 整机对外提供 2 个 RS232 接口和 1 个 RS485 接口。核心板 AIO-3588L 的 SDK 中启用的串口为 UART3、UART6、UART7、UART8，对应的软件节点如下（RS232/RS485 接口与各 UART 的对应关系以实际系统为准）：
+
+```
+UART3:  /dev/ttyS3（与 CAN1 复用，默认配置为 UART3）
+UART6:  /dev/ttyS6
+UART7:  /dev/ttyS7
+UART8:  /dev/ttyS8
+```
+
+### 收发验证
+
+最简单的验证方式是短接串口的 TX、RX 引脚做自发自收，在调试串口或 adb 终端执行（以 `/dev/ttyS7` 为例，节点以实际系统为准）：
+
+```
+busybox stty -echo -F /dev/ttyS7          # 关闭回显
+cat /dev/ttyS7 &                          # 后台获取 /dev/ttyS7 输入字符串
+echo "firefly uart test..." > /dev/ttyS7  # 输入字符串
+```
+
+终端即可接收到字符串 `firefly uart test...`。RS232/RS485 的验证也可以使用主机的 USB 转串口适配器，一端接主机、一端接开发板串口，收发方法与上述相同。

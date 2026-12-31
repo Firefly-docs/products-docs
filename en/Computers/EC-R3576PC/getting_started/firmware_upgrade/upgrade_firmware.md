@@ -6,7 +6,7 @@ This article describes how to upgrade the firmware file on the host to the flash
 
 ## Preparatory Tools [step]
 
-* EC-R3576PC development board
+* ROC-RK3576-PC development board
 * [Firmware](https://community.t-firefly.com/en/doc/download/254)
 * host computer
 * Type-C data cable
@@ -108,10 +108,34 @@ Usually we upgrade firmware in two modes, namely `Loader` mode and `MaskRom` mod
     ### Loader mode
 
     #### Hardware way into Loader mode
+    <Callout title="EC-R3576PC / EC-R3576PC FD: Loader" type="warn">
 
-EC-R3576PC is a whole-machine product. Its enclosure has no exposed button for entering Loader mode, so Loader mode cannot be entered by hardware; please use the software method below.
+    There is no accessible Recovery button for hardware entry into Loader mode on the listed models. Do not follow the bare-board button procedure. If the system boots, use the software method on this page instead.
 
-The onboard button is the MaskRom button, which is only used to enter MaskRom mode. For the steps, see the `maskrom` tab on this page.
+    </Callout>
+
+    Connect the device and press the **RECOVERY** button to enter the Loader mode. The steps are as follows:
+
+
+    * Disconnect the power adapter first:
+    * Type-C data cable connects one end to the host and the other end to the development board.
+
+    <center>
+
+    <img alt="" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_otg_interface.jpg" width="900">
+    </center>
+
+    * Press the `RECOVERY` button on the device and hold.
+
+    <center>
+
+    <img alt="" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_recovery_reset.jpg" width="800">
+    </center>
+
+    * Connect to the power supply.
+    * About two seconds later, release the `RECOVERY` button.
+
+
 
     #### Software way into Loader mode
 
@@ -162,15 +186,23 @@ The onboard button is the MaskRom button, which is only used to enter MaskRom mo
 
 **Please read carefully and operate carefully!**
 
-The operation steps are as follows:
+<Callout title="EC-R3576PC / EC-R3576PC FD: MaskRom" type="warn">
 
-1. Disconnect the device from the power supply and open the enclosure
-2. Press and hold the MaskRom key on the mainboard (shown in the picture below)
-3. Keep holding the key and plug in the power supply, release after about 3 seconds
+There is no external MaskRom button. Disconnect power and open the enclosure. Hold down the MaskRom button on the board shown below and apply power.
+
+<img alt="MaskRom button location" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_maskrom_key.jpg" width="480" />
+
+</Callout>
+
+Bare-board procedure:
+
+1. Disconnect the device from the power supply
+2. Press and hold the MaskRom key on ROC-RK3576-PC (shown in the picture below)
+3. Plug in the power supply, keep holding the key for about 3 seconds and then release it
 
 <center>
 
-<img alt="" src="../../../../../rk3576_img/EC-R3576PC/upgrade_maskrom_key.jpg" width="800">
+<img alt="" src="../../../../../rk3576_img/ROC-RK3576-PC/upgrade_maskrom_key.jpg" width="800">
 </center>
 
 

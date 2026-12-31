@@ -6,7 +6,7 @@ RKNN is the model type used by the Rockchip NPU platform. It is a model file end
 
 The RKNN model can run directly on the RK3588 platform. There are demos under `rknpu2/examples`. Refer to the `README.md` to compile Android or Linux Demo (Need cross-compile environment). You can also just download compiled [demo](https://community.t-firefly.com/en/doc/download/181).
 
-Run yolov5 demo on the EC-A3588Q as follows:
+Run yolov5 demo on the AIO-3588Q  as follows:
 ```shell
 # Platform is a chip platform, such as RK3576, RK3588, RK3566-RK3568, etc
 :/ # cd /data/rknn_yolov5_demo_Android/    (use rknn_yolov5_demo_Linux in Linux System)
@@ -189,12 +189,12 @@ done
 
 ```
 
-#### Run on EC-A3588Q NPU connected to the PC
+#### Run on AIO-3588Q  NPU connected to the PC
 
-RKNN Toolkit2 runs on the PC and connects to the EC-A3588Q through the PC's USB. RKNN Toolkit2 transfers the RKNN model to the NPU device of EC-A3588Q to run, and then obtains the inference results, performance information, etc. from the EC-A3588Q
+RKNN Toolkit2 runs on the PC and connects to the AIO-3588Q  through the PC's USB. RKNN Toolkit2 transfers the RKNN model to the NPU device of AIO-3588Q  to run, and then obtains the inference results, performance information, etc. from the AIO-3588Q 
 
 
-* First prepare EC-A3588Q environment: update librknnrt.so and run rknn_server
+* First prepare AIO-3588Q  environment: update librknnrt.so and run rknn_server
 
 *Android*
 ```shell

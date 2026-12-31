@@ -9,10 +9,13 @@
     "usage_ethernet.md",
     "usage_gpio.md",
     "usage_led.md",
+    "usage_relay.md",
+    "usage_din.md",
     "usage_pwm.md",
     "usage_rtc.md",
     "usage_sata.md",
     "usage_uart.md",
-    "usage_watchdog.md"
+    "usage_watchdog.md",
+    "usage_sim.md"
   ]
 }

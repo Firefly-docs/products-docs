@@ -6,12 +6,12 @@ ADB (the full name is the Android Debug Bridge) is the command-line debugging to
 
 <center>
 
-<img alt="" src="../../../../rk3588_img/EC-R3588SPC/upgrade_otg_interface.jpg" width="900">
+<img alt="" src="../../../../rk3588_img/ROC-RK3588S-PC/upgrade_otg_interface.jpg" width="900">
 </center>
 
 
 When using `adb`, you need to:
-1. Connect the PC and EC-R3588SPC's OTG port with Type-C data cable. 
+1. Connect the PC and ROC-RK3588S-PC's OTG port with Type-C data cable. 
 1. Open the `Settings` ->`About tablet`-> click 7 times `Build number`
 1. Go to `Settings`->`System`->`Advance`->`Developer options`, check the "USB debugging" option (checked by default), Root authorization check the option with ADB;
 1. Install the adb driver and commands based on your system.
@@ -28,7 +28,7 @@ adb shell
 
 * `Setting` -> `Developer Option` -> `ADB over network`
 
-check the EC-R3588SPC IP address, Use command under the PC:
+check the ROC-RK3588S-PC IP address, Use command under the PC:
 
 ```
 adb connect + IP

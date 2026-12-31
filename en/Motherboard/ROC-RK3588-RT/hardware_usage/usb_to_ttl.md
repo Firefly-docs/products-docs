@@ -138,3 +138,10 @@ ROC-RK3588-RT uses the following serial parameters:
 
   </CodeBlockTab>
 </CodeBlockTabs>
+
+
+## EC-R3588RT Debug Serial [step]
+
+The EC-R3588RT does not expose a debug serial port on the enclosure. You need to remove the top cover to access the debug serial port on the ROC-RK3588-RT carrier board, and connect an external USB to TTL serial module for debugging.
+
+For the connection and usage of the debug serial port, see: [Debug Serial](usb_to_ttl.md).
